@@ -7,8 +7,10 @@ Aplicación web configurable para aprender inglés, pensada para hispanohablante
 - 32 lecturas de A1 a C2 e infantiles, con traducción por párrafo, vocabulario y preguntas. La mitad son clásicos de dominio público.
 - 60 phrasal verbs y 60 expresiones con usos, ejemplos y errores frecuentes de hispanohablantes.
 - Diccionario personal y repaso espaciado con seis tipos de ejercicio.
+- 80 ejercicios en diez categorías: tiempos verbales, preposiciones, conectores, collocations y otras.
+- Constructor de sesiones y modo automático según las palabras pendientes, los errores y el nivel.
 - Prueba de nivel, perfiles de configuración y seguimiento del progreso.
-- Cuentas para niños, adolescentes y adultos, y un editor de contenidos.
+- Cuentas para niños, adolescentes y adultos, un editor de contenidos, importación y exportación en texto y CSV, y copias de seguridad.
 - Interfaz en español e inglés.
 
 ## Requisitos
@@ -31,7 +33,7 @@ Copie los archivos en la carpeta del sitio, cree una base de datos vacía y abra
 
 ## Datos privados
 
-`config.php` contiene la contraseña de la base y nunca debe subirse; `.gitignore` ya lo excluye, junto con las sesiones y el registro de errores.
+`config.php` contiene la contraseña de la base y nunca debe subirse; `.gitignore` ya lo excluye, junto con las sesiones, las copias de seguridad y el registro de errores.
 
 ## Derechos
 

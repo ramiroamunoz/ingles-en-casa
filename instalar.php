@@ -33,6 +33,7 @@ if (!$faltan && $_SERVER['REQUEST_METHOD'] === 'POST') {
                 sincronizar_catalogo();
                 instalar_lecturas();
                 instalar_fichas();
+                instalar_practicas();
                 completar_version_2();
                 en_transaccion(function () use ($v) {
                     $e = insertar('espacios', ['nombre' => $v['espacio']]);

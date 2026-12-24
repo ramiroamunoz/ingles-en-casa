@@ -1,0 +1,54 @@
+categoria: Preposiciones
+
+[gramatical|seleccion|A1] The meeting is ___ Monday.
+on
+in
+at
+to
+> Días y fechas: on. Meses y años: in. Horas: at.
+
+[gramatical|seleccion|A1] I get up ___ seven o'clock.
+at
+on
+in
+by
+> Las horas llevan «at».
+
+[gramatical|seleccion|A2] She is good ___ mathematics.
+at
+in
+on
+for
+> «Good at»: ser bueno en una actividad. En español usamos «en», pero en inglés es «at».
+
+[gramatical|completar|A2] He is afraid ___ dogs.
+of
+> «Afraid of»: tener miedo a.
+
+[gramatical|seleccion|B1] We arrived ___ the airport two hours early.
+at
+to
+in
+on
+> «Arrive at» un lugar concreto; «arrive in» una ciudad o país. Nunca «arrive to».
+
+[gramatical|seleccion|B1] The result depends ___ the weather.
+on
+of
+from
+in
+> «Depender de» es «depend on».
+
+[gramatical|seleccion|B2] She was accused ___ copying the report.
+of
+for
+with
+about
+> «Accused of» + -ing.
+
+[gramatical|seleccion|C1] The committee was divided ___ the question of funding.
+over
+at
+to
+by means of
+> «Divided over» presenta el asunto en disputa.

@@ -1,0 +1,54 @@
+categoria: Vocabulario profesional
+
+[lexica|seleccion|A2] The person who manages a team is the:
+manager
+customer
+employee
+visitor
+> «Manager»: gerente o jefe de equipo.
+
+[lexica|seleccion|A2] "Please find attached the report" means that the report is:
+sent with the email
+in the office
+not finished
+printed
+> Fórmula habitual para adjuntar un archivo.
+
+[lexica|seleccion|B1] The last day to finish a project is the:
+deadline
+headline
+timeline
+meeting
+> «Deadline»: fecha límite. «Timeline»: cronograma.
+
+[lexica|seleccion|B1] A company's "customers" are the people who:
+buy its products
+work for it
+own it
+compete with it
+> «Customers»: clientes. «Employees»: empleados. «Shareholders»: accionistas.
+
+[lexica|seleccion|B2] If a company "breaks even", it:
+makes no profit and no loss
+closes
+doubles its sales
+hires new staff
+> «Break even»: llegar al punto de equilibrio.
+
+[lexica|seleccion|B2] "Revenue" is:
+all the money a company receives from sales
+the money left after paying costs
+a tax
+a loan
+> «Revenue»: ingresos. Lo que queda después de los costos es «profit».
+
+[lexica|completar|B2] We look forward to ___ from you. (hear)
+hearing
+> Cierre formal de cartas y correos: look forward to + -ing.
+
+[lexica|seleccion|C1] A "stakeholder" is anyone who:
+is affected by a company's decisions
+owns shares in the company
+manages the budget
+sells its products
+> No es lo mismo que «shareholder» (accionista): incluye a empleados, vecinos, clientes y otros.

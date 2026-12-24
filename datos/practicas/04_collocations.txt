@@ -1,0 +1,57 @@
+categoria: Collocations
+
+[lexica|seleccion|A1] I always ___ breakfast at eight.
+have
+make
+do
+take
+> «Have breakfast» es desayunar. «Make breakfast» es prepararlo.
+
+[lexica|seleccion|A2] Can I ___ a photo of you?
+take
+make
+do
+have
+> Las fotos se «toman»: take a photo.
+
+[lexica|seleccion|A2] I have to ___ my homework.
+do
+make
+take
+work
+> «Do homework»: hacer la tarea.
+
+[lexica|seleccion|B1] He ___ a mistake in the report.
+made
+did
+took
+gave
+> «Make a mistake»: cometer un error.
+
+[lexica|seleccion|B1] There was ___ rain all night.
+heavy
+strong
+hard
+big
+> La lluvia intensa es «heavy rain». El viento, en cambio, es «strong wind».
+
+[lexica|seleccion|B2] The new law will ___ effect in March.
+take
+make
+do
+have a
+> «Take effect»: entrar en vigor.
+
+[lexica|seleccion|B2] We need to ___ a compromise.
+reach
+arrive
+do
+win
+> «Reach a compromise»: llegar a un acuerdo con concesiones mutuas. «Compromise» no es «compromiso».
+
+[lexica|seleccion|C1] The findings ___ light on a complex problem.
+shed
+give
+make
+open
+> «Shed light on»: arrojar luz sobre.

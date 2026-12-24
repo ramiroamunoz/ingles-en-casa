@@ -9,7 +9,7 @@ const TIPOS_TEXTO = ['relato' => 'Relato', 'conversacion' => 'Conversación', 'c
 const ORIGENES = ['clasico' => 'Clásicos en su versión original', 'adaptado' => 'Clásicos adaptados', 'propio' => 'Textos actuales',
     'importado' => 'De otras fuentes', 'ia' => 'Generados con IA'];
 const HABILIDADES = ['literal' => 'Literal', 'inferencial' => 'Inferencial', 'interpretativa' => 'Interpretativa',
-    'contextual' => 'Contextual', 'critica' => 'Crítica', 'lexica' => 'Léxica'];
+    'contextual' => 'Contextual', 'critica' => 'Crítica', 'lexica' => 'Léxica', 'gramatical' => 'Gramatical'];
 const ESTADOS = ['nueva' => 'Nueva', 'aprendiendo' => 'En estudio', 'conocida' => 'Conocida'];
 
 function e($s): string { return htmlspecialchars((string) $s, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'); }

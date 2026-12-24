@@ -1,8 +1,8 @@
 <?php
 // Actualizaciones. Al subir una versión nueva, la primera visita completa la base sin tocar cuentas ni progreso.
-// Para una entrega futura: agregar datos/sql/004.sql, subir ESQUEMA a 4 y cambiar CONTENIDO.
-const ESQUEMA = 3;
-const CONTENIDO = '2.0';
+// Para una entrega futura: agregar datos/sql/005.sql, subir ESQUEMA a 5 y cambiar CONTENIDO.
+const ESQUEMA = 4;
+const CONTENIDO = '3.0';
 /** Lecturas de la versión 1.0: van primero porque definen palabras que usan las demás. */
 const LECTURAS_1_0 = ['a1_1_manana','a1_2_mercado','a2_1_bus','a2_2_vecina','b1_1_olvido','b1_2_luces','b2_1_gratis','b2_2_relevo',
     'c1_1_mapa','c1_2_entrevista','c2_1_error','c2_2_traductora','n1_milo','n2_lluvia','n3_barco','n4_manzanas'];
@@ -25,6 +25,7 @@ function actualizar_si_hace_falta(): void {
                 foreach (LECTURAS_1_0 as $a) consulta('INSERT IGNORE INTO contenidos_instalados (archivo) VALUES (?)', [$a]);
             instalar_lecturas();
             instalar_fichas();
+            instalar_practicas();
             if ((int) $hecho < 3) completar_version_2();
             consulta("REPLACE INTO ajustes (clave,valor) VALUES ('version',?)", [marca_actual()]);
         }
@@ -55,6 +56,16 @@ function instalar_fichas(): void {
             importar_fichas(file_get_contents($f), str_starts_with(basename($f), 'phrasal') ? 'phrasal' : 'expresion');
             insertar('contenidos_instalados', ['archivo' => $a]);
         });
+    }
+}
+
+/** Ejercicios sueltos de datos/practicas, uno por categoría. */
+function instalar_practicas(): void {
+    $ya = columna('SELECT archivo FROM contenidos_instalados');
+    foreach (glob(RAIZ . '/datos/practicas/*.txt') as $f) {
+        $a = 'practicas/' . basename($f, '.txt');
+        if (in_array($a, $ya, true)) continue;
+        en_transaccion(function () use ($f, $a) { importar_practicas(file_get_contents($f), null); insertar('contenidos_instalados', ['archivo' => $a]); });
     }
 }
 

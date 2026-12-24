@@ -1,0 +1,57 @@
+categoria: Conectores y discurso
+
+[gramatical|seleccion|A1] I like coffee, ___ I don't like tea.
+but
+so
+because
+or
+> «But» introduce un contraste.
+
+[gramatical|seleccion|A2] It was raining, ___ we stayed at home.
+so
+because
+but
+although
+> «So» presenta la consecuencia.
+
+[gramatical|seleccion|A2] I was late ___ I missed the bus.
+because
+so
+but
+then
+> «Because» presenta la causa.
+
+[gramatical|seleccion|B1] ___ it was expensive, we bought it.
+Although
+However
+Despite
+Because of
+> «Although» une dos oraciones. «Despite» necesita un sustantivo o -ing.
+
+[gramatical|seleccion|B1] ___ the rain, the match continued.
+Despite
+Although
+However
+Even
+> «Despite» + sustantivo.
+
+[gramatical|seleccion|B2] The plan is risky. ___, it may be our only option.
+Nevertheless
+Therefore
+For example
+In addition
+> «Nevertheless» admite lo anterior y lo contrapone.
+
+[gramatical|seleccion|B2] Sales fell in May. ___, the company closed two shops.
+As a result
+On the other hand
+Although
+In contrast
+> «As a result» presenta la consecuencia.
+
+[gramatical|seleccion|C1] The first study used interviews, ___ the second relied on surveys.
+whereas
+therefore
+moreover
+unless
+> «Whereas» compara dos hechos dentro de la misma oración.

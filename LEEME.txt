@@ -1,6 +1,6 @@
-APLICACIÓN DE INGLÉS, VERSIÓN 2.0.0 (ENTREGA 2)
+APLICACIÓN DE INGLÉS, VERSIÓN 3.0.0 (ENTREGA 3)
 
-SI YA INSTALÓ UNA VERSIÓN 1
+SI YA INSTALÓ UNA VERSIÓN 1 O 2
 1. En phpMyAdmin, exporte la base como copia de seguridad.
 2. Suba este ZIP a la carpeta del subdominio y extráigalo encima, aceptando reemplazar los archivos.
 3. Abra la aplicación. La primera visita agrega lo nuevo y conserva cuentas, progreso y ediciones.
@@ -32,6 +32,9 @@ COMPROBACIÓN
 [ ] En Repasar completo una sesión y veo la fecha del próximo repaso.
 [ ] En Más > Phrasal verbs abro una ficha y pulso «Aprender cinco nuevas».
 [ ] En Más > Mi progreso veo el tiempo de estudio y los aciertos.
+[ ] En Más > Sesión de estudio empiezo una sesión automática y completo sus pasos.
+[ ] En Más > Importar y exportar descargo el vocabulario y lo abro con Excel.
+[ ] En Más > Copias de seguridad creo una copia y la descargo.
 [ ] Al abrir https://ingles.sudominio.org/config.php aparece un error de acceso denegado.
 
 SI ALGO FALLA
@@ -50,13 +53,16 @@ app/cuentas         usuarios, claves y permisos
 app/controladores   une cada pantalla con lo anterior
 vistas              pantallas; _dibujos.php contiene los dibujos infantiles
 idiomas             interfaz en inglés
+datos/practicas     ejercicios por categoría en texto simple
+datos/copias        copias de seguridad (no se publica)
 datos/fichas        phrasal verbs y expresiones en texto simple
 datos               contenido inicial, estructura de la base, sesiones y registro de errores
 app/ia              reservada para la conexión futura con IA
 
 COPIAS DE SEGURIDAD
-Hasta que la entrega 3 agregue la copia desde la aplicación: phpMyAdmin > su base > Exportar.
-Todo el progreso está en la base de datos. En GitHub no suba config.php (contiene la contraseña); .gitignore ya lo excluye.
+Más > Copias de seguridad (solo el administrador principal). La aplicación crea una por semana cuando usted entra
+y conserva las ocho últimas en datos/copias. Descargue una al mes: contiene datos personales y claves cifradas,
+así que no la publique. Para volver atrás use «Restaurar» en la misma pantalla. En GitHub no suba config.php (contiene la contraseña); .gitignore ya lo excluye.
 
 LICENCIAS
 Lecturas clásicas originales: autores en dominio público (Carroll, Doyle, Austen, Douglass, Thoreau y Dickens).

@@ -1,0 +1,54 @@
+categoria: Tiempos verbales
+
+[gramatical|seleccion|A1] My father ___ in a bank.
+works
+work
+is work
+working
+> Con «he» o «she», el presente simple lleva -s.
+
+[gramatical|seleccion|A1] Look! The baby ___.
+is sleeping
+sleeps
+sleep
+slept
+> «Look!» señala algo que ocurre ahora: presente continuo.
+
+[gramatical|completar|A2] We ___ (go) to the beach last weekend.
+went
+> El pasado de «go» es irregular: went.
+
+[gramatical|seleccion|A2] I ___ TV when the phone rang.
+was watching
+watched
+am watching
+have watched
+> La acción larga que se interrumpe va en pasado continuo; la que interrumpe, en pasado simple.
+
+[gramatical|seleccion|B1] She ___ in this company since 2020.
+has worked
+works
+worked
+is working
+> «Since» une el pasado con el presente: present perfect.
+
+[gramatical|seleccion|B1] I ___ my keys yesterday.
+lost
+have lost
+had lost
+was losing
+> Con un momento terminado («yesterday») se usa el pasado simple, no el present perfect.
+
+[gramatical|seleccion|B2] By next June, they ___ the new bridge.
+will have finished
+will finish
+finish
+have finished
+> «By» + momento futuro: la acción estará completa antes de esa fecha.
+
+[gramatical|seleccion|C1] If she ___ the contract, she would have noticed the mistake.
+had read
+read
+has read
+would have read
+> Condición irreal del pasado: if + past perfect, would have + participio.

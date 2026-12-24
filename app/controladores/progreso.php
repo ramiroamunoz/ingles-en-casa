@@ -12,11 +12,12 @@ function ruta_progreso() {
         $k = (new DateTimeImmutable($f['dia']))->modify('monday this week')->format('Y-m-d');
         if (isset($sem[$k])) $sem[$k] += $f['segundos'];
     }
-    $hab = filas('SELECT habilidad, COUNT(*) n, SUM(correcta) b FROM respuestas WHERE usuario_id=? GROUP BY habilidad ORDER BY SUM(correcta)/COUNT(*)', [$id]);
-    vista('progreso', ['titulo' => t('Progreso'), 'u' => $u, 'ajena' => $id !== (int) yo()['id'], 'sem' => $sem, 'hab' => $hab,
+    $hab = filas('SELECT r.habilidad, COUNT(*) n, SUM(r.correcta) b FROM respuestas r JOIN lecturas l ON l.id=r.lectura_id AND l.clase=\'lectura\' WHERE r.usuario_id=? GROUP BY r.habilidad ORDER BY SUM(r.correcta)/COUNT(*)', [$id]);
+    $cat = filas('SELECT c.nombre, COUNT(*) n, SUM(r.correcta) b FROM respuestas r JOIN ejercicios j ON j.id=r.ejercicio_id JOIN categorias c ON c.id=j.categoria_id WHERE r.usuario_id=? GROUP BY c.id,c.nombre ORDER BY SUM(r.correcta)/COUNT(*)', [$id]);
+    vista('progreso', ['titulo' => t('Progreso'), 'u' => $u, 'ajena' => $id !== (int) yo()['id'], 'sem' => $sem, 'hab' => $hab, 'cat' => $cat,
         'palabras' => array_column(filas('SELECT estado,COUNT(*) n FROM diccionario_personal WHERE usuario_id=? GROUP BY estado', [$id]), 'n', 'estado'),
         'phrasal' => fila("SELECT SUM(d.estado='conocida') AS dominados, COUNT(*) AS guardados FROM diccionario_personal d JOIN entradas n ON n.id=d.entrada_id WHERE d.usuario_id=? AND n.tipo='phrasal'", [$id]),
-        'lect' => fila('SELECT COUNT(*) n, SUM(aciertos) b, SUM(total) t FROM lecturas WHERE usuario_id=? AND terminada IS NOT NULL', [$id]),
+        'lect' => fila('SELECT COUNT(*) n, SUM(aciertos) b, SUM(total) t FROM lecturas WHERE clase=\'lectura\' AND usuario_id=? AND terminada IS NOT NULL', [$id]),
         'rep' => fila('SELECT COUNT(*) n, SUM(correcta) b FROM repasos WHERE usuario_id=?', [$id]),
         'seg' => (int) valor('SELECT (SELECT COALESCE(SUM(segundos),0) FROM lecturas WHERE usuario_id=?)+(SELECT COALESCE(SUM(segundos),0) FROM sesiones_repaso WHERE usuario_id=?)', [$id, $id]),
         'niveles' => filas('SELECT nivel,creado FROM historial_nivel WHERE usuario_id=? ORDER BY id DESC LIMIT 12', [$id]),

@@ -1,0 +1,57 @@
+categoria: Inglés británico y americano
+
+[lexica|seleccion|A2] In American English, "a flat" is:
+an apartment
+a garden
+a floor
+a car
+> Flat (Reino Unido) y apartment (Estados Unidos).
+
+[lexica|seleccion|A2] British people say "lift". Americans say:
+elevator
+stairs
+truck
+subway
+> Lift y elevator: ascensor.
+
+[lexica|seleccion|A2] In American English, "autumn" is usually called:
+fall
+spring
+winter
+harvest
+> «Autumn» también se entiende en Estados Unidos, pero «fall» es lo cotidiano.
+
+[lexica|seleccion|B1] Which spelling is American?
+color
+colour
+favourite
+centre
+> El inglés americano escribe -or y -er; el británico, -our y -re.
+
+[lexica|seleccion|B1] In the UK, "chips" are what Americans call:
+French fries
+potato chips
+cookies
+candies
+> Cuidado: los «chips» americanos son «crisps» en el Reino Unido.
+
+[lexica|seleccion|B1] "Holiday" in "I'm going on holiday" is, in American English:
+vacation
+weekend
+party
+trip abroad only
+> En Estados Unidos «holiday» es sobre todo un día festivo.
+
+[lexica|seleccion|B2] In the UK, the "first floor" of a building is:
+one level above the street
+at street level
+below the street
+the top level
+> En el Reino Unido, la planta baja es «ground floor». En Estados Unidos, «first floor» está a nivel de la calle.
+
+[gramatical|seleccion|B2] Which sentence is more typical of American English?
+I already ate.
+I've already eaten.
+I've just had lunch.
+Have you got a pen?
+> Con «already» y «just», el inglés americano admite con frecuencia el pasado simple.

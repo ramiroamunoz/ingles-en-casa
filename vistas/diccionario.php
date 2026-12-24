@@ -16,3 +16,7 @@
   <div><label for="termino"><?= te('En inglés') ?></label><input id="termino" name="termino" lang="en" maxlength="80" autocapitalize="none" required></div>
   <div><label for="significado"><?= te('Significado en español') ?></label><input id="significado" name="significado" maxlength="255" required></div>
   <button><?= te('Guardar') ?></button></form>
+<?php if (!es_nino()): ?><details><summary><?= te('Importar o exportar mi diccionario') ?></summary>
+<p><a class="boton" href="<?= url('personal_exportar', $f['coleccion'] ? ['coleccion' => $f['coleccion']] : []) ?>"><?= $f['coleccion'] ? te('Descargar esta colección') : te('Descargar mi diccionario') ?></a></p>
+<form method="post" enctype="multipart/form-data" class="filtros" action="<?= url('personal_importar') ?>"><?= campo_ficha() ?><div><label for="archivo"><?= te('Archivo CSV') ?></label><input type="file" id="archivo" name="archivo" accept=".csv,text/csv" required></div><button><?= te('Importar') ?></button></form>
+<p><small><?= te('La primera fila debe tener las columnas termino y significado; estado, nota y colecciones son opcionales. Se abre y se guarda con Excel.') ?></small></p></details><?php endif ?>

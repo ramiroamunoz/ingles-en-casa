@@ -1,0 +1,57 @@
+categoria: Expresiones coloquiales
+
+[contextual|seleccion|A1] "What's up?" is a friendly way to say:
+How are you?
+What time is it?
+Where are you going?
+Who are you?
+> Saludo informal, entre conocidos.
+
+[contextual|seleccion|A2] "No worries!" is a possible answer to:
+I'm sorry I'm late.
+What's your name?
+Where is the station?
+How old are you?
+> Equivale a «No hay problema».
+
+[contextual|seleccion|A2] "I'm broke." The speaker:
+has no money
+is injured
+is angry
+is very tired
+> «Broke» (informal): sin dinero. No confundir con «broken».
+
+[contextual|seleccion|B1] "Let's grab a bite." The speaker wants to:
+eat something quickly
+start a fight
+buy a bag
+leave the city
+> «Grab a bite»: comer algo rápido.
+
+[contextual|seleccion|B1] "I'm not really into football." The speaker:
+isn't interested in football
+plays football inside
+is at a football match
+doesn't understand the question
+> «Be into something»: gustarle o interesarle a uno.
+
+[contextual|seleccion|B2] "She's feeling under the weather." She:
+is a little ill
+is outside in the rain
+is very happy
+is traveling
+> «Under the weather»: algo indispuesto.
+
+[contextual|seleccion|B2] "It slipped my mind." The speaker:
+forgot something
+fell down
+changed opinion
+had a good idea
+> «Se me pasó», «se me olvidó».
+
+[contextual|seleccion|C1] "Let's call it a day." The speaker suggests:
+stopping work for now
+making a phone call
+starting early
+choosing a date
+> Se dice al dar por terminada la jornada o la tarea.

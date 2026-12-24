@@ -15,17 +15,7 @@ function ruta_repaso_iniciar() {
 /** Guarda fichas nuevas del nivel propio y empieza a repasarlas. */
 function ruta_estudiar_nuevas() {
     if (es_nino()) no_existe();
-    $tipos = dato('modulo') === 'expresiones' ? "'expresion','conector'" : "'phrasal'";
-    $niv = indice_nivel(rtrim(config('nivel_vocabulario'), '+'));
-    $f = filas("SELECT n.id,n.termino,n.nivel,(SELECT significado FROM acepciones a WHERE a.entrada_id=n.id ORDER BY orden,id LIMIT 1) AS significado FROM entradas n
-        WHERE n.activo=1 AND n.tipo IN ($tipos) AND " . mi_espacio('n') . ' AND NOT EXISTS (SELECT 1 FROM diccionario_personal d WHERE d.usuario_id=? AND d.termino=n.termino)', [yo()['id']]);
-    $f = array_values(array_filter($f, fn($x) => (string) $x['significado'] !== ''));
-    usort($f, fn($a, $b) => abs(indice_nivel($a['nivel']) - $niv) <=> abs(indice_nivel($b['nivel']) - $niv) ?: $a['id'] <=> $b['id']);
-    $ids = [];
-    foreach (array_slice($f, 0, 5) as $x) {
-        guardar_en_diccionario($x['termino'], $x['significado'], (int) $x['id'], null);
-        $ids[] = (int) valor('SELECT id FROM diccionario_personal WHERE usuario_id=? AND termino=?', [yo()['id'], $x['termino']]);
-    }
+    $ids = guardar_fichas_nuevas(opcion('modulo', ['phrasal', 'expresiones'], 'phrasal'), 5);
     if (!$ids) { aviso(t('Ya guardó todas las fichas de este módulo.')); ir('fichas', ['modulo' => dato('modulo')]); }
     consulta('UPDATE sesiones_repaso SET terminada=NOW() WHERE usuario_id=? AND terminada IS NULL', [yo()['id']]);
     ir('repasar', ['s' => crear_sesion($ids)]);

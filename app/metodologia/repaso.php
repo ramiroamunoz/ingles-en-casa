@@ -17,8 +17,8 @@ function contar_repaso(int $u): array {
 }
 
 /** Mezcla repaso y palabras nuevas según la proporción configurada; si faltan de un grupo, completa con el otro. */
-function elegir_palabras(array $solo = []): array {
-    $u = (int) yo()['id']; $total = config('repaso_cantidad');
+function elegir_palabras(array $solo = [], ?int $total = null, ?int $prop = null): array {
+    $u = (int) yo()['id']; $total ??= config('repaso_cantidad'); $prop ??= config('repaso_nuevas'); if ($solo) $total = count($solo);
     $base = 'SELECT d.*, n.tipo, n.formas, n.clase FROM diccionario_personal d LEFT JOIN entradas n ON n.id=d.entrada_id AND n.activo=1 WHERE ' . SQL_PENDIENTE;
     if ($solo) {
         $m = implode(',', array_fill(0, count($solo), '?'));
@@ -26,17 +26,17 @@ function elegir_palabras(array $solo = []): array {
     }
     $toca = filas("$base AND d.repasada IS NOT NULL AND (d.proximo IS NULL OR d.proximo<=CURDATE()) ORDER BY d.proximo, d.fallos DESC, d.id LIMIT $total", [$u]);
     $nuevas = filas("$base AND d.repasada IS NULL ORDER BY d.id LIMIT $total", [$u]);
-    $cn = min(count($nuevas), (int) round($total * config('repaso_nuevas') / 100));
+    $cn = min(count($nuevas), (int) round($total * $prop / 100));
     $cr = min(count($toca), $total - $cn);
     // Con 0 % no entra ninguna nueva, aunque sobre lugar.
-    if (config('repaso_nuevas') > 0) $cn = min(count($nuevas), $total - $cr);
+    if ($prop > 0) $cn = min(count($nuevas), $total - $cr);
     $r = [...array_slice($toca, 0, $cr), ...array_slice($nuevas, 0, $cn)];
     shuffle($r);
     return $r;
 }
 
-function crear_sesion(array $solo = []): ?int {
-    $p = elegir_palabras($solo);
+function crear_sesion(array $solo = [], ?int $total = null, ?int $prop = null): ?int {
+    $p = elegir_palabras($solo, $total, $prop);
     if (!$p) return null;
     $elegidas = array_intersect_key(modalidades(), array_flip(config('repaso_modalidades'))) ?: modalidades();
     if (es_nino()) $elegidas = array_filter($elegidas, fn($m) => $m['ninos']) ?: array_filter(modalidades(), fn($m) => $m['ninos']);
@@ -79,4 +79,22 @@ function siguiente_paso(int $paso, bool $bien, array $int, string $fallo): array
     if ($bien) return $paso >= count($int) ? [$paso, null] : [$paso + 1, $int[$paso]];
     $p = $fallo === 'retroceder' ? max(0, min($paso, count($int)) - 2) : 0;
     return [$p + 1, $int[$p]];
+}
+
+/** Fichas del módulo que la persona aún no guardó, empezando por las de su nivel. */
+function fichas_sin_guardar(string $modulo, int $cuantas): array {
+    $tipos = $modulo === 'expresiones' ? "'expresion','conector'" : "'phrasal'";
+    $niv = indice_nivel(rtrim(config('nivel_vocabulario'), '+'));
+    $f = filas("SELECT n.id,n.termino,n.nivel,(SELECT significado FROM acepciones a WHERE a.entrada_id=n.id ORDER BY orden,id LIMIT 1) AS significado FROM entradas n
+        WHERE n.activo=1 AND n.tipo IN ($tipos) AND " . mi_espacio('n') . ' AND NOT EXISTS (SELECT 1 FROM diccionario_personal d WHERE d.usuario_id=? AND d.termino=n.termino)', [yo()['id']]);
+    $f = array_values(array_filter($f, fn($x) => (string) $x['significado'] !== ''));
+    usort($f, fn($a, $b) => abs(indice_nivel($a['nivel']) - $niv) <=> abs(indice_nivel($b['nivel']) - $niv) ?: $a['id'] <=> $b['id']);
+    return array_slice($f, 0, $cuantas);
+}
+/** Las guarda en el diccionario personal y devuelve sus números para repasarlas. */
+function guardar_fichas_nuevas(string $modulo, int $cuantas): array {
+    return array_map(function ($x) {
+        guardar_en_diccionario($x['termino'], $x['significado'], (int) $x['id'], null);
+        return (int) valor('SELECT id FROM diccionario_personal WHERE usuario_id=? AND termino=?', [yo()['id'], $x['termino']]);
+    }, fichas_sin_guardar($modulo, $cuantas));
 }

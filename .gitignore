@@ -3,3 +3,4 @@ datos/registro.log
 datos/instalado.txt
 datos/sesiones/*
 !datos/sesiones/index.html
+datos/copias/

@@ -139,3 +139,7 @@ summary{cursor:pointer}details>summary{padding:.6rem 0}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media print{.cabecera,.glosa,.herramientas,.preguntas button{display:none}}
+.pasos{list-style:none;padding:0;margin:0 0 1rem;counter-reset:p}.pasos li{counter-increment:p;display:flex;align-items:center;justify-content:space-between;gap:1rem;background:#fff;padding:.9rem 1.1rem;margin-bottom:.5rem;border-left:5px solid var(--linea)}.pasos li::before{content:counter(p);font:600 1.4rem var(--f-titulo);color:var(--gris)}.pasos li>div{flex:1}.pasos .toca{border-color:var(--azul)}.pasos .hecho{border-color:#4F9A57}.pasos .hecho b{font-weight:400}.pasos .hecho small{color:var(--verde)}
+.formato{background:#fff;padding:1rem;overflow:auto;font-size:.88rem;line-height:1.5}.practica{max-width:46rem}
+input[type=file]{padding:.45rem}.lista-simple .acciones{flex-wrap:nowrap;gap:.3rem}
+form+.lista-simple,form+.datos,.lista-simple+.aviso-repaso,.repaso-fin+.aviso-repaso{margin-top:1.2rem}.aviso-repaso+.acciones,.aviso-repaso+p{margin-top:1.2rem}.ficha-form>button{margin-top:1.1rem;display:block}

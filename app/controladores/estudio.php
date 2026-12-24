@@ -29,14 +29,15 @@ function recomendar(): array {
 }
 
 function ruta_inicio() {
+    if (puede('admin') && (int) yo()['espacio_id'] === 1) copia_semanal();
     $u = yo()['id'];
     if (es_nino()) { vista('inicio_ninos', ['titulo' => t('Inicio'), 'repaso' => contar_repaso((int) $u), 'textos' => buscar_textos([])]); return; }
     vista('inicio', ['titulo' => t('Inicio'), 'recomendadas' => recomendar(),
-        'repaso' => contar_repaso((int) $u),
+        'repaso' => contar_repaso((int) $u), 'sesion' => sesion_en_curso(),
         'pendiente' => fila('SELECT l.texto_id,l.titulo,(SELECT COUNT(*) FROM respuestas r WHERE r.lectura_id=l.id) AS hechas,l.ejercicios FROM lecturas l JOIN textos x ON x.id=l.texto_id AND x.estado=\'publicado\' WHERE l.usuario_id=? AND l.terminada IS NULL ORDER BY l.id DESC LIMIT 1', [$u]),
         'diagnostico' => fila('SELECT * FROM diagnosticos WHERE usuario_id=? ORDER BY id DESC LIMIT 1', [$u]),
         'palabras' => array_column(filas('SELECT estado,COUNT(*) n FROM diccionario_personal WHERE usuario_id=? GROUP BY estado', [$u]), 'n', 'estado'),
-        'ultimas' => filas('SELECT id,titulo,nivel,terminada,aciertos,total FROM lecturas WHERE usuario_id=? AND terminada IS NOT NULL ORDER BY terminada DESC,id DESC LIMIT 5', [$u])]);
+        'ultimas' => filas('SELECT id,titulo,nivel,terminada,aciertos,total FROM lecturas WHERE usuario_id=? AND clase=\'lectura\' AND terminada IS NOT NULL ORDER BY terminada DESC,id DESC LIMIT 5', [$u])]);
 }
 
 function ruta_lecturas() {
@@ -88,7 +89,7 @@ function ruta_terminar() {
     ir('resultado', ['lectura' => $l['id']]);
 }
 function ruta_resultado() {
-    $l = mi_lectura(); if (!$l['terminada']) ir('leer', ['id' => $l['texto_id']]);
+    $l = mi_lectura(); if (!$l['terminada']) $l['clase'] === 'practica' ? ir('practica', ['lectura' => $l['id']]) : ir('leer', ['id' => $l['texto_id']]);
     vista('resultado', ['titulo' => t('Resultado'), 'l' => $l, 'resp' => filas('SELECT * FROM respuestas WHERE lectura_id=? ORDER BY id', [$l['id']])]);
 }
 
@@ -107,7 +108,7 @@ function ruta_diagnostico_ok() {
     ksort($por);
     $n = calcular_diagnostico($por);
     insertar('diagnosticos', ['usuario_id' => yo()['id'], 'nivel' => $n, 'detalle' => json_encode($por)]);
-    guardar_perfil((int) yo()['perfil_id'], ['nivel_lectura' => $n, 'nivel_vocabulario' => $n]);
+    guardar_perfil((int) yo()['perfil_id'], ['nivel_lectura' => $n, 'nivel_vocabulario' => $n, 'nivel_ejercicios' => $n]);
     aviso(t('Su nivel estimado es %s. Las lecturas recomendadas ya lo tienen en cuenta.', $n));
     ir('inicio');
 }

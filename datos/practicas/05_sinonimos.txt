@@ -1,0 +1,57 @@
+categoria: Sinónimos y antónimos
+
+[lexica|seleccion|A1] The opposite of "expensive" is:
+cheap
+rich
+small
+free
+> «Cheap» es barato.
+
+[lexica|seleccion|A1] The opposite of "always" is:
+never
+often
+usually
+sometimes
+> Always (siempre) y never (nunca) son los extremos de la frecuencia.
+
+[lexica|seleccion|A2] "Begin" means the same as:
+start
+finish
+stop
+wait
+> «Begin» es algo más formal que «start».
+
+[lexica|seleccion|A2] The opposite of "borrow" is:
+lend
+buy
+take
+owe
+> «Borrow» es pedir prestado; «lend», prestar.
+
+[lexica|seleccion|B1] Which word is closest to "tired"?
+exhausted
+bored
+angry
+hungry
+> «Exhausted» es más intenso: agotado.
+
+[lexica|seleccion|B1] "Actually" is closest in meaning to:
+in fact
+currently
+nowadays
+at last
+> Es un falso amigo: no significa «actualmente», que se dice «currently».
+
+[lexica|seleccion|B2] The opposite of "scarce" is:
+abundant
+rare
+expensive
+tiny
+> «Scarce»: escaso. «Abundant»: abundante.
+
+[lexica|seleccion|C1] In academic writing, "show" can be replaced by:
+demonstrate
+appear
+seem
+pretend
+> «Demonstrate» afirma con fuerza; «suggest» sería más cauto. «Pretend» significa «fingir».

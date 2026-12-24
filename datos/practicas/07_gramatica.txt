@@ -1,0 +1,57 @@
+categoria: Gramática aplicada
+
+[gramatical|seleccion|A1] There ___ three books on the table.
+are
+is
+have
+has
+> «There are» con plural. «Haber» no se traduce con «have».
+
+[gramatical|seleccion|A1] This is ___ apple.
+an
+a
+the one
+some
+> «An» antes de sonido vocálico.
+
+[gramatical|seleccion|A2] I don't have ___ money.
+any
+some
+many
+a
+> En negaciones se usa «any». «Money» es incontable.
+
+[gramatical|seleccion|A2] My house is ___ than yours.
+bigger
+more big
+biggest
+as big
+> Los adjetivos cortos forman el comparativo con -er.
+
+[gramatical|seleccion|B1] You ___ smoke in the hospital. It's forbidden.
+mustn't
+don't have to
+needn't
+couldn't
+> «Mustn't» prohíbe. «Don't have to» indica que no es necesario.
+
+[gramatical|seleccion|B1] I enjoy ___ in the morning.
+running
+to run
+run
+ran
+> «Enjoy» va seguido de -ing.
+
+[gramatical|seleccion|B2] The windows ___ every week.
+are cleaned
+clean
+are cleaning
+cleaned by
+> Voz pasiva: importa la acción, no quién la hace.
+
+[gramatical|seleccion|C1] I'd rather you ___ anything about this.
+didn't say
+don't say
+not say
+wouldn't said
+> «I'd rather you» + pasado, aunque se refiera al presente o al futuro.

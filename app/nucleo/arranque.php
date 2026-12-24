@@ -1,6 +1,6 @@
 <?php
 // Preparación común: errores, sesión, cabeceras de seguridad y archivos de la aplicación.
-const VERSION = '2.0.0';
+const VERSION = '3.0.0';
 date_default_timezone_set('America/La_Paz');
 mb_internal_encoding('UTF-8');
 ini_set('display_errors', '0');
@@ -16,6 +16,10 @@ require RAIZ . '/app/metodologia/evaluacion.php';
 require RAIZ . '/app/contenido/contenido.php';
 require RAIZ . '/app/contenido/fichas.php';
 require RAIZ . '/app/metodologia/repaso.php';
+require RAIZ . '/app/metodologia/practica.php';
+require RAIZ . '/app/metodologia/sesion.php';
+require RAIZ . '/app/contenido/intercambio.php';
+require RAIZ . '/app/nucleo/copias.php';
 require RAIZ . '/vistas/_dibujos.php';
 require RAIZ . '/vistas/_portadas.php';
 require RAIZ . '/app/nucleo/actualizacion.php';

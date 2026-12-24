@@ -69,7 +69,7 @@ function terminar_lectura(array $l, int $segundos): void {
     $n = fila('SELECT COUNT(*) n, COALESCE(SUM(correcta),0) b FROM respuestas WHERE lectura_id=?', [$l['id']]);
     $s = consulta('UPDATE lecturas SET terminada=NOW(), segundos=?, aciertos=?, total=? WHERE id=? AND terminada IS NULL',
         [max(0, min(7200, $segundos)), $n['b'], $n['n'], $l['id']]);
-    if ($s->rowCount()) ajustar_nivel($l['nivel']);
+    if ($s->rowCount() && $l['clase'] === 'lectura') ajustar_nivel($l['nivel']);
 }
 
 function ajustar_nivel(string $nivel): void {
@@ -77,7 +77,7 @@ function ajustar_nivel(string $nivel): void {
     $mio = config('nivel_lectura');
     // Solo cuentan lecturas del nivel actual (A2 y A2+ se practican con textos A2 o superiores).
     if (rtrim($mio, '+') !== $nivel) return;
-    $u = filas('SELECT aciertos,total FROM lecturas WHERE usuario_id=? AND nivel=? AND total>0 AND terminada IS NOT NULL
+    $u = filas('SELECT aciertos,total FROM lecturas WHERE usuario_id=? AND clase=\'lectura\' AND nivel=? AND total>0 AND terminada IS NOT NULL
         AND terminada > COALESCE((SELECT MAX(v.creado) FROM perfil_versiones v WHERE v.perfil_id=?), \'2000-01-01\') ORDER BY terminada DESC, id DESC LIMIT 3',
         [yo()['id'], $nivel, yo()['perfil_id']]);
     if (count($u) < 3) return;

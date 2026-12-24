@@ -1,0 +1,33 @@
+categoria: Construcción de oraciones
+
+[gramatical|ordenar|A1] Put the words in order. (Ella no come carne.)
+She does not eat meat.
+> Negación en presente: does not + verbo sin -s.
+
+[gramatical|ordenar|A1] Put the words in order. (¿Dónde vives?)
+Where do you live?
+> Palabra interrogativa + do + sujeto + verbo.
+
+[gramatical|ordenar|A2] Put the words in order. (Nunca he estado en Londres.)
+I have never been to London.
+> «Never» va entre «have» y el participio.
+
+[gramatical|ordenar|A2] Put the words in order. (Él siempre llega tarde.)
+He is always late.
+> Con el verbo «be», el adverbio de frecuencia va después.
+
+[gramatical|ordenar|B1] Put the words in order. (El hombre que vive al lado es médico.)
+The man who lives next door is a doctor.
+> La oración con «who» va junto al sustantivo que describe.
+
+[gramatical|ordenar|B1] Put the words in order. (Me preguntó dónde trabajaba yo.)
+He asked me where I worked.
+> En la pregunta indirecta no hay «did» ni se invierte el orden.
+
+[gramatical|ordenar|B2] Put the words in order. (El informe debería haberse enviado ayer.)
+The report should have been sent yesterday.
+> Should have been + participio: algo que no se hizo a tiempo, en pasiva.
+
+[gramatical|ordenar|C1] Put the words in order. (Rara vez hemos visto tal éxito.)
+Rarely have we seen such success.
+> Un adverbio negativo al comienzo obliga a invertir: have we seen.

@@ -55,30 +55,38 @@ function ruta_texto_palabra() {
     }
     header('Location: ' . url('texto', ['id' => $x['id']]) . '#vocabulario', true, 303); exit;
 }
-function ejercicio_editable(int $id): array { $q = fila('SELECT * FROM ejercicios WHERE id=? AND texto_id IS NOT NULL AND activo=1', [$id]) ?? no_existe(); texto_editable((int) $q['texto_id']); return $q; }
+function ejercicio_editable(int $id): array { $q = fila('SELECT * FROM ejercicios WHERE id=? AND uso<>\'diagnostico\' AND activo=1', [$id]) ?? no_existe(); if ($q['texto_id']) texto_editable((int) $q['texto_id']); elseif (!puede_editar_contenido($q)) no_existe(); return $q; }
 function ruta_pregunta() {
     $id = numero('id');
     if ($id) { $q = leer_ejercicio(ejercicio_editable($id)); $q['respuestas'] = tipos_ejercicio()[$q['tipo']]['a_texto']($q['datos']); }
-    else $q = ['id' => 0, 'texto_id' => texto_editable(numero('texto'))['id'], 'tipo' => 'seleccion', 'habilidad' => 'literal', 'enunciado' => '', 'respuestas' => '', 'explicacion' => ''];
-    vista('pregunta', ['titulo' => $id ? t('Editar pregunta') : t('Pregunta nueva'), 'q' => $q]);
+    else $q = ['id' => 0, 'categoria_id' => numero('categoria'), 'nivel' => 'A2', 'texto_id' => numero('categoria') ? null : texto_editable(numero('texto'))['id'], 'tipo' => 'seleccion', 'habilidad' => 'literal', 'enunciado' => '', 'respuestas' => '', 'explicacion' => ''];
+    vista('pregunta', ['categorias' => lista_categorias(), 'titulo' => $id ? t('Editar pregunta') : t('Pregunta nueva'), 'q' => $q]);
 }
 function ruta_pregunta_guardar() {
-    $id = numero('id'); $x = texto_editable($id ? (int) ejercicio_editable($id)['texto_id'] : numero('texto_id'));
+    $id = numero('id'); $viejo = $id ? ejercicio_editable($id) : null; $suelto = $viejo ? !$viejo['texto_id'] : !numero('texto_id');
+    $x = $suelto ? null : texto_editable($viejo ? (int) $viejo['texto_id'] : numero('texto_id'));
+    $cat = isset(lista_categorias()[numero('categoria_id')]) ? numero('categoria_id') : null; if ($suelto && !$cat) no_existe();
     $tipo = opcion('tipo', array_keys(tipos_ejercicio()), 'seleccion'); $resp = dato('respuestas', 3000);
     $datos = (tipos_ejercicio()[$tipo]['desde_texto'])($resp);
     $d = ['tipo' => $tipo, 'habilidad' => opcion('habilidad', array_keys(HABILIDADES), 'literal'), 'enunciado' => dato('enunciado', 500), 'explicacion' => dato('explicacion', 2000)];
     if ($d['enunciado'] === '' || $datos === null) {
         aviso(t('Revise la pregunta y las respuestas.') . ' ' . t(tipos_ejercicio()[$tipo]['ayuda']), 'mal');
-        vista('pregunta', ['titulo' => t('Editar pregunta'), 'q' => $d + ['id' => $id, 'texto_id' => $x['id'], 'respuestas' => $resp]]); return;
+        vista('pregunta', ['categorias' => lista_categorias(), 'titulo' => t('Editar pregunta'), 'q' => $d + ['id' => $id, 'texto_id' => $x['id'] ?? null, 'categoria_id' => $cat, 'nivel' => dato('nivel', 3), 'respuestas' => $resp]]); return;
     }
-    $d += ['datos' => json_encode($datos, JSON_UNESCAPED_UNICODE), 'nivel' => $x['nivel']];
+    $d += ['datos' => json_encode($datos, JSON_UNESCAPED_UNICODE), 'nivel' => $x['nivel'] ?? opcion('nivel', NIVELES, 'A2')];
+    if ($suelto) {
+        $d['categoria_id'] = $cat;
+        $id ? actualizar('ejercicios', $d, $id) : insertar('ejercicios', $d + ['uso' => 'practica', 'espacio_id' => espacio_para_crear()]);
+        aviso(t('Pregunta guardada.')); ir('ejercicios', ['categoria' => $cat]);
+    }
     if ($id) actualizar('ejercicios', $d, $id);
     else insertar('ejercicios', $d + ['texto_id' => $x['id'], 'orden' => 1 + (int) valor('SELECT MAX(orden) FROM ejercicios WHERE texto_id=?', [$x['id']])]);
     aviso(t('Pregunta guardada.')); header('Location: ' . url('texto', ['id' => $x['id']]) . '#preguntas', true, 303); exit;
 }
 function ruta_pregunta_borrar() {
     $q = ejercicio_editable(numero('id')); actualizar('ejercicios', ['activo' => 0], (int) $q['id']);
-    aviso(t('Pregunta borrada.')); header('Location: ' . url('texto', ['id' => $q['texto_id']]) . '#preguntas', true, 303); exit;
+    aviso(t('Pregunta borrada.')); if (!$q['texto_id']) ir('ejercicios', ['categoria' => $q['categoria_id']]);
+    header('Location: ' . url('texto', ['id' => $q['texto_id']]) . '#preguntas', true, 303); exit;
 }
 
 function ruta_palabras() {
@@ -141,4 +149,40 @@ function ruta_tema_guardar() {
         actualizar('temas', ['nombre' => $n, 'activo' => numero('activo') ? 1 : 0], $id); aviso(t('Cambios guardados.'));
     } else { insertar('temas', ['nombre' => $n, 'espacio_id' => espacio_para_crear()]); aviso(t('Tema agregado.')); }
     ir('temas');
+}
+
+function lista_categorias(): array { return array_column(filas('SELECT id,nombre FROM categorias c WHERE ' . mi_espacio('c') . ' ORDER BY nombre'), 'nombre', 'id'); }
+function ruta_ejercicios() {
+    $c = numero('categoria'); $cat = $c ? fila('SELECT * FROM categorias c WHERE id=? AND ' . mi_espacio('c'), [$c]) ?? no_existe() : null;
+    vista('ejercicios', ['titulo' => $cat ? t($cat['nombre']) : t('Ejercicios'), 'cat' => $cat,
+        'categorias' => filas("SELECT c.*,(SELECT COUNT(*) FROM ejercicios j WHERE j.categoria_id=c.id AND j.activo=1) AS cuantos FROM categorias c WHERE " . mi_espacio('c') . ' ORDER BY nombre'),
+        'lista' => $cat ? filas("SELECT * FROM ejercicios j WHERE uso='practica' AND activo=1 AND categoria_id=? AND " . mi_espacio('j') . ' ORDER BY nivel,orden,id', [$c]) : []]);
+}
+function ruta_categoria_guardar() {
+    $id = numero('id'); $n = dato('nombre', 80);
+    if ($n === '') { aviso(t('Escriba el nombre de la categoría.'), 'mal'); ir('ejercicios'); }
+    if ($id) {
+        $c = fila('SELECT * FROM categorias WHERE id=?', [$id]); if (!$c || !puede_editar_contenido($c)) no_existe();
+        actualizar('categorias', ['nombre' => $n, 'activo' => numero('activo') ? 1 : 0], $id); aviso(t('Cambios guardados.')); ir('ejercicios', ['categoria' => $id]);
+    }
+    if (in_array(mb_strtolower($n), array_map('mb_strtolower', lista_categorias()), true)) { aviso(t('Esa categoría ya existe.'), 'mal'); ir('ejercicios'); }
+    $id = insertar('categorias', ['nombre' => $n, 'espacio_id' => espacio_para_crear()]); aviso(t('Categoría agregada.')); ir('ejercicios', ['categoria' => $id]);
+}
+function ruta_texto_duplicar() {
+    $x = texto_editable(numero('id'));
+    $n = en_transaccion(function () use ($x) {
+        $c = array_diff_key($x, array_flip(['id', 'creado', 'modificado'])); $c['titulo'] = mb_substr($x['titulo'], 0, 150) . ' (2)'; $c['estado'] = 'borrador';
+        $n = insertar('textos', $c);
+        consulta('INSERT INTO texto_entradas (texto_id,entrada_id) SELECT ?,entrada_id FROM texto_entradas WHERE texto_id=?', [$n, $x['id']]);
+        consulta('INSERT INTO ejercicios (texto_id,uso,tipo,habilidad,nivel,enunciado,datos,explicacion,orden) SELECT ?,uso,tipo,habilidad,nivel,enunciado,datos,explicacion,orden FROM ejercicios WHERE texto_id=? AND activo=1', [$n, $x['id']]);
+        return $n;
+    });
+    aviso(t('Se creó una copia como borrador.')); ir('texto', ['id' => $n]);
+}
+function ruta_pregunta_mover() {
+    $q = ejercicio_editable(numero('id')); if (!$q['texto_id']) no_existe();
+    $ids = array_map('intval', columna('SELECT id FROM ejercicios WHERE texto_id=? AND activo=1 ORDER BY orden,id', [$q['texto_id']]));
+    $i = array_search((int) $q['id'], $ids, true); $j = $i + (numero('abajo') ? 1 : -1);
+    if (isset($ids[$j])) { [$ids[$i], $ids[$j]] = [$ids[$j], $ids[$i]]; foreach ($ids as $o => $id) actualizar('ejercicios', ['orden' => $o], $id); }
+    header('Location: ' . url('texto', ['id' => $q['texto_id']]) . '#preguntas', true, 303); exit;
 }

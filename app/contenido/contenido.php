@@ -98,12 +98,14 @@ function interpretar_preguntas(string $s): array {
     $r = [];
     foreach (preg_split('/\n\s*\n/', trim($s)) as $b) {
         $l = explode("\n", trim($b));
-        if (!preg_match('/^\[(\w+)\|(\w+)\] *(.+)$/u', array_shift($l), $m)) continue;
+        if (!preg_match('/^\[(\w+)\|(\w+)(?:\|([ABC][12]))?\] *(.+)$/u', $l[0], $m)) throw new RuntimeException(t('Pregunta sin encabezado [habilidad|tipo]: %s', mb_substr($l[0], 0, 60)));
+        array_shift($l);
+        if (!isset(tipos_ejercicio()[$m[2]], HABILIDADES[$m[1]])) throw new RuntimeException(t('Habilidad o tipo de pregunta desconocido: %s', "$m[1]|$m[2]"));
         $exp = ''; $cuerpo = [];
         foreach ($l as $x) { if (str_starts_with($x, '>')) $exp .= trim(substr($x, 1)); else $cuerpo[] = trim($x); }
         $d = (tipos_ejercicio()[$m[2]]['desde_texto'])(implode("\n", $cuerpo));
-        if ($d === null) throw new RuntimeException("Pregunta mal escrita: $m[3]");
-        $r[] = ['habilidad' => $m[1], 'tipo' => $m[2], 'enunciado' => $m[3], 'datos' => json_encode($d, JSON_UNESCAPED_UNICODE), 'explicacion' => $exp];
+        if ($d === null) throw new RuntimeException("Pregunta mal escrita: $m[4]");
+        $r[] = ['habilidad' => $m[1], 'tipo' => $m[2], 'enunciado' => $m[4], 'datos' => json_encode($d, JSON_UNESCAPED_UNICODE), 'explicacion' => $exp] + ($m[3] !== '' ? ['nivel' => $m[3]] : []);
     }
     return $r;
 }
@@ -129,23 +131,23 @@ function importar_vocabulario(string $s, ?int $espacio): array {
     return $ids;
 }
 
-function importar_lectura(string $s, ?int $espacio): int {
+function importar_lectura(string $s, ?int $espacio, string $estado = 'publicado'): int {
     $r = interpretar_lectura($s); $m = $r['meta'];
-    if (count(parrafos($r['EN'])) !== count(parrafos($r['ES']))) throw new RuntimeException('La traducción no tiene los mismos párrafos: ' . $m['titulo']);
-    $tema = valor('SELECT id FROM temas WHERE nombre=? AND espacio_id <=> ?', [$m['tema'], $espacio])
-        ?: insertar('temas', ['nombre' => $m['tema'], 'espacio_id' => $espacio]);
+    if (trim($r['ES']) !== '' && count(parrafos($r['EN'])) !== count(parrafos($r['ES']))) throw new RuntimeException(t('la traducción no tiene los mismos párrafos que el texto'));
+    $tema = empty($m['tema']) ? null : (valor('SELECT id FROM temas WHERE nombre=? AND espacio_id <=> ?', [$m['tema'], $espacio])
+        ?: insertar('temas', ['nombre' => $m['tema'], 'espacio_id' => $espacio]));
     $id = insertar('textos', ['espacio_id' => $espacio, 'tema_id' => $tema, 'titulo' => $m['titulo'], 'nivel' => $m['nivel'],
         'grupo' => $m['grupo'] ?? 'adolescentes', 'tipo' => $m['tipo'] ?? 'relato', 'cuerpo' => $r['EN'], 'traduccion' => $r['ES'],
         'glosario' => $r['GLOSARIO'], 'dibujos' => $r['DIBUJOS'], 'palabras' => contar_palabras($r['EN']),
-        'origen' => $m['origen'] ?? 'propio', 'autor' => $m['autor'] ?? '', 'licencia' => $m['licencia'] ?? '', 'referencia' => $m['referencia'] ?? '', 'estado' => 'publicado']);
+        'origen' => $m['origen'] ?? 'propio', 'autor' => $m['autor'] ?? '', 'licencia' => $m['licencia'] ?? '', 'referencia' => $m['referencia'] ?? '', 'estado' => $estado, 'portada' => isset(PORTADAS[$m['portada'] ?? '']) ? $m['portada'] : '']);
     foreach (array_unique(importar_vocabulario($r['VOCABULARIO'], $espacio)) as $n) consulta('INSERT INTO texto_entradas VALUES (?,?)', [$id, $n]);
-    foreach (interpretar_preguntas($r['PREGUNTAS']) as $o => $q) insertar('ejercicios', $q + ['texto_id' => $id, 'nivel' => $m['nivel'], 'orden' => $o]);
+    foreach (interpretar_preguntas($r['PREGUNTAS']) as $o => $q) insertar('ejercicios', ['nivel' => $m['nivel']] + $q + ['texto_id' => $id, 'orden' => $o]);
     return $id;
 }
 
 function importar_diagnostico(): void {
     foreach (explode('=====', file_get_contents(RAIZ . '/datos/diagnostico.txt')) as $b) {
         [$niv, $resto] = explode("\n", trim($b), 2);
-        foreach (interpretar_preguntas($resto) as $o => $q) insertar('ejercicios', $q + ['uso' => 'diagnostico', 'nivel' => trim($niv), 'orden' => $o]);
+        foreach (interpretar_preguntas($resto) as $o => $q) insertar('ejercicios', ['nivel' => trim($niv)] + $q + ['uso' => 'diagnostico', 'orden' => $o]);
     }
 }
