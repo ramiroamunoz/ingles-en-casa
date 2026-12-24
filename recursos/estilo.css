@@ -158,4 +158,4 @@ svg{max-width:100%}.opciones{grid-template-columns:minmax(0,1fr)}.opcion>*{min-w
 .barras progress{width:100%;height:1rem;accent-color:var(--azul);display:block;margin-top:.3rem}.barras td:nth-child(2){width:40%}.barras .fecha{white-space:nowrap;width:1%}
 @media(max-width:40rem){.textos .con-portada{grid-template-columns:min(5.5rem,26vw) minmax(0,1fr) auto}.miniatura{width:min(5.5rem,26vw)}.menu>a,.menu summary{font-size:min(.78rem,3.3vw)}.menu .icono{width:min(1.4rem,7vw);height:min(1.4rem,7vw)}.palabras li,.lista-simple li{flex-wrap:wrap}.palabras select{max-width:100%}}
 @media(min-width:60rem){.portada.ilustrada{grid-template-columns:1fr 1.1fr}.columnas{grid-template-columns:minmax(0,1fr) 16rem}.lector:not(.cuento){grid-template-columns:minmax(0,1fr) 19rem}}.opciones.dos{grid-template-columns:1fr 1fr}.ninos .opciones:has(.dibujo){grid-template-columns:repeat(auto-fit,minmax(min(100%,8.5rem),1fr))}
-@media(max-width:40rem){.datos:not(.barras) td:first-child{overflow-wrap:anywhere}}
+.deslizar{overflow-x:auto}

@@ -25,7 +25,7 @@
   <?php endif ?>
   <?php if ($recomendadas): ?><h2><?= te('También a su nivel') ?></h2><ul class="textos"><?php foreach ($recomendadas as $x) require RAIZ . '/vistas/_fila_texto.php' ?></ul><?php endif ?>
   <?php if ($ultimas): ?><h2><?= te('Últimas lecturas') ?></h2>
-  <table class="datos"><tbody><?php foreach ($ultimas as $l): ?><tr><td><a lang="en" href="<?= url('resultado', ['lectura' => $l['id']]) ?>"><?= e($l['titulo']) ?></a></td><td><?= e($l['nivel']) ?></td><td class="num"><?= te('%d de %d', $l['aciertos'], $l['total']) ?></td><td class="num"><?= date('d/m/Y', strtotime($l['terminada'])) ?></td></tr><?php endforeach ?></tbody></table><?php endif ?>
+  <ul class="lista-simple"><?php foreach ($ultimas as $l): ?><li><span><a lang="en" href="<?= url('resultado', ['lectura' => $l['id']]) ?>"><?= e($l['titulo']) ?></a><small><?= e($l['nivel']) ?>, <?= date('d/m/Y', strtotime($l['terminada'])) ?></small></span><span><?= te('%d de %d', $l['aciertos'], $l['total']) ?></span></li><?php endforeach ?></ul><?php endif ?>
 </section>
 <aside>
   <h2><?= te('Mis palabras') ?></h2>
