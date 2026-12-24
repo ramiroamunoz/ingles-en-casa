@@ -54,7 +54,7 @@ function pintar_parrafo(string $p, array $entradas, array $marcas = [], ?int $co
         $tm = []; foreach ($marcas as $k) if ($o < $k[0] + $k[1] && $o + strlen($s) > $k[0]) $tm[$k[2]] = 1;
         $dm = $tm ? ' data-m="' . implode(' ', array_keys($tm)) . '"' : '';
         if ($n && empty($n['oculta']) && indice_nivel($n['nivel']) >= $corte)
-            $h .= '<button type="button" class="clave ' . e($n['mi_estado'] ?? 'sin') . '" data-e="' . (int) $n['id'] . '"' . $dm . '>' . e($s) . '</button>';
+            $h .= '<span role="button" tabindex="0" class="clave ' . e($n['mi_estado'] ?? 'sin') . '" data-e="' . (int) $n['id'] . '"' . $dm . '>' . e($s) . '</span>';
         elseif ($n) $h .= '<span class="w" data-e="' . (int) $n['id'] . '"' . $dm . '>' . e($s) . '</span>';
         else $h .= '<span class="w"' . $dm . '>' . e($s) . '</span>';
     }

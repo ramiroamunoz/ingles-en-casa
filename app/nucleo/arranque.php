@@ -1,6 +1,6 @@
 <?php
 // Preparación común: errores, sesión, cabeceras de seguridad y archivos de la aplicación.
-const VERSION = '4.0.0';
+const VERSION = '4.0.1';
 date_default_timezone_set('America/La_Paz');
 mb_internal_encoding('UTF-8');
 ini_set('display_errors', '0');

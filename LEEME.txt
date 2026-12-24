@@ -1,4 +1,4 @@
-APLICACIÓN DE INGLÉS, VERSIÓN 4.0.0 (ENTREGA 4)
+APLICACIÓN DE INGLÉS, VERSIÓN 4.0.1 (ENTREGA 4)
 
 SI YA INSTALÓ UNA VERSIÓN ANTERIOR
 1. En phpMyAdmin, exporte la base como copia de seguridad.

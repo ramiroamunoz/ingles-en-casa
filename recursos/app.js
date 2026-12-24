@@ -48,7 +48,7 @@
 
   // ---- Glosa: ficha de la palabra tocada ----
   const glosa = $('#glosa'), lector = $('.lector'); let activa = null;
-  function cerrar() { if (glosa && !glosa.hidden) { glosa.hidden = true; activa?.classList.remove('activa'); if (activa?.matches('button')) activa.focus(); activa = null; } }
+  function cerrar() { if (glosa && !glosa.hidden) { glosa.hidden = true; activa?.classList.remove('activa'); if (activa?.matches('.clave')) activa.focus(); activa = null; } }
   if (glosa) {
     const T = JSON.parse(glosa.dataset.textos);
     const linea = (clase, partes) => { const p = crear('p', clase); partes.forEach(x => p.append(x)); return p; };
@@ -93,6 +93,7 @@
         glosa.append(f);
       }
     }
+    lector.addEventListener('keydown', ev => { if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.matches('.clave')) { ev.preventDefault(); ev.target.click(); } });
     lector.addEventListener('click', async ev => {
       if (ev.target.closest('[data-cerrar]')) return cerrar();
       const w = ev.target.closest('.clave, .w'); if (!w || String(getSelection()).trim()) return;
