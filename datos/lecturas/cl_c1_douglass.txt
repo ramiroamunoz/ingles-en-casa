@@ -1,0 +1,70 @@
+titulo: Learning to Read in Secret
+nivel: C1
+tipo: biografia
+tema: Literatura clásica
+origen: clasico
+autor: Frederick Douglass
+referencia: Douglass, F. (1845). Narrative of the Life of Frederick Douglass, an American Slave (capítulo 7, fragmentos). Edición digital de Standard Ebooks: https://standardebooks.org/ebooks/frederick-douglass/narrative-of-the-life-of-frederick-douglass
+licencia: Dominio público. Traducción al español propia de esta aplicación
+== EN
+I lived in Master Hugh’s family about seven years. During this time, I succeeded in learning to read and write. In accomplishing this, I was compelled to resort to various stratagems. I had no regular teacher. My mistress, who had kindly commenced to instruct me, had, in compliance with the advice and direction of her husband, not only ceased to instruct, but had set her face against my being instructed by anyone else.
+
+[…] The plan which I adopted, and the one by which I was most successful, was that of making friends of all the little white boys whom I met in the street. As many of these as I could, I converted into teachers. With their kindly aid, obtained at different times and in different places, I finally succeeded in learning to read. When I was sent of errands, I always took my book with me, and by going one part of my errand quickly, I found time to get a lesson before my return.
+
+I used also to carry bread with me, enough of which was always in the house, and to which I was always welcome; for I was much better off in this regard than many of the poor white children in our neighborhood. This bread I used to bestow upon the hungry little urchins, who, in return, would give me that more valuable bread of knowledge.
+== ES
+Viví con la familia del amo Hugh unos siete años. Durante ese tiempo conseguí aprender a leer y a escribir. Para lograrlo me vi obligado a recurrir a varias estratagemas. No tenía un maestro regular. Mi ama, que bondadosamente había comenzado a enseñarme, había dejado de hacerlo, conforme al consejo y la orden de su marido, y además se oponía con firmeza a que cualquier otra persona me enseñara.
+
+[…] El plan que adopté, y el que mejor resultado me dio, fue hacerme amigo de todos los niños blancos que encontraba en la calle. A cuantos pude los convertí en maestros. Con su amable ayuda, obtenida en distintos momentos y en distintos lugares, por fin conseguí aprender a leer. Cuando me enviaban a hacer mandados, siempre llevaba mi libro conmigo y, haciendo de prisa una parte del encargo, encontraba tiempo para tomar una lección antes de volver.
+
+También solía llevar pan conmigo; en la casa siempre había suficiente, y siempre podía tomarlo, pues en ese aspecto yo estaba mucho mejor que muchos de los niños blancos pobres de nuestro vecindario. Ese pan se lo daba a los pequeños pilluelos hambrientos, quienes, a cambio, me daban ese pan más valioso del conocimiento.
+== GLOSARIO
+master=amo; during=durante; succeeded=conseguí; accomplishing=lograr; various=varias; stratagems=estratagemas; regular=regular; teacher=maestro; mistress=ama; kindly=con bondad, amable; commenced=comenzado; instruct=enseñar, instruir; advice=consejo; direction=orden; husband=marido; adopted=adopté; successful=exitoso; making friends=hacer amigos; whom=a quienes; met=encontraba; converted=convertí; aid=ayuda; obtained=obtenida; finally=por fin; quickly=con rapidez; lesson=lección; return=regreso; carry=llevar; bread=pan; welcome=bienvenido, libre de tomar; neighborhood=vecindario; hungry=hambrientos; urchins=pilluelos; valuable=valioso; knowledge=conocimiento; used=solía; ceased=dejado; plan=plan; poor=pobres; enough=suficiente
+== VOCABULARIO
+compel | kəmˈpɛl | verbo | C1 | compels, compelled, compelling | obligar | He was compelled to resign. = Se vio obligado a renunciar. | force, oblige
+resort to | rɪˈzɔrt tə | phrasal verb | C1 | resorts to, resorted to, resorting to | recurrir a (como último recurso) | They resorted to violence. = Recurrieron a la violencia. | turn to | | Sugiere que no había una opción mejor.
+in compliance with | ɪn kəmˈplaɪəns wɪð | expresión | C1 | | conforme a, en cumplimiento de | We act in compliance with the law. = Actuamos conforme a la ley. | in accordance with | in breach of
+cease to | ˈsis tə | verbo | C1 | ceases to, ceased to | dejar de | The company ceased to exist. = La empresa dejó de existir. | stop | begin
+set one's face against | ˌsɛt wʌnz ˈfeɪs əˌɡɛnst | expresión | C1 | set her face against, set his face against, set their face against | oponerse con firmeza a | He set his face against any change. = Se opuso con firmeza a todo cambio. | oppose | support
+errand | ˈɛrənd | sustantivo | C1 | errands | mandado, encargo | I have to run some errands. = Tengo que hacer unos mandados. | task | | Hoy se dice «run an errand» o «send someone on an errand».
+bestow upon | bɪˈstoʊ əˌpɑn | phrasal verb | C1 | bestow upon, bestowed upon, bestows upon | otorgar, conceder a (formal) | They bestowed a prize upon her. = Le otorgaron un premio. | give, grant | take away | Es una palabra solemne; aplicada al pan, da dignidad a un gesto sencillo.
+in return | ɪn rɪˈtɝn | expresión | C1 | | a cambio | He asked for nothing in return. = No pidió nada a cambio. | in exchange
+== PREGUNTAS
+[literal|seleccion] Why did his mistress stop teaching him?
+Her husband advised and ordered her to stop.
+Douglass did not want to learn.
+She had no time.
+She moved to another city.
+> «In compliance with the advice and direction of her husband».
+
+[literal|seleccion] How did Douglass find teachers?
+He made friends with boys in the street.
+He paid a schoolmaster.
+He wrote to a newspaper.
+He asked Master Hugh.
+> Convirtió en maestros a cuantos niños pudo.
+
+[inferencial|seleccion] Why did he do part of each errand quickly?
+To have time for a lesson without being noticed.
+To earn more money.
+To eat before going home.
+Because he was afraid of the street.
+> El tiempo ahorrado quedaba oculto dentro del mandado.
+
+[interpretativa|seleccion] What does the image "bread of knowledge" express?
+Learning is as necessary as food.
+Books were sold in bakeries.
+The boys were tired of bread.
+Reading is an easy skill.
+> El intercambio une dos tipos de hambre: la de pan y la de saber.
+
+[critica|seleccion] What does the passage reveal about slavery as a system?
+It needed to keep people from learning.
+It offered basic education to everyone.
+It was the same for poor white children.
+It ended when people learned to read.
+> La prohibición de enseñarle indica que el saber se percibía como una amenaza.
+
+[lexica|completar] I was compelled to resort ___ various stratagems.
+to
+> «Resort to»: recurrir a.

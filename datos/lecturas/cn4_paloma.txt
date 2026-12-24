@@ -1,0 +1,72 @@
+titulo: The Ant and the Dove
+nivel: A1
+grupo: ninos
+tipo: relato
+tema: Fábulas y cuentos
+origen: adaptado
+autor: Esopo
+referencia: Adaptación de la fábula «La hormiga y la paloma», atribuida a Esopo
+licencia: Obra original de dominio público. Adaptación y traducción propias de esta aplicación
+== EN
+A little ant is in the water. "Help!"
+
+A white dove sees the ant.
+
+The dove drops a leaf. The ant is safe on the leaf.
+
+One day, a man wants to catch the dove.
+
+The ant bites his foot. "Ouch!"
+
+The dove flies away. "Thank you, ant!"
+== ES
+Una hormiguita está en el agua. «¡Auxilio!».
+
+Una paloma blanca ve a la hormiga.
+
+La paloma deja caer una hoja. La hormiga está a salvo sobre la hoja.
+
+Un día, un hombre quiere atrapar a la paloma.
+
+La hormiga le muerde el pie. «¡Ay!».
+
+La paloma se va volando. «¡Gracias, hormiga!».
+== DIBUJOS
+hormiga
+paloma
+hoja
+papa
+hormiga
+paloma
+== GLOSARIO
+a=un, una; little=pequeña; is=está; in=en; the=el, la; help=auxilio, ayuda; white=blanca; sees=ve; drops=deja caer; on=sobre; one=un; day=día; man=hombre; wants=quiere; to=a; his=su; foot=pie; ouch=¡ay!; thank you=gracias; thank=agradecer; you=a ti; bites=muerde
+== VOCABULARIO
+ant | ænt | sustantivo | A1 | ants | hormiga | The ant is little. = La hormiga es pequeña.
+dove | dʌv | sustantivo | A1 | doves | paloma | The dove is white. = La paloma es blanca.
+leaf | lif | sustantivo | A1 | leaves | hoja (de una planta) | The leaf is green. = La hoja es verde. | | | Una hoja: leaf. Dos hojas: leaves.
+safe | seɪf | adjetivo | A1 | safer | a salvo, seguro | We are safe at home. = Estamos a salvo en casa. | | in danger
+catch | kætʃ | verbo | A1 | catches, caught, catching | atrapar | Catch the ball! = ¡Atrapa la pelota!
+fly away | ˌflaɪ əˈweɪ | phrasal verb | A1 | flies away, flew away, flying away | irse volando | The birds fly away. = Los pájaros se van volando.
+water
+== PREGUNTAS
+[literal|seleccion] Who is in the water?
+the ant @hormiga
+the dove @paloma
+the cat @gato
+> La hormiguita está en el agua.
+
+[literal|seleccion] What does the dove drop?
+a leaf @hoja
+a stone @piedra
+a ball @pelota
+> La paloma deja caer una hoja para salvar a la hormiga.
+
+[literal|vf] The dove is black.
+false
+> La paloma es blanca: «a white dove».
+
+[inferencial|seleccion] Why does the ant help the dove?
+because they are friends @paloma
+because it is raining @nube
+because she is hungry @manzana
+> La paloma ayudó primero; ahora la hormiga la ayuda.

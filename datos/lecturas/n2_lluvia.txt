@@ -1,0 +1,67 @@
+titulo: A Rainy Day
+nivel: A1
+grupo: ninos
+tipo: relato
+tema: La naturaleza
+== EN
+Look! It is raining.
+
+I have a yellow umbrella.
+
+I put on my red boots.
+
+I jump in the water. Splash!
+
+The rain stops. Hello, sun!
+
+I go home. I am happy.
+== ES
+¡Mira! Está lloviendo.
+
+Tengo un paraguas amarillo.
+
+Me pongo mis botas rojas.
+
+Salto en el agua. ¡Plas!
+
+La lluvia se detiene. ¡Hola, sol!
+
+Me voy a casa. Estoy feliz.
+== DIBUJOS
+nube
+paraguas
+botas
+charco
+sol
+casa
+== GLOSARIO
+look=mira; it=eso (aquí no se traduce); is=es, está; raining=lloviendo; i=yo; have=tengo; a=un, una; yellow=amarillo; my=mi, mis; red=rojo, roja; jump=salto; in=en; the=el, la, los, las; splash=¡plas!; stops=se detiene; hello=hola; go=voy; home=casa, hogar; am=soy, estoy; happy=feliz
+== VOCABULARIO
+umbrella | ʌmˈbrɛlə | sustantivo | A1 | umbrellas | paraguas | My umbrella is yellow. = Mi paraguas es amarillo.
+boots | buts | sustantivo | A1 | boot | botas | My boots are red. = Mis botas son rojas.
+rain | reɪn | sustantivo | A1 | rains | lluvia | I like the rain. = Me gusta la lluvia.
+sun | sʌn | sustantivo | A1 | | sol | The sun is hot. = El sol es caliente.
+water | ˈwɔtɚ | sustantivo | A1 | | agua | The water is blue. = El agua es azul.
+put on | ˌpʊt ˈɑn | phrasal verb | A1 | puts on, putting on | ponerse (ropa o zapatos) | Put on your boots. = Ponte las botas. | | take off
+== PREGUNTAS
+[literal|seleccion] What is yellow?
+the umbrella @paraguas
+the house @casa
+the boots @botas
+> El paraguas es amarillo: «a yellow umbrella».
+
+[literal|seleccion] What does the child put on?
+boots @botas
+an apple @manzana
+a boat @barco
+> Se pone sus botas rojas.
+
+[literal|vf] The boots are green.
+false
+> Las botas son rojas: «my red boots».
+
+[literal|seleccion] What comes after the rain?
+the sun @sol
+the moon @luna
+a fish @pez
+> Cuando la lluvia se detiene, sale el sol.

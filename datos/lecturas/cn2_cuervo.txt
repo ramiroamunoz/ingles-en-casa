@@ -1,0 +1,69 @@
+titulo: The Crow and the Water
+nivel: A1
+grupo: ninos
+tipo: relato
+tema: Fábulas y cuentos
+origen: adaptado
+autor: Esopo
+referencia: Adaptación de la fábula «El cuervo y la jarra», atribuida a Esopo
+licencia: Obra original de dominio público. Adaptación y traducción propias de esta aplicación
+== EN
+It is hot. The crow is thirsty.
+
+He sees a jug. There is water in it!
+
+But the water is too low.
+
+The crow has an idea. He takes a stone.
+
+He drops the stones in the jug. One, two, three, four!
+
+The water comes up. The crow drinks!
+== ES
+Hace calor. El cuervo tiene sed.
+
+Ve una jarra. ¡Hay agua adentro!
+
+Pero el agua está muy abajo.
+
+El cuervo tiene una idea. Toma una piedra.
+
+Deja caer las piedras en la jarra. ¡Una, dos, tres, cuatro!
+
+El agua sube. ¡El cuervo bebe!
+== DIBUJOS
+cuervo
+jarra
+jarra
+piedra
+jarra_piedras
+cuervo
+== GLOSARIO
+it is hot=hace calor; it=eso (a veces no se traduce); is=es, está; hot=caliente; the=el, la, los, las; he=él; sees=ve; a=un, una; there is=hay; there=ahí; in=en; but=pero; too=demasiado; low=bajo; has=tiene; an=un, una; idea=idea; takes=toma; drops=deja caer; one=uno; two=dos; three=tres; four=cuatro; comes up=sube; comes=viene; up=arriba; drinks=bebe
+== VOCABULARIO
+crow | kroʊ | sustantivo | A1 | crows | cuervo | The crow is black. = El cuervo es negro.
+jug | dʒʌɡ | sustantivo | A1 | jugs | jarra | The jug is on the table. = La jarra está en la mesa.
+stone | stoʊn | sustantivo | A1 | stones | piedra | The stone is gray. = La piedra es gris.
+thirsty | ˈθɝsti | adjetivo | A1 | | con sed | I am thirsty. = Tengo sed. | | | En inglés se dice «I am thirsty», no «I have thirst».
+water
+== PREGUNTAS
+[literal|seleccion] What is in the jug?
+water @jarra
+an apple @manzana
+a cat @gato
+> En la jarra hay agua.
+
+[literal|seleccion] What does the crow drop?
+stones @piedra
+boots @botas
+apples @manzanas
+> El cuervo deja caer piedras en la jarra.
+
+[literal|completar] One, two, three, ___!
+four
+4
+> Después de «three» viene «four».
+
+[inferencial|vf] The crow is smart.
+true
+> «Smart» es listo: el cuervo piensa y encuentra una solución.

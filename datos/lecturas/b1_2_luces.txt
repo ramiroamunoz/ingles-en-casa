@@ -1,0 +1,97 @@
+titulo: The Night the Lights Went Out
+nivel: B1
+tipo: relato
+tema: Relaciones personales
+== EN
+The storm had been getting worse since the afternoon. At eight o'clock, just as Sofia was about to finish her history essay, the lights went out. The screen of her computer turned black.
+
+"Not now!" she shouted. She hadn't saved the last two pages.
+
+In the living room, her father was looking for candles, while her younger brother Mateo was trying to use his phone. "There's no internet either," he complained. "What are we supposed to do?"
+
+"We could talk," said their grandfather from his armchair. Nobody could see his face, but they could hear that he was smiling.
+
+At first it felt strange. Then Mateo asked him what people used to do at night when he was a boy. Their grandfather told them about the winter of the great flood, when he and his sister had spent two nights on the roof of the school with a teacher, eleven children and a very bad-tempered goat. Sofia had never heard that story. She couldn't believe that he had put off telling them for so many years.
+
+"Nobody asked," he said simply.
+
+They carried on talking until the candles were almost gone. When the lights suddenly came back on at eleven, everyone blinked. For a moment, nobody moved.
+
+Then Mateo stood up and switched the lights off again. "So," he said, sitting down on the floor, "what happened to the goat?"
+
+The next morning, Sofia didn't try to rewrite her lost pages. She ran into her teacher at the entrance and explained the problem. "I'd like to change my topic," she said. "I've found a better source."
+== ES
+La tormenta venía empeorando desde la tarde. A las ocho, justo cuando Sofía estaba a punto de terminar su ensayo de historia, se fue la luz. La pantalla de su computadora se puso negra.
+
+«¡Ahora no!», gritó. No había guardado las dos últimas páginas.
+
+En la sala, su padre buscaba velas, mientras su hermano menor, Mateo, intentaba usar el teléfono. «Tampoco hay internet», se quejó. «¿Qué se supone que hagamos?».
+
+«Podríamos conversar», dijo el abuelo desde su sillón. Nadie podía verle la cara, pero por la voz se notaba que sonreía.
+
+Al principio resultó extraño. Después, Mateo le preguntó qué solía hacer la gente por la noche cuando él era niño. El abuelo les contó del invierno de la gran inundación, cuando él y su hermana pasaron dos noches en el techo de la escuela con un maestro, once niños y una cabra de muy mal genio. Sofía nunca había oído esa historia. No podía creer que él hubiera dejado pasar tantos años sin contársela.
+
+«Nadie preguntó», dijo él con sencillez.
+
+Siguieron conversando hasta que las velas casi se consumieron. Cuando la luz volvió de pronto a las once, todos parpadearon. Por un momento, nadie se movió.
+
+Entonces Mateo se levantó y volvió a apagar las luces. «Bueno», dijo, y se sentó en el piso, «¿qué pasó con la cabra?».
+
+A la mañana siguiente, Sofía no intentó reescribir las páginas perdidas. Se encontró por casualidad con su profesora en la entrada y le explicó el problema. «Quisiera cambiar de tema», le dijo. «Encontré una fuente mejor».
+== GLOSARIO
+storm=tormenta; worse=peor; since=desde; essay=ensayo; screen=pantalla; shouted=gritó; saved=guardado; candles=velas; while=mientras; younger=menor; either=tampoco; grandfather=abuelo; armchair=sillón; winter=invierno; roof=techo; bad-tempered=de mal genio; goat=cabra; believe=creer; simply=con sencillez; almost=casi; gone=consumidas, desaparecidas; suddenly=de pronto; blinked=parpadearon; floor=piso; happened=pasó; rewrite=reescribir; entrance=entrada; topic=tema; source=fuente; switched=cambió; off=apagado; lights=luces; came back on=volvieron a encenderse; looking for=buscando
+== VOCABULARIO
+go out | ˌɡoʊ ˈaʊt | phrasal verb | B1 | goes out, went out, going out | apagarse (una luz o un fuego) | The fire went out. = El fuego se apagó. | | come on | También significa «salir»: We went out for dinner.
+be about to | bi əˈbaʊt tə | expresión | B1 | was about to, is about to, were about to, are about to, am about to | estar a punto de | The film is about to start. = La película está a punto de empezar. | | | Va seguido del verbo en su forma base.
+complain | kəmˈpleɪn | verbo | B1 | complains, complained, complaining | quejarse | He complained about the noise. = Se quejó del ruido. | | praise | Se dice «complain about» algo y «complain to» alguien.
+be supposed to | bi səˈpoʊst tə | expresión | B1 | are we supposed to, is supposed to, are supposed to, was supposed to, were supposed to | se supone que (deber o expectativa) | You are supposed to wear a helmet. = Se supone que debes usar casco.
+used to | ˈjustə | expresión | B1 | | solía (hábito del pasado) | I used to live in Sucre. = Yo vivía en Sucre. | | | No es lo mismo que «be used to», que significa estar acostumbrado.
+flood | flʌd | sustantivo | B1 | floods | inundación | The flood destroyed the bridge. = La inundación destruyó el puente. | | drought | «oo» suena aquí como la u de «cup».
+put off | ˌpʊt ˈɔf | phrasal verb | B1 | puts off, putting off | aplazar, dejar para después | We put off the meeting. = Aplazamos la reunión. | postpone, delay | bring forward | Si sigue un verbo, lleva -ing: put off telling.
+carry on | ˌkæri ˈɑn | phrasal verb | B1 | carries on, carried on, carrying on | continuar, seguir | Carry on with your work. = Sigue con tu trabajo. | continue, keep going | stop | No confundir con «carry out»: llevar a cabo.
+run into | ˌrʌn ˈɪntu | phrasal verb | B1 | runs into, ran into, running into | encontrarse por casualidad con | I ran into an old friend. = Me encontré con un viejo amigo. | bump into | | También: run into problems, tropezar con problemas.
+== PREGUNTAS
+[literal|seleccion] What was Sofia doing when the lights went out?
+She was writing an essay.
+She was looking for candles.
+She was talking to her grandfather.
+She was playing on her phone.
+> Estaba a punto de terminar su ensayo de historia.
+
+[inferencial|seleccion] How did Mateo's feelings change during the night?
+From bored to interested.
+From happy to angry.
+From frightened to tired.
+From proud to sorry.
+> Empieza quejándose por la falta de internet y termina apagando la luz para seguir oyendo la historia.
+
+[contextual|seleccion] "He had put off telling them" means that he had:
+delayed telling them
+refused to tell them
+forgotten to tell them
+told them many times
+> «Put off» es aplazar. No implica negarse ni olvidar.
+
+[interpretativa|seleccion] What does the grandfather mean by "Nobody asked"?
+The family had never shown interest in his past.
+He was angry about the storm.
+He didn't remember the story well.
+He wanted everybody to go to bed.
+> La frase es breve, pero señala que la conversación faltaba por ambas partes.
+
+[inferencial|seleccion] What is Sofia's "better source"?
+Her grandfather's memories.
+A new website.
+Her teacher's book.
+The two pages she lost.
+> Perdió sus páginas, pero halló un testimonio directo para su trabajo de historia.
+
+[lexica|completar] They ___ on talking until the candles were almost gone.
+carried
+went
+kept
+> «Carry on», «go on» y «keep on» seguidos de -ing expresan que una acción continúa.
+
+[lexica|ordenar] Put the words in order. (La película está a punto de empezar.)
+The film is about to start
+> «Be about to» + verbo en forma base.

@@ -1,0 +1,108 @@
+titulo: A Truth Universally Acknowledged
+nivel: C1
+tipo: relato
+tema: Literatura clásica
+origen: clasico
+autor: Jane Austen
+referencia: Austen, J. (1813). Pride and Prejudice (capítulo 1, fragmento). Edición digital de Standard Ebooks: https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice
+licencia: Dominio público. Traducción al español propia de esta aplicación
+== EN
+It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.
+
+However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.
+
+“My dear Mr. Bennet,” said his lady to him one day, “have you heard that Netherfield Park is let at last?”
+Mr. Bennet replied that he had not.
+“But it is,” returned she; “for Mrs. Long has just been here, and she told me all about it.”
+Mr. Bennet made no answer.
+“Do not you want to know who has taken it?” cried his wife impatiently.
+“You want to tell me, and I have no objection to hearing it.”
+This was invitation enough.
+
+“Why, my dear, you must know, Mrs. Long says that Netherfield is taken by a young man of large fortune from the north of England; that he came down on Monday in a chaise and four to see the place, and was so much delighted with it that he agreed with Mr. Morris immediately; that he is to take possession before Michaelmas, and some of his servants are to be in the house by the end of next week.”
+
+“What is his name?”
+“Bingley.”
+“Is he married or single?”
+“Oh! single, my dear, to be sure! A single man of large fortune; four or five thousand a year. What a fine thing for our girls!”
+
+“How so? how can it affect them?”
+“My dear Mr. Bennet,” replied his wife, “how can you be so tiresome! You must know that I am thinking of his marrying one of them.”
+“Is that his design in settling here?”
+“Design! nonsense, how can you talk so! But it is very likely that he may fall in love with one of them, and therefore you must visit him as soon as he comes.”
+== ES
+Es una verdad universalmente reconocida que un hombre soltero, dueño de una buena fortuna, ha de necesitar una esposa.
+
+Por poco que se conozcan los sentimientos o las opiniones de un hombre así cuando llega por primera vez a un vecindario, esta verdad está tan arraigada en la mente de las familias de los alrededores que se lo considera propiedad legítima de alguna de sus hijas.
+
+«Mi querido señor Bennet», le dijo un día su esposa, «¿ha oído que por fin se ha alquilado Netherfield Park?».
+El señor Bennet respondió que no.
+«Pues así es», replicó ella, «porque la señora Long acaba de estar aquí y me lo ha contado todo».
+El señor Bennet no contestó.
+«¿No quiere saber quién lo ha alquilado?», exclamó su esposa con impaciencia.
+«Usted quiere contármelo, y no tengo inconveniente en oírlo».
+Eso bastó como invitación.
+
+«Pues sepa, querido, que la señora Long dice que Netherfield lo ha alquilado un joven muy rico del norte de Inglaterra; que vino el lunes en un coche de cuatro caballos a ver el lugar, y le gustó tanto que enseguida se puso de acuerdo con el señor Morris; que se instalará antes de San Miguel, y que algunos de sus criados estarán en la casa a fines de la próxima semana».
+
+«¿Cómo se llama?».
+«Bingley».
+«¿Es casado o soltero?».
+«¡Oh, soltero, querido, por supuesto! Un soltero de gran fortuna; cuatro o cinco mil al año. ¡Qué cosa tan buena para nuestras hijas!».
+
+«¿Cómo es eso? ¿En qué puede afectarlas?».
+«Mi querido señor Bennet», respondió su esposa, «¡cómo puede ser tan pesado! Debe saber que estoy pensando en que se case con una de ellas».
+«¿Es ese su propósito al instalarse aquí?».
+«¡Propósito! ¡Tonterías, cómo puede hablar así! Pero es muy probable que se enamore de una de ellas y, por lo tanto, debe usted visitarlo en cuanto llegue».
+== GLOSARIO
+truth=verdad; universally=universalmente; possession=posesión; fortune=fortuna; wife=esposa; feelings=sentimientos; views=opiniones; entering=entrar; neighbourhood=vecindario; fixed=fijada; surrounding=de los alrededores; considered=considerado; property=propiedad; daughters=hijas; lady=esposa, señora; heard=oído; replied=respondió; returned=replicó; taken=alquilado; impatiently=con impaciencia; invitation=invitación; enough=suficiente; servants=criados; delighted=encantado; agreed=se puso de acuerdo; immediately=de inmediato; single=soltero; married=casado; affect=afectar; nonsense=tonterías; therefore=por lo tanto; visit=visitar; chaise and four=coche tirado por cuatro caballos; michaelmas=fiesta de San Miguel, 29 de septiembre; marrying=casarse; likely=probable; settling=instalarse; however little=por poco que; place=lugar
+== VOCABULARIO
+acknowledge | əkˈnɑlɪdʒ | verbo | C1 | acknowledges, acknowledged, acknowledging | reconocer, admitir | He acknowledged his mistake. = Reconoció su error. | recognize, admit | deny
+be in want of | bi ɪn ˈwɑnt əv | expresión | C1 | in want of | necesitar, carecer de (uso antiguo) | The house is in want of repair. = La casa necesita reparaciones. | need, lack | | No equivale a «want» (querer). De ahí parte de la ironía de la frase inicial.
+rightful | ˈraɪtfəl | adjetivo | C1 | | legítimo | She is the rightful owner. = Ella es la dueña legítima. | legitimate | unlawful
+let | lɛt | verbo | C1 | lets, letting | alquilar, dar en alquiler (uso británico) | The flat is let to students. = El departamento está alquilado a estudiantes. | rent out | | Con este sentido, «let» es también el participio: is let.
+have no objection to | hæv ˌnoʊ əbˈdʒɛkʃən tə | expresión | C1 | has no objection to, had no objection to | no tener inconveniente en | I have no objection to waiting. = No tengo inconveniente en esperar. | not mind | object to | Va seguido de -ing o de un sustantivo.
+tiresome | ˈtaɪɚsəm | adjetivo | C1 | | pesado, fastidioso | What a tiresome child! = ¡Qué niño tan pesado! | annoying, tedious | | «Tired» es cansado; «tiresome», que cansa a los demás.
+design | dɪˈzaɪn | sustantivo | C1 | designs | propósito, intención (uso antiguo) | It happened by design, not by accident. = Ocurrió a propósito, no por accidente. | intention, purpose | | El uso actual más común es «diseño». La expresión «by design» conserva el sentido antiguo.
+== PREGUNTAS
+[literal|seleccion] What news does Mrs. Bennet bring?
+A rich young man has rented a house nearby.
+One of her daughters is getting married.
+Mrs. Long is moving to the north.
+Mr. Morris has sold his horses.
+> «Netherfield is taken by a young man of large fortune».
+
+[interpretativa|seleccion] What is ironic about the first sentence?
+It presents a family wish as if it were a universal law.
+It says that rich men are unhappy.
+It is spoken by Mr. Bingley.
+It criticizes unmarried women.
+> El segundo párrafo lo confirma: son las familias quienes deciden que el soltero «necesita» una esposa.
+
+[inferencial|seleccion] What does Mr. Bennet's behavior in the conversation suggest?
+He enjoys teasing his wife.
+He is seriously ill.
+He already knows Mr. Bingley.
+He wants to move to Netherfield.
+> Contesta poco y finge no entender: «How so? how can it affect them?».
+
+[contextual|seleccion] "Netherfield Park is let at last" means that the house has been:
+rented
+sold
+abandoned
+allowed to open
+> «Let» significa aquí «alquilado», un uso todavía vigente en inglés británico.
+
+[critica|seleccion] In "rightful property of some one or other of their daughters", the author reverses the usual idea of her time because:
+the man, not the woman, is treated as property
+the daughters buy a house
+the family has no money
+the man chooses freely
+> El humor consiste en presentar al hombre como la propiedad en disputa.
+
+[lexica|seleccion] In modern English, "Is that his design in settling here?" could be expressed as:
+Is that why he is moving here?
+Did he draw the house?
+Does he like the style of the house?
+Has he settled the bill?
+> «Design» equivale aquí a «purpose» o «intention».

@@ -1,0 +1,74 @@
+titulo: The Lion and the Mouse
+nivel: A1
+grupo: ninos
+tipo: relato
+tema: Fábulas y cuentos
+origen: adaptado
+autor: Esopo
+referencia: Adaptación de la fábula «El león y el ratón», atribuida a Esopo
+licencia: Obra original de dominio público. Adaptación y traducción propias de esta aplicación
+== EN
+A big lion sleeps.
+
+A little mouse runs on his nose.
+
+The lion is angry. "Please, let me go!" says the mouse.
+
+The lion lets the mouse go.
+
+One day, the lion is in a net. He can't get out!
+
+The mouse bites the net. The lion is free!
+
+"Thank you, little friend," says the lion.
+== ES
+Un león grande duerme.
+
+Un ratoncito corre sobre su nariz.
+
+El león está enojado. «¡Por favor, déjame ir!», dice el ratón.
+
+El león deja ir al ratón.
+
+Un día, el león está en una red. ¡No puede salir!
+
+El ratón muerde la red. ¡El león está libre!
+
+«Gracias, amiguito», dice el león.
+== DIBUJOS
+leon
+raton
+leon
+raton
+leon_red
+raton
+leon
+== GLOSARIO
+a=un, una; big=grande; sleeps=duerme; little=pequeño; runs=corre; on=sobre; his=su; nose=nariz; the=el, la; is=está; angry=enojado; please=por favor; says=dice; lets=deja; go=ir; one=uno, un; day=día; in=en; he=él; can't=no puede; get out=salir; bites=muerde; free=libre; thank you=gracias; thank=agradecer; you=tú, a ti; friend=amigo; me=me, a mí; out=afuera; get=lograr
+== VOCABULARIO
+lion | ˈlaɪən | sustantivo | A1 | lions | león | The lion is big. = El león es grande.
+mouse | maʊs | sustantivo | A1 | mice | ratón | The mouse is little. = El ratón es pequeño. | | | Un ratón: mouse. Dos ratones: mice.
+net | nɛt | sustantivo | A1 | nets | red | The fish is in the net. = El pez está en la red.
+let go | ˌlɛt ˈɡoʊ | expresión | A1 | let me go, lets go | soltar, dejar ir | Let me go! = ¡Suéltame!
+== PREGUNTAS
+[literal|seleccion] Who is big?
+the lion @leon
+the mouse @raton
+the bird @pajaro
+> El león es grande: «a big lion».
+
+[literal|seleccion] Where is the lion one day?
+in a net @leon_red
+in a boat @barco
+in a house @casa
+> El león queda atrapado en una red.
+
+[literal|seleccion] Who helps the lion?
+the mouse @raton
+the cat @gato
+the fish @pez
+> El ratoncito muerde la red.
+
+[interpretativa|vf] A little friend can help a big friend.
+true
+> Esa es la enseñanza de la fábula: los pequeños también pueden ayudar.

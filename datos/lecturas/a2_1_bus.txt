@@ -1,0 +1,72 @@
+titulo: The Wrong Bus
+nivel: A2
+tipo: relato
+tema: Viajes
+== EN
+Last summer, Carla visited her cousin in a city by the sea. On the second day, her cousin had to work, so Carla decided to go to the beach alone. "It's easy," her cousin said. "Take bus number 16 and get off at the last stop."
+
+Carla waited at the bus stop for ten minutes. When a bus came, she got on quickly and sat by the window. She put on her headphones and looked at the streets. After half an hour, she began to worry. There were no hotels and no people with towels. There were only fields and cows.
+
+She asked the driver, "Excuse me, is this the bus to the beach?" The driver laughed. "No, this is number 19! We're going to a village in the mountains."
+
+At first, Carla was angry with herself. But the driver was kind. He told her about the village, and she found out that there was a cheese festival that day. She decided to stay on the bus.
+
+She spent the afternoon with friendly people, tried seven kinds of cheese and danced in the square. In the evening, her cousin asked, "So, how was the beach?" Carla smiled and gave her a bag of cheese. "I never got there," she said. "It was the best day of my trip."
+== ES
+El verano pasado, Carla visitó a su prima en una ciudad junto al mar. El segundo día su prima tenía que trabajar, así que Carla decidió ir sola a la playa. «Es fácil», dijo su prima. «Toma el autobús número 16 y bájate en la última parada».
+
+Carla esperó diez minutos en la parada. Cuando llegó un autobús, subió rápidamente y se sentó junto a la ventana. Se puso los audífonos y miró las calles. Después de media hora empezó a preocuparse. No había hoteles ni gente con toallas. Solo había campos y vacas.
+
+Le preguntó al conductor: «Disculpe, ¿este es el autobús que va a la playa?». El conductor se rio. «¡No, este es el número 19! Vamos a un pueblo en las montañas».
+
+Al principio, Carla se enojó consigo misma. Pero el conductor era amable. Le habló del pueblo, y ella se enteró de que ese día había un festival de quesos. Decidió quedarse en el autobús.
+
+Pasó la tarde con gente simpática, probó siete tipos de queso y bailó en la plaza. Por la noche, su prima le preguntó: «Y, ¿qué tal la playa?». Carla sonrió y le dio una bolsa de quesos. «Nunca llegué», le dijo. «Fue el mejor día de mi viaje».
+== GLOSARIO
+last=último, pasado; summer=verano; cousin=prima, primo; sea=mar; second=segundo; decided=decidió; beach=playa; alone=sola, solo; easy=fácil; stop=parada; waited=esperó; quickly=rápidamente; sat=se sentó; window=ventana; headphones=audífonos; streets=calles; half an hour=media hora; began=empezó; towels=toallas; fields=campos; cows=vacas; driver=conductor; laughed=se rio; mountains=montañas; angry=enojada; herself=sí misma; told=contó; festival=festival; stay=quedarse; afternoon=tarde; friendly=amable, simpático; kinds=tipos; danced=bailó; square=plaza; evening=noche (temprano); bag=bolsa; best=mejor; trip=viaje; gave=dio; only=solo; wrong=equivocado; put on=se puso
+== VOCABULARIO
+get on | ˌɡɛt ˈɑn | phrasal verb | A2 | gets on, got on, getting on | subir (a un autobús, tren o avión) | We got on the train at noon. = Subimos al tren al mediodía. | board | get off | Con autos se dice «get in».
+get off | ˌɡɛt ˈɔf | phrasal verb | A2 | gets off, got off, getting off | bajar (de un autobús, tren o avión) | Get off at the next stop. = Bájate en la próxima parada. | | get on | Con autos se dice «get out of».
+worry | ˈwɝi | verbo | A2 | worries, worried, worrying | preocuparse | Don't worry about me. = No te preocupes por mí. | | relax
+find out | ˌfaɪnd ˈaʊt | phrasal verb | A2 | finds out, found out, finding out | enterarse, averiguar | I found out the truth. = Me enteré de la verdad. | discover, learn | | «Find» es encontrar un objeto; «find out» es obtener una información.
+at first | æt ˈfɝst | expresión | A2 | | al principio | At first, the job was hard. = Al principio, el trabajo era difícil. | initially | in the end | «First» ordena pasos; «at first» anuncia que después algo cambió.
+kind | kaɪnd | adjetivo | A2 | kinder | amable, bondadoso | She is kind to everyone. = Es amable con todos. | nice, friendly | unkind, cruel | Como sustantivo significa «tipo, clase».
+village | ˈvɪlɪdʒ | sustantivo | A2 | villages | pueblo pequeño, aldea | He was born in a small village. = Nació en un pueblo pequeño. | | city
+spend | spɛnd | verbo | A2 | spends, spent, spending | pasar (tiempo); gastar (dinero) | We spent a week in Lima. = Pasamos una semana en Lima. | | save
+== PREGUNTAS
+[literal|seleccion] Why did Carla go out alone?
+Her cousin had to work.
+Her cousin was ill.
+She didn't like her cousin.
+She wanted to buy cheese.
+> «Her cousin had to work, so Carla decided to go to the beach alone».
+
+[literal|completar] Carla needed bus number 16, but she got on number ___.
+19
+nineteen
+> El conductor se lo aclara: «this is number 19».
+
+[inferencial|seleccion] Why did Carla begin to worry on the bus?
+She saw nothing that looked like a beach.
+The bus was very slow.
+She lost her headphones.
+The driver was angry.
+> Había campos y vacas, pero ni hoteles ni toallas: las señales no correspondían a una playa.
+
+[contextual|seleccion] In the text, "she found out" means that she:
+got new information
+got lost
+left the bus
+found an object
+> «Find out» es enterarse de algo. Para objetos se usa solo «find».
+
+[lexica|vf] "Get off the bus" means to go inside the bus.
+false
+> «Get off» es bajar. Para subir se usa «get on».
+
+[interpretativa|seleccion] What is the main idea of the story?
+A mistake can become a good experience.
+Buses are not a safe way to travel.
+You should always travel with family.
+Beaches are better than mountains.
+> Carla se equivocó de autobús y terminó teniendo el mejor día del viaje.

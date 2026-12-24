@@ -1,0 +1,66 @@
+titulo: The Little Boat
+nivel: A1
+grupo: ninos
+tipo: relato
+tema: La naturaleza
+== EN
+This is my little boat.
+
+My boat is on the water.
+
+A fish says hello.
+
+A bird says hello, too.
+
+Oh no! Here comes the rain.
+
+Go home, little boat!
+== ES
+Este es mi barquito.
+
+Mi barco está en el agua.
+
+Un pez dice hola.
+
+Un pájaro también dice hola.
+
+¡Oh, no! Aquí viene la lluvia.
+
+¡Vete a casa, barquito!
+== DIBUJOS
+barco
+mar
+pez
+pajaro
+nube
+casa
+== GLOSARIO
+this=este, esta; is=es, está; my=mi; little=pequeño; on=en, sobre; the=el, la; a=un, una; says=dice; hello=hola; too=también; oh=oh; no=no; here=aquí; comes=viene; go=ve, vete; home=casa, hogar
+== VOCABULARIO
+boat | boʊt | sustantivo | A1 | boats | barco, bote | The boat is on the water. = El barco está en el agua.
+fish | fɪʃ | sustantivo | A1 | fishes | pez | The fish is orange. = El pez es anaranjado.
+bird
+water
+rain
+== PREGUNTAS
+[literal|seleccion] Where is the boat?
+on the water @mar
+in the house @casa
+on the bed @cama
+> El barco está en el agua.
+
+[literal|seleccion] Who says hello first?
+the fish @pez
+the bird @pajaro
+the cat @gato
+> Primero saluda el pez y después el pájaro.
+
+[literal|vf] The rain comes.
+true
+> «Here comes the rain»: aquí viene la lluvia.
+
+[inferencial|seleccion] Why does the boat go home?
+because of the rain @nube
+because of the sun @sol
+because of the apple @manzana
+> El barquito vuelve a casa porque empieza a llover.

@@ -1,0 +1,65 @@
+titulo: My Cat Milo
+nivel: A1
+grupo: ninos
+tipo: relato
+tema: Animales
+== EN
+I have a cat.
+
+His name is Milo.
+
+Milo plays with a red ball.
+
+He sees a blue bird.
+
+Now Milo is tired. He sleeps on my bed.
+
+Good night, Milo!
+== ES
+Tengo un gato.
+
+Se llama Milo.
+
+Milo juega con una pelota roja.
+
+Ve un pájaro azul.
+
+Ahora Milo está cansado. Duerme en mi cama.
+
+¡Buenas noches, Milo!
+== DIBUJOS
+gato
+gato
+pelota
+pajaro
+cama
+luna
+== GLOSARIO
+i=yo; have=tengo; a=un, una; his=su (de él); name=nombre; is=es, está; with=con; red=rojo, roja; he=él; sees=ve; blue=azul; now=ahora; tired=cansado; on=en, sobre; my=mi; good night=buenas noches; good=bueno, buena; night=noche; plays=juega; sleeps=duerme
+== VOCABULARIO
+cat | kæt | sustantivo | A1 | cats | gato | The cat is orange. = El gato es anaranjado.
+ball | bɔl | sustantivo | A1 | balls | pelota | The ball is red. = La pelota es roja.
+bird | bɝd | sustantivo | A1 | birds | pájaro | The bird is blue. = El pájaro es azul.
+bed | bɛd | sustantivo | A1 | beds | cama | I sleep in my bed. = Duermo en mi cama.
+== PREGUNTAS
+[literal|seleccion] What is Milo?
+a cat @gato
+a bird @pajaro
+a fish @pez
+> Milo es un gato: «I have a cat».
+
+[literal|seleccion] What does Milo play with?
+a ball @pelota
+an umbrella @paraguas
+a boat @barco
+> Milo juega con una pelota roja.
+
+[literal|vf] The bird is blue.
+true
+> El cuento dice «a blue bird»: un pájaro azul.
+
+[literal|seleccion] Where does Milo sleep?
+on the bed @cama
+in the tree @arbol
+on the boat @barco
+> Milo duerme en la cama.

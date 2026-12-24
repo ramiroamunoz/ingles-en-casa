@@ -1,0 +1,64 @@
+ALTER TABLE entradas ADD COLUMN uso ENUM('','S','I','N') NOT NULL DEFAULT '';
+--;
+ALTER TABLE entradas ADD COLUMN estructura VARCHAR(200) NOT NULL DEFAULT '';
+--;
+ALTER TABLE textos ADD COLUMN portada VARCHAR(40) NOT NULL DEFAULT '';
+--;
+ALTER TABLE opciones MODIFY tipo ENUM('nivel','si_no','numero','una','varias','lista') NOT NULL;
+--;
+ALTER TABLE diccionario_personal ADD COLUMN paso TINYINT UNSIGNED NOT NULL DEFAULT 0;
+--;
+ALTER TABLE diccionario_personal ADD COLUMN proximo DATE NULL;
+--;
+ALTER TABLE diccionario_personal ADD COLUMN repasada DATETIME NULL;
+--;
+ALTER TABLE diccionario_personal ADD COLUMN aciertos INT UNSIGNED NOT NULL DEFAULT 0;
+--;
+ALTER TABLE diccionario_personal ADD COLUMN fallos INT UNSIGNED NOT NULL DEFAULT 0;
+--;
+ALTER TABLE diccionario_personal ADD COLUMN aprendida DATETIME NULL;
+--;
+CREATE TABLE IF NOT EXISTS correcciones (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  entrada_id INT UNSIGNED NOT NULL,
+  incorrecta VARCHAR(400) NOT NULL,
+  correcta VARCHAR(400) NOT NULL,
+  explicacion VARCHAR(400) NOT NULL DEFAULT '',
+  FOREIGN KEY (entrada_id) REFERENCES entradas(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+--;
+CREATE TABLE IF NOT EXISTS sesiones_repaso (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  usuario_id INT UNSIGNED NOT NULL,
+  cola MEDIUMTEXT NOT NULL,
+  posicion INT UNSIGNED NOT NULL DEFAULT 0,
+  iniciada DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  terminada DATETIME NULL,
+  segundos INT UNSIGNED NOT NULL DEFAULT 0,
+  KEY (usuario_id, terminada),
+  FOREIGN KEY (usuario_id) REFERENCES usuarios(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+--;
+CREATE TABLE IF NOT EXISTS repasos (
+  id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  usuario_id INT UNSIGNED NOT NULL,
+  sesion_id INT UNSIGNED NOT NULL,
+  palabra_id INT UNSIGNED NULL,
+  termino VARCHAR(80) NOT NULL,
+  modalidad VARCHAR(20) NOT NULL,
+  correcta TINYINT(1) NOT NULL,
+  creado DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  KEY (usuario_id, creado),
+  FOREIGN KEY (usuario_id) REFERENCES usuarios(id) ON DELETE CASCADE,
+  FOREIGN KEY (sesion_id) REFERENCES sesiones_repaso(id) ON DELETE CASCADE,
+  FOREIGN KEY (palabra_id) REFERENCES diccionario_personal(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+--;
+CREATE TABLE IF NOT EXISTS historial_nivel (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  usuario_id INT UNSIGNED NOT NULL,
+  nivel VARCHAR(3) NOT NULL,
+  creado DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  KEY (usuario_id, creado),
+  FOREIGN KEY (usuario_id) REFERENCES usuarios(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

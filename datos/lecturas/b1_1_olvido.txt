@@ -1,0 +1,78 @@
+titulo: Why We Forget New Words
+nivel: B1
+tipo: divulgacion
+tema: Psicología
+== EN
+You learn ten new words on Monday. By Thursday, you can only remember three. Is something wrong with your memory? Probably not. Forgetting is what a healthy brain normally does.
+
+In the 1880s, a German psychologist called Hermann Ebbinghaus carried out a long series of experiments on himself. He learned lists of meaningless syllables and then tested how much he remembered after different periods of time. He found out that most forgetting happens soon after learning. After that, we continue to forget, but much more slowly.
+
+This explains why studying for five hours the night before an exam is a poor strategy. You may pass the exam, but the information will soon fade. A better idea is to spread the same amount of time over several days. Each time you go over a word just as it is beginning to disappear, the memory becomes stronger.
+
+There is another useful trick: test yourself. Many students read their notes again and again because it feels easy. However, reading is not the same as remembering. If you close the book and try to bring the word back to mind, you are practicing exactly what you will need to do in a real conversation.
+
+So don't give up when you forget a word. Look at it again, use it in a sentence, and come back to it in a few days. Forgetting is not the end of learning. It is part of it.
+== ES
+El lunes aprende diez palabras nuevas. El jueves solo recuerda tres. ¿Le pasa algo a su memoria? Probablemente no. Olvidar es lo que normalmente hace un cerebro sano.
+
+En la década de 1880, un psicólogo alemán llamado Hermann Ebbinghaus realizó una larga serie de experimentos consigo mismo. Aprendía listas de sílabas sin significado y después comprobaba cuánto recordaba tras distintos períodos. Descubrió que la mayor parte del olvido ocurre poco después de aprender. Luego seguimos olvidando, pero mucho más despacio.
+
+Esto explica por qué estudiar cinco horas la noche antes de un examen es una mala estrategia. Quizá apruebe, pero la información pronto se desvanecerá. Es mejor repartir ese mismo tiempo en varios días. Cada vez que repasa una palabra justo cuando empieza a desaparecer, el recuerdo se fortalece.
+
+Hay otro truco útil: ponerse a prueba. Muchos estudiantes leen sus apuntes una y otra vez porque les resulta fácil. Sin embargo, leer no es lo mismo que recordar. Si cierra el libro e intenta traer la palabra a la mente, está practicando exactamente lo que necesitará hacer en una conversación real.
+
+Así que no se rinda cuando olvide una palabra. Mírela otra vez, úsela en una oración y vuelva a ella en unos días. Olvidar no es el final del aprendizaje. Es parte de él.
+== GLOSARIO
+forget=olvidar; words=palabras; remember=recordar; wrong=mal; memory=memoria, recuerdo; probably=probablemente; healthy=sano; brain=cerebro; german=alemán; psychologist=psicólogo; series=serie; himself=sí mismo; syllables=sílabas; tested=comprobó; periods=períodos; happens=ocurre; slowly=lentamente; explains=explica; strategy=estrategia; pass=aprobar; amount=cantidad; several=varios; disappear=desaparecer; stronger=más fuerte; useful=útil; trick=truco; yourself=usted mismo; notes=apuntes; practicing=practicando; sentence=oración; end=final; learning=aprendizaje
+== VOCABULARIO
+carry out | ˌkæri ˈaʊt | phrasal verb | B1 | carries out, carried out, carrying out | llevar a cabo, realizar | They carried out a survey. = Realizaron una encuesta. | conduct, perform | | Es frecuente en textos académicos. «Carry on» significa otra cosa: continuar.
+find out
+meaningless | ˈminɪŋləs | adjetivo | B1 | | sin significado, sin sentido | It was a meaningless word. = Era una palabra sin significado. | | meaningful
+fade | feɪd | verbo | B1 | fades, faded, fading | desvanecerse, perder intensidad | The colors faded in the sun. = Los colores se desvanecieron con el sol. | disappear slowly | grow stronger
+spread | sprɛd | verbo | B1 | spreads, spreading | repartir, distribuir; extender | Spread the payments over a year. = Reparta los pagos en un año. | distribute | concentrate | El pasado es igual: spread.
+go over | ˌɡoʊ ˈoʊvɚ | phrasal verb | B1 | goes over, went over, going over | repasar, revisar | Let's go over the plan again. = Repasemos el plan otra vez. | review
+however | haʊˈɛvɚ | conector | B1 | | sin embargo | It's expensive. However, it works well. = Es caro. Sin embargo, funciona bien. | but, nevertheless | | Suele ir al comienzo de la oración y seguido de coma.
+give up | ˌɡɪv ˈʌp | phrasal verb | B1 | gives up, gave up, given up, giving up | rendirse; dejar de hacer algo | Don't give up now. = No te rindas ahora. | quit, stop trying | keep going, carry on | Para hábitos va seguido de -ing: He gave up smoking.
+== PREGUNTAS
+[literal|seleccion] What did Ebbinghaus study?
+How quickly we forget what we learn.
+How children learn to speak.
+How the brain sleeps.
+How to teach German.
+> Medía cuánto recordaba después de distintos períodos.
+
+[literal|vf] According to the text, we forget most slowly just after we learn something.
+false
+> Es al revés: la mayor parte del olvido ocurre poco después de aprender.
+
+[inferencial|seleccion] Two students study for three hours. Which one will probably remember more next month?
+The one who studies one hour on three different days.
+The one who studies three hours in one night.
+The one who reads the notes most quickly.
+There will be no difference.
+> El texto recomienda repartir el mismo tiempo en varios días.
+
+[contextual|seleccion] In "the information will soon fade", "fade" means:
+slowly disappear
+become clearer
+arrive
+become important
+> El contexto lo indica: es la consecuencia negativa de estudiar todo la noche anterior.
+
+[lexica|completar] Don't ___ up when you forget a word.
+give
+> «Give up» es rendirse.
+
+[critica|seleccion] The writer says that reading notes again "feels easy". Why is this a problem?
+It can make students believe they remember more than they do.
+Easy things are always boring.
+Students should never read their notes.
+Notes are usually full of mistakes.
+> El autor distingue entre leer y recordar: la facilidad al releer puede confundirse con saber.
+
+[interpretativa|seleccion] What is the writer's main purpose?
+To encourage readers and give them better study methods.
+To describe the life of Ebbinghaus.
+To show that exams are useless.
+To prove that some people have a bad memory.
+> El tono es alentador y cada párrafo ofrece una forma práctica de estudiar.

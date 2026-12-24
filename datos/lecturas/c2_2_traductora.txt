@@ -1,0 +1,84 @@
+titulo: The Translator's Margin
+nivel: C2
+tipo: relato
+tema: Lengua y cultura
+== EN
+The word was four letters long and it had cost her two weeks. Irene had circled it on the first morning, breezily, as one circles a restaurant on a map, and by now the pencil had worn a groove in the paper. Everything around it had been rendered: the rain, the train, the quarrel in the dining car. The word sat in the midst of her Spanish like a pebble in a shoe.
+
+It was "home". A child could have translated it, and that was the trouble. The novelist had used it nineteen times, and on each occasion it leaned a little further from the house and a little closer to something for which Irene had only makeshift names. "Casa" had walls but no warmth. "Hogar" had warmth, though of a rather varnished sort, the kind one finds embroidered on cushions. When the old man on the train said that he was going home, he was travelling to a town that had been under water for thirty years.
+
+Her editor, a brisk and affectionate man, was of the view that she was splitting hairs. "Readers don't notice these things," he told her over the telephone. She refrained from pointing out that readers notice all manner of things without knowing that they have done so, much as one notices, on entering a room, that people have just stopped arguing.
+
+On the fifteenth day she did what she ought to have done at the outset. She read the book aloud, from the first page, to the empty kitchen, and she listened not for the word but for the breath that came before it. The old man always paused. Eighteen times the author had written a comma there; once, on the final page, she had not.
+
+Irene put down her pencil. The translation, it turned out, was not to be found in the dictionary, nor in any of the eleven notebooks. For eighteen of the nineteen she wrote "mi casa" and let the comma do its quiet work. For the last she wrote nothing but "volver".
+
+No reviewer would ever mention it. One, indeed, would praise the novel's "transparent" Spanish, as if transparency were a thing one stumbled upon, and not a window that someone had stood at for fifteen days, breathing on the glass and rubbing it clean.
+== ES
+La palabra tenía cuatro letras y le había costado dos semanas. Irene la había encerrado en un círculo la primera mañana, con ligereza, como quien marca un restaurante en un mapa, y a estas alturas el lápiz había abierto un surco en el papel. Todo lo que la rodeaba estaba ya traducido: la lluvia, el tren, la disputa en el vagón comedor. La palabra seguía en medio de su español como una piedrita en el zapato.
+
+Era «home». Un niño podría haberla traducido, y ese era el problema. La novelista la había usado diecinueve veces, y en cada ocasión se inclinaba un poco más lejos de la casa y un poco más cerca de algo para lo que Irene solo tenía nombres provisionales. «Casa» tenía paredes, pero no calor. «Hogar» tenía calor, aunque de un tipo más bien barnizado, de esos que se encuentran bordados en los cojines. Cuando el viejo del tren decía que volvía a casa, viajaba a un pueblo que llevaba treinta años bajo el agua.
+
+Su editor, un hombre enérgico y afectuoso, opinaba que ella le buscaba tres pies al gato. «Los lectores no notan esas cosas», le dijo por teléfono. Ella se abstuvo de señalar que los lectores notan toda clase de cosas sin saber que lo han hecho, del mismo modo que uno nota, al entrar en una habitación, que la gente acaba de dejar de discutir.
+
+El decimoquinto día hizo lo que debió haber hecho desde el principio. Leyó el libro en voz alta, desde la primera página, ante la cocina vacía, y no prestó oído a la palabra, sino a la respiración que la precedía. El viejo siempre hacía una pausa. Dieciocho veces la autora había puesto allí una coma; una vez, en la última página, no.
+
+Irene dejó el lápiz. Resultó que la traducción no estaba en el diccionario ni en ninguno de los once cuadernos. En dieciocho de las diecinueve escribió «mi casa» y dejó que la coma hiciera su callado trabajo. En la última escribió solamente «volver».
+
+Ningún crítico lo mencionaría jamás. Uno, de hecho, elogiaría el español «transparente» de la novela, como si la transparencia fuera algo con lo que uno se topa, y no una ventana ante la cual alguien había pasado quince días de pie, echando el aliento sobre el vidrio y frotándolo hasta dejarlo limpio.
+== GLOSARIO
+weeks=semanas; circled=encerrado en un círculo; breezily=con ligereza; pencil=lápiz; worn=desgastado; groove=surco; quarrel=disputa; dining car=vagón comedor; pebble=piedrita; trouble=problema; novelist=novelista; leaned=se inclinaba; walls=paredes; warmth=calor, calidez; varnished=barnizado; embroidered=bordado; cushions=cojines; editor=editor; brisk=enérgico; affectionate=afectuoso; notice=notan; pointing out=señalar; all manner of=toda clase de; arguing=discutiendo; aloud=en voz alta; empty=vacía; breath=aliento, respiración; paused=hacía una pausa; comma=coma; turned out=resultó; notebooks=cuadernos; reviewer=crítico; praise=elogiar; indeed=de hecho; glass=vidrio; rubbing=frotando; margin=margen; translator's=de la traductora; ought=debería; put down=dejó
+== VOCABULARIO
+render | ˈrɛndɚ | verbo | C2 | renders, rendered, rendering | traducir, verter (a otra lengua) | The poem was rendered into French. = El poema fue vertido al francés. | translate | | En otros contextos significa «volver, dejar»: It rendered him speechless.
+in the midst of | ɪn ðə ˈmɪdst əv | expresión | C2 | | en medio de | She was in the midst of a crisis. = Estaba en medio de una crisis. | in the middle of
+makeshift | ˈmeɪkˌʃɪft | adjetivo | C2 | | provisional, improvisado | They slept in a makeshift tent. = Durmieron en una carpa improvisada. | improvised | permanent
+split hairs | ˌsplɪt ˈhɛrz | expresión | C2 | splits hairs, splitting hairs | hilar demasiado fino, buscarle tres pies al gato | That's just splitting hairs. = Eso es hilar demasiado fino. | quibble, nitpick
+refrain from | rɪˈfreɪn frəm | phrasal verb | C2 | refrains from, refrained from, refraining from | abstenerse de | Please refrain from smoking. = Por favor, absténgase de fumar. | abstain from | | Va seguido de -ing. Como sustantivo, «refrain» es estribillo.
+at the outset | æt ði ˈaʊtˌsɛt | expresión | C2 | | al comienzo, desde el principio | He made it clear at the outset. = Lo dejó claro desde el principio. | at the beginning | at the end
+stumble upon | ˌstʌmbəl əˈpɑn | phrasal verb | C2 | stumbles upon, stumbled upon, stumbling upon, stumble on, stumbled on | toparse con, hallar por casualidad | They stumbled upon an old letter. = Se toparon con una carta antigua. | come across | search for
+== PREGUNTAS
+[literal|seleccion] Why was "home" difficult to translate?
+Its meaning shifted slightly each time it was used.
+It was an unusual word.
+The novelist had misspelled it.
+The dictionary did not include it.
+> En cada ocasión se alejaba un poco más de la casa física.
+
+[inferencial|seleccion] What do we learn about the old man's town?
+It no longer exists above water.
+It is by the sea.
+It is famous for its trains.
+It is where Irene was born.
+> Lleva treinta años bajo el agua, y por eso «volver a casa» es imposible en sentido literal.
+
+[interpretativa|seleccion] The comparison with a room where people "have just stopped arguing" suggests that readers:
+sense things they cannot explain
+dislike arguments
+enter books too quickly
+prefer silent characters
+> Es la réplica de Irene a su editor: el efecto se percibe aunque no se identifique su causa.
+
+[contextual|seleccion] The editor thought Irene was "splitting hairs". He thought she was:
+worrying about unimportant differences
+working too quickly
+dividing the book badly
+changing the plot
+> Equivale a «hilar demasiado fino».
+
+[inferencial|seleccion] What does the missing comma on the final page suggest?
+The old man no longer hesitates.
+The author made a printing mistake.
+The train has stopped.
+The book is unfinished.
+> La coma señalaba la pausa del viejo; al faltar, ya no hay vacilación, y por eso Irene escribe solo «volver».
+
+[critica|seleccion] What is ironic about the reviewer's word "transparent"?
+It praises the result while missing the work behind it.
+It is really an insult to the novelist.
+It is a badly translated word.
+It refers to the water over the town.
+> La imagen final muestra la transparencia como fruto de quince días de trabajo.
+
+[lexica|completar] She refrained ___ pointing out that readers notice everything.
+from
+> «Refrain from» + -ing: abstenerse de.

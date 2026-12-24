@@ -1,0 +1,79 @@
+titulo: You See, but You Do Not Observe
+nivel: B2
+tipo: relato
+tema: Literatura clásica
+origen: clasico
+autor: Arthur Conan Doyle
+referencia: Doyle, A. C. (1892). A Scandal in Bohemia (fragmento). En The Adventures of Sherlock Holmes. Edición digital de Standard Ebooks: https://standardebooks.org/ebooks/arthur-conan-doyle/the-adventures-of-sherlock-holmes
+licencia: Dominio público. Traducción al español propia de esta aplicación
+== EN
+I could not help laughing at the ease with which he explained his process of deduction. “When I hear you give your reasons,” I remarked, “the thing always appears to me to be so ridiculously simple that I could easily do it myself, though at each successive instance of your reasoning I am baffled until you explain your process. And yet I believe that my eyes are as good as yours.”
+
+“Quite so,” he answered, lighting a cigarette, and throwing himself down into an armchair. “You see, but you do not observe. The distinction is clear. For example, you have frequently seen the steps which lead up from the hall to this room.”
+
+“Frequently.”
+“How often?”
+“Well, some hundreds of times.”
+“Then how many are there?”
+“How many? I don’t know.”
+
+“Quite so! You have not observed. And yet you have seen. That is just my point. Now, I know that there are seventeen steps, because I have both seen and observed. […]”
+== ES
+No pude evitar reírme de la facilidad con que explicaba su proceso de deducción. «Cuando lo oigo exponer sus razones», comenté, «el asunto siempre me parece tan ridículamente simple que yo mismo podría hacerlo con facilidad, aunque en cada nuevo ejemplo de su razonamiento me quedo desconcertado hasta que me explica el proceso. Y, sin embargo, creo que mis ojos son tan buenos como los suyos».
+
+«Así es», respondió, mientras encendía un cigarrillo y se dejaba caer en un sillón. «Usted ve, pero no observa. La diferencia es clara. Por ejemplo, usted ha visto con frecuencia los escalones que suben del vestíbulo a esta habitación».
+
+«Con frecuencia».
+«¿Cuántas veces?».
+«Bueno, algunos cientos de veces».
+«Entonces, ¿cuántos hay?».
+«¿Cuántos? No lo sé».
+
+«¡Exacto! No ha observado. Y, sin embargo, ha visto. Eso es precisamente lo que quiero decir. Ahora bien, yo sé que hay diecisiete escalones, porque he visto y también he observado […]».
+== GLOSARIO
+laughing=reír; ease=facilidad; explained=explicaba; process=proceso; deduction=deducción; hear=oigo; reasons=razones; thing=asunto; appears=parece; ridiculously=ridículamente; easily=con facilidad; though=aunque; each=cada; successive=sucesivo; instance=ejemplo, caso; until=hasta que; believe=creo; yet=sin embargo; answered=respondió; lighting=encendiendo; cigarette=cigarrillo; throwing=dejando caer; armchair=sillón; observe=observa; clear=clara; example=ejemplo; seen=visto; steps=escalones; lead=llevan; hall=vestíbulo; often=a menudo; hundreds=cientos; times=veces; point=idea, lo que quiero decir; seventeen=diecisiete; observed=observado; both=ambas cosas
+== VOCABULARIO
+i could not help | aɪ kʊd ˌnɑt ˈhɛlp | expresión | B2 | could not help, couldn't help, can't help, cannot help | no poder evitar | I can't help smiling. = No puedo evitar sonreír. | | | Va seguido de -ing: could not help laughing.
+remark | rɪˈmɑrk | verbo | B2 | remarks, remarked, remarking | comentar, observar | "It's late," she remarked. = «Es tarde», comentó. | comment, say | | No significa «remarcar», que se dice «stress» o «emphasize».
+reasoning | ˈrizənɪŋ | sustantivo | B2 | | razonamiento | I don't follow your reasoning. = No sigo su razonamiento. | logic
+baffled | ˈbæfəld | adjetivo | B2 | | desconcertado | The police were baffled. = La policía estaba desconcertada. | puzzled, confused
+quite so | ˌkwaɪt ˈsoʊ | expresión | B2 | | así es, exactamente | "It's a risk." "Quite so." = «Es un riesgo». «Así es». | exactly, indeed | | Es formal y suena anticuado; hoy se diría «exactly».
+distinction | dɪˈstɪŋkʃən | sustantivo | B2 | distinctions | distinción, diferencia | There is a clear distinction between them. = Hay una clara diferencia entre ellos. | difference
+frequently | ˈfrikwəntli | adverbio | B2 | | con frecuencia | Buses run frequently. = Los autobuses pasan con frecuencia. | often | rarely
+== PREGUNTAS
+[literal|seleccion] What does the narrator, Dr. Watson, believe about his own eyes?
+They are as good as Holmes's.
+They are getting worse.
+They are better than Holmes's.
+They need more light.
+> «I believe that my eyes are as good as yours»: por eso le desconcierta no ver lo mismo que Holmes.
+
+[literal|completar] There are ___ steps. (a number)
+seventeen
+17
+> Holmes lo sabe porque, además de verlos, los ha contado.
+
+[inferencial|seleccion] What does the narrator feel before Holmes explains his reasoning?
+Confusion.
+Anger.
+Boredom.
+Pride.
+> «I am baffled until you explain your process».
+
+[interpretativa|seleccion] For Holmes, what is the difference between seeing and observing?
+Observing requires attention to details.
+Seeing requires better eyes.
+Observing is faster.
+Seeing is only possible with practice.
+> Ambos tienen ojos igual de buenos; cambia la atención.
+
+[critica|seleccion] Why does Holmes choose the steps as his example?
+Because Watson has seen them many times without counting them.
+Because the steps are dangerous.
+Because he has just built them.
+Because the steps are the key to a crime.
+> El ejemplo cotidiano prueba el argumento con la propia experiencia de Watson.
+
+[lexica|completar] I could not help ___ at the ease with which he explained it. (laugh)
+laughing
+> Después de «can't help» el verbo lleva -ing.

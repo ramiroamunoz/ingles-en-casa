@@ -1,0 +1,149 @@
+A1
+[lexica|seleccion] My sister ___ a teacher.
+is
+are
+am
+be
+
+[lexica|seleccion] ___ you like coffee?
+Do
+Does
+Are
+Is
+
+[contextual|seleccion] "Where do you live?"
+In La Paz.
+At six o'clock.
+Yes, I do.
+With a pen.
+
+[contextual|seleccion] It is cold. Please ___ the window.
+close
+sit
+eat
+read
+=====
+A2
+[lexica|seleccion] Yesterday we ___ to the cinema.
+went
+go
+gone
+going
+
+[lexica|seleccion] This bag is ___ than that one.
+cheaper
+cheap
+cheapest
+more cheap
+
+[contextual|seleccion] "The shop is closed today. Come back tomorrow." You should:
+return the next day
+wait inside the shop
+buy something now
+go to another city
+
+[lexica|seleccion] I can't talk now. I ___ dinner.
+am making
+make
+made
+makes
+=====
+B1
+[lexica|seleccion] I have lived here ___ 2015.
+since
+for
+from
+during
+
+[lexica|seleccion] If it rains tomorrow, we ___ at home.
+will stay
+stayed
+would stay
+staying
+
+[contextual|seleccion] "Tom gave up smoking last year." Tom:
+does not smoke now
+started smoking last year
+smokes less now
+sells cigarettes
+
+[inferencial|seleccion] "I was going to call you, but my phone died." The speaker:
+did not call
+called late
+called twice
+lost the number
+=====
+B2
+[lexica|seleccion] By the time we arrived, the film ___.
+had already started
+has already started
+already starts
+was already start
+
+[lexica|seleccion] She suggested ___ the meeting until Friday.
+postponing
+to postpone
+postpone to
+postponed
+
+[contextual|seleccion] "The plan fell through." The plan:
+did not happen
+was a success
+became cheaper
+was accepted
+
+[inferencial|seleccion] "He must have taken the wrong train." The speaker is:
+almost sure about what happened
+giving an order
+talking about the future
+certain that he was right
+=====
+C1
+[lexica|seleccion] Not until the results were published ___ how serious the error was.
+did we realize
+we realized
+we did realize
+had we realize
+
+[contextual|seleccion] "Her account should be taken with a grain of salt." We should:
+be careful about believing it
+accept it completely
+write it down
+hear it at dinner
+
+[contextual|seleccion] "The findings are, at best, inconclusive." The findings:
+do not allow a clear conclusion
+are the best available
+are completely false
+prove the theory
+
+[lexica|seleccion] The committee turned a blind ___ to the problem.
+eye
+ear
+hand
+face
+=====
+C2
+[lexica|seleccion] ___ it not been for her advice, I would have resigned.
+Had
+Have
+If
+Would
+
+[contextual|seleccion] "His praise was faint, to say the least." The speaker thinks that the praise was:
+very weak
+extremely generous
+hard to hear
+well deserved
+
+[contextual|seleccion] A "tacit" agreement is one that is:
+understood without being stated
+signed by lawyers
+soon broken
+legally invalid
+
+[inferencial|seleccion] "Far be it from me to criticize, but the report is late." The speaker:
+is in fact criticizing
+refuses to criticize
+is far away
+has written the report

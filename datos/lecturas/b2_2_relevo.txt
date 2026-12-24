@@ -1,0 +1,97 @@
+titulo: Handing Over the Bakery
+nivel: B2
+tipo: relato
+tema: Negocios y tecnología
+== EN
+For thirty-one years, Elena Rojas had opened the bakery at five in the morning. She knew which customers wanted their bread well done and which ones only came in for a chat. What she did not know was how to stop.
+
+Her daughter Paula had offered to take over the business more than once. She had studied administration, she was good with people, and she had grown up among bags of flour. Even so, whenever the subject was brought up, Elena found something urgent to do in the kitchen.
+
+It was a broken wrist that settled the matter. With her arm in a cast, Elena had no choice but to stay at home for six weeks. On the first day she called the bakery nine times. On the second, Paula stopped answering.
+
+When Elena finally returned, she stood outside for a while before going in. The old sign was still there, freshly painted. Inside, there was a small table by the window that she had never seen before. Two students were sharing a piece of cake. The prices were written clearly on a board, instead of being kept in Elena's head.
+
+"You've changed things," she said. It came out more sharply than she had intended.
+
+"A few," said Paula. "The bread is exactly the same. I wouldn't dare."
+
+Elena picked up a loaf, knocked on the bottom of it with her good hand and listened, as she had done every morning for thirty-one years. It sounded right. In fact, it sounded slightly better than right, though she would sooner have closed the shop than admit it.
+
+"The table wobbles," she said eventually.
+
+"Then come and sit at it," said Paula, "and tell me what else is wrong."
+== ES
+Durante treinta y un años, Elena Rojas había abierto la panadería a las cinco de la mañana. Sabía qué clientes querían el pan bien cocido y cuáles entraban solo a conversar. Lo que no sabía era cómo parar.
+
+Su hija Paula se había ofrecido más de una vez a hacerse cargo del negocio. Había estudiado administración, tenía buen trato con la gente y había crecido entre bolsas de harina. Aun así, cada vez que se mencionaba el tema, Elena encontraba algo urgente que hacer en la cocina.
+
+Fue una muñeca rota lo que resolvió el asunto. Con el brazo enyesado, Elena no tuvo más remedio que quedarse en casa seis semanas. El primer día llamó nueve veces a la panadería. El segundo, Paula dejó de contestar.
+
+Cuando Elena por fin regresó, se quedó un rato afuera antes de entrar. El viejo letrero seguía allí, recién pintado. Adentro, junto a la ventana, había una mesita que nunca había visto. Dos estudiantes compartían un trozo de torta. Los precios estaban escritos con claridad en una pizarra, en lugar de guardados en la cabeza de Elena.
+
+«Has cambiado cosas», dijo. Sonó más cortante de lo que pretendía.
+
+«Algunas», dijo Paula. «El pan es exactamente el mismo. No me atrevería».
+
+Elena tomó un pan, le dio unos golpecitos en la base con la mano sana y escuchó, como había hecho cada mañana durante treinta y un años. Sonaba bien. De hecho, sonaba un poco mejor que bien, aunque habría preferido cerrar la tienda antes que admitirlo.
+
+«La mesa cojea», dijo al cabo de un rato.
+
+«Entonces ven a sentarte», dijo Paula, «y dime qué más está mal».
+== GLOSARIO
+bakery=panadería; customers=clientes; well done=bien cocido; chat=charla; offered=ofrecido; grown up=crecido; flour=harina; whenever=cada vez que; subject=tema; urgent=urgente; broken=roto; wrist=muñeca; matter=asunto; in a cast=enyesado; cast=yeso; returned=regresó; for a while=un rato; sign=letrero; freshly=recién; sharing=compartiendo; board=pizarra; instead of=en lugar de; intended=pretendido; dare=atreverse; picked up=tomó; loaf=pan entero, hogaza; bottom=base; listened=escuchó; slightly=ligeramente; though=aunque; sooner=antes, de preferencia; admit=admitir; prices=precios; handing over=entregar, traspasar
+== VOCABULARIO
+take over | ˌteɪk ˈoʊvɚ | phrasal verb | B2 | takes over, took over, taken over, taking over | hacerse cargo de, tomar el control | He took over the company in May. = Se hizo cargo de la empresa en mayo. | assume control | hand over | «Hand over» es la acción de quien entrega; «take over», la de quien recibe.
+bring up | ˌbrɪŋ ˈʌp | phrasal verb | B2 | brings up, brought up, bringing up | mencionar, plantear (un tema) | Don't bring up politics at dinner. = No menciones la política en la cena. | mention, raise | | También significa criar: She was brought up in Tarija.
+even so | ˌivən ˈsoʊ | conector | B2 | | aun así | It was raining. Even so, we went out. = Llovía. Aun así, salimos. | nevertheless, still
+settle | ˈsɛtəl | verbo | B2 | settles, settled, settling | resolver (un asunto) | They settled the argument quickly. = Resolvieron la discusión rápidamente. | resolve | | También significa instalarse en un lugar.
+have no choice but to | hæv noʊ ˈtʃɔɪs bʌt tə | expresión | B2 | had no choice but to, has no choice but to | no tener más remedio que | We had no choice but to wait. = No tuvimos más remedio que esperar.
+sharply | ˈʃɑrpli | adverbio | B2 | | con brusquedad, de modo cortante | "No," he said sharply. = «No», dijo de modo cortante. | abruptly | gently
+wobble | ˈwɑbəl | verbo | B2 | wobbles, wobbled, wobbling | tambalearse, cojear (un mueble) | This chair wobbles. = Esta silla cojea. | shake | stand firm
+eventually | ɪˈvɛntʃuəli | adverbio | B2 | | finalmente, al cabo de un tiempo | Eventually, they agreed. = Finalmente, se pusieron de acuerdo. | in the end, finally | | Es un falso amigo: no significa «eventualmente», que se dice «occasionally» o «possibly».
+== PREGUNTAS
+[literal|seleccion] Why did Elena stay at home for six weeks?
+She had broken her wrist.
+She had sold the bakery.
+Paula asked her to rest.
+The bakery was being painted.
+> «It was a broken wrist that settled the matter».
+
+[inferencial|seleccion] Why did Elena find "something urgent to do" whenever Paula mentioned the business?
+She wanted to avoid the conversation.
+The kitchen was always dirty.
+She didn't trust the customers.
+She was preparing Paula's surprise.
+> La urgencia era una excusa: le costaba pensar en dejar la panadería.
+
+[interpretativa|seleccion] Why did Paula stop answering the telephone on the second day?
+To show that she could manage without help.
+Because the telephone was broken.
+Because she was too tired to work.
+To punish her mother for the accident.
+> El gesto es firme y algo gracioso: el negocio debía funcionar sin las instrucciones de Elena.
+
+[contextual|seleccion] In this story, "eventually" means:
+after some time
+possibly
+once in a while
+immediately
+> Es un falso amigo del español «eventualmente».
+
+[inferencial|seleccion] What does Elena really think of the bread?
+It is better than hers, but she won't say so.
+It is worse than hers.
+It is burnt.
+She has no opinion.
+> «Slightly better than right», aunque preferiría cerrar la tienda antes que admitirlo.
+
+[lexica|completar] Paula had offered to take ___ the business.
+over
+> «Take over» es hacerse cargo de algo que antes dirigía otra persona.
+
+[interpretativa|seleccion] What does Paula's last sentence offer her mother?
+A new place in the bakery.
+A job in another shop.
+An apology for the changes.
+A reason to go home.
+> La invita a seguir presente, ahora desde la mesa y con su experiencia.

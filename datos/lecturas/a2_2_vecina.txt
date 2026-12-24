@@ -1,0 +1,81 @@
+titulo: The New Neighbor
+nivel: A2
+tipo: relato
+tema: Relaciones personales
+== EN
+When Mr. Ortiz moved into the apartment upstairs, nobody in the building liked their new neighbor. He never said hello. Every night at ten o'clock, there was a strange noise: tap, tap, tap. It went on for an hour.
+
+"I can't sleep," said Marta, who lived downstairs. Her son Diego had an exam that week. "I'm going to talk to him."
+
+"Don't be angry, Mom," said Diego. "Maybe he has a reason."
+
+Marta went upstairs and knocked on the door. An old man opened it. He was holding a small hammer, and behind him she saw a table full of wooden toys: horses, trains and tiny houses.
+
+"I'm so sorry about the noise," he said. "I make these for the children's hospital. I don't hear very well, so I didn't know it was so loud."
+
+Marta didn't know what to say. Now she understood why he never answered when people said hello. "Can we help you?" she asked at last.
+
+Now, every Saturday afternoon, three families meet in Mr. Ortiz's apartment. Diego paints the horses, and Marta looks after the coffee and the cakes. They get along very well. And at ten o'clock at night, the building is quiet.
+== ES
+Cuando el señor Ortiz se mudó al departamento de arriba, a nadie del edificio le cayó bien el nuevo vecino. Nunca saludaba. Todas las noches, a las diez, se oía un ruido extraño: tap, tap, tap. Continuaba durante una hora.
+
+«No puedo dormir», dijo Marta, que vivía en el piso de abajo. Su hijo Diego tenía un examen esa semana. «Voy a hablar con él».
+
+«No te enojes, mamá», dijo Diego. «Quizá tenga una razón».
+
+Marta subió y tocó la puerta. Abrió un hombre mayor. Tenía en la mano un martillo pequeño, y detrás de él Marta vio una mesa llena de juguetes de madera: caballos, trenes y casitas.
+
+«Lamento mucho el ruido», dijo él. «Hago esto para el hospital de niños. No oigo muy bien, así que no sabía que sonaba tan fuerte».
+
+Marta no supo qué decir. Ahora entendía por qué nunca respondía cuando lo saludaban. «¿Podemos ayudarlo?», preguntó por fin.
+
+Ahora, todos los sábados por la tarde, tres familias se reúnen en el departamento del señor Ortiz. Diego pinta los caballos, y Marta se ocupa del café y las tortas. Se llevan muy bien. Y a las diez de la noche, el edificio está en silencio.
+== GLOSARIO
+new=nuevo; upstairs=arriba, en el piso de arriba; downstairs=abajo, en el piso de abajo; nobody=nadie; building=edificio; never=nunca; strange=extraño; hour=hora; sleep=dormir; son=hijo; exam=examen; week=semana; talk=hablar; angry=enojada; maybe=quizá; reason=razón; door=puerta; opened=abrió; holding=sosteniendo; hammer=martillo; behind=detrás de; full of=lleno de; full=lleno; toys=juguetes; horses=caballos; trains=trenes; tiny=diminuto; children's=de niños; hear=oír; understood=entendió; answered=respondía; help=ayudar; families=familias; meet=se reúnen; paints=pinta; cakes=tortas; quiet=silencioso; tap=golpecito
+== VOCABULARIO
+neighbor | ˈneɪbɚ | sustantivo | A2 | neighbors, neighbour, neighbours | vecino, vecina | Our neighbor has two dogs. = Nuestro vecino tiene dos perros. | | | En inglés británico se escribe «neighbour».
+move into | ˌmuv ˈɪntu | phrasal verb | A2 | moves into, moved into, moving into | mudarse a (una vivienda) | They moved into a new house. = Se mudaron a una casa nueva. | | move out of
+go on | ˌɡoʊ ˈɑn | phrasal verb | A2 | goes on, went on, going on | continuar, durar | The meeting went on for hours. = La reunión duró horas. | continue | stop | También significa «ocurrir»: What's going on?
+knock | nɑk | verbo | A2 | knocks, knocked, knocking | tocar, golpear (la puerta) | Someone is knocking on the door. = Alguien está tocando la puerta. | | | La primera k no se pronuncia.
+wooden | ˈwʊdən | adjetivo | A2 | | de madera | He bought a wooden chair. = Compró una silla de madera.
+loud | laʊd | adjetivo | A2 | louder | fuerte, ruidoso | The music is too loud. = La música está demasiado fuerte. | noisy | quiet
+at last | æt ˈlæst | expresión | A2 | | por fin | At last, the bus came. = Por fin llegó el autobús. | finally | | Expresa que hubo una espera. «Lastly» se usa para el último punto de una lista.
+look after | ˌlʊk ˈæftɚ | phrasal verb | A2 | looks after, looked after, looking after | cuidar, ocuparse de | She looks after her grandmother. = Ella cuida a su abuela. | take care of | neglect | No se separa: look after him.
+get along | ˌɡɛt əˈlɔŋ | phrasal verb | A2 | gets along, got along, getting along | llevarse bien | I get along with my boss. = Me llevo bien con mi jefe. | get on | argue | «Get on» es la forma británica más frecuente.
+== PREGUNTAS
+[literal|seleccion] What was the noise at night?
+Mr. Ortiz was making toys.
+Mr. Ortiz was dancing.
+Diego was playing music.
+Someone was knocking on Marta's door.
+> El hombre tenía un martillo y una mesa llena de juguetes de madera.
+
+[inferencial|seleccion] Why didn't Mr. Ortiz say hello to people?
+He didn't hear them.
+He didn't like them.
+He was always in a hurry.
+He spoke another language.
+> El texto no lo dice directamente: lo comprende Marta cuando él explica que no oye bien.
+
+[lexica|completar] The families get ___ very well.
+along
+on
+> «Get along» significa llevarse bien.
+
+[contextual|seleccion] "Marta looks after the coffee and the cakes" means that she:
+takes care of them
+looks for them
+looks at them
+eats them
+> Una preposición cambia todo: look after (ocuparse), look for (buscar), look at (mirar).
+
+[literal|vf] Mr. Ortiz sells the toys in a shop.
+false
+> Los hace para el hospital de niños.
+
+[interpretativa|seleccion] What did Marta learn?
+It is better to ask before we judge someone.
+It is better not to speak to neighbors.
+Old people don't sleep well.
+Toys are very expensive.
+> Todos habían juzgado al vecino sin conocer su situación.

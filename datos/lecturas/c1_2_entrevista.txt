@@ -1,0 +1,85 @@
+titulo: The Interview That Went Off Script
+nivel: C1
+tipo: relato
+tema: Ciencias sociales
+== EN
+I had rehearsed the questions so many times that I could have recited them in my sleep. Fourteen of them, arranged from the general to the particular, each tested and trimmed. My supervisor had approved the guide without a single correction, which I took, rather naively, as proof that nothing could go wrong.
+
+Doña Remedios received me in her courtyard. She was seventy-eight and had sold fabric at the same corner since before I was born. I set the recorder on the table, explained the consent form, and began with question one: how would she describe her relationship with saving money?
+
+She looked at me as though I had asked her to describe her relationship with the moon. "Child," she said, "would you hold this?" And she handed me one end of a length of blue cotton.
+
+For the best part of an hour we folded cloth. I kept glancing at the recorder, at my immaculate guide, at the light fading over the wall. She talked, in no particular order, about a flood, a brother who drank, a school uniform bought in eleven installments. Every now and then I tried to steer her back to question two. She let me finish, politely, and carried on as if a dog had barked somewhere down the street.
+
+It was not until that night, transcribing, that it dawned on me what I had been listening to. The fabric was the savings. Every bolt had been bought in a good month so that it could be sold in a bad one; each color had a story because each had paid for something. She had been answering question one from the moment she put the cloth in my hands. I had simply failed to recognize the answer, because it had not arrived in the form I had set aside for it.
+
+I still write interview guides, and I still agonize over them. But at the top of the page, where nobody else will see it, I now write a line that is not a question at all. It says: hold the cloth.
+== ES
+Había ensayado las preguntas tantas veces que habría podido recitarlas dormida. Eran catorce, ordenadas de lo general a lo particular, cada una probada y pulida. Mi supervisora había aprobado la guía sin una sola corrección, lo que tomé, con bastante ingenuidad, como prueba de que nada podía salir mal.
+
+Doña Remedios me recibió en su patio. Tenía setenta y ocho años y vendía telas en la misma esquina desde antes de que yo naciera. Puse la grabadora sobre la mesa, le expliqué el formulario de consentimiento y empecé con la primera pregunta: ¿cómo describiría su relación con el ahorro?
+
+Me miró como si le hubiera pedido que describiera su relación con la luna. «Hijita», me dijo, «¿me sostienes esto?». Y me entregó una punta de un corte de algodón azul.
+
+Durante casi una hora doblamos telas. Yo no dejaba de mirar de reojo la grabadora, mi guía impecable, la luz que se apagaba sobre el muro. Ella hablaba, sin un orden particular, de una inundación, de un hermano que bebía, de un uniforme escolar comprado en once cuotas. De vez en cuando yo intentaba llevarla de vuelta a la segunda pregunta. Me dejaba terminar, con cortesía, y seguía como si un perro hubiera ladrado en alguna parte de la calle.
+
+Solo esa noche, mientras transcribía, caí en la cuenta de lo que había estado escuchando. La tela era el ahorro. Cada rollo se había comprado en un mes bueno para poder venderlo en uno malo; cada color tenía una historia porque cada uno había pagado algo. Había estado respondiendo a la primera pregunta desde el momento en que me puso la tela en las manos. Yo simplemente no había reconocido la respuesta, porque no llegó en la forma que le había reservado.
+
+Sigo escribiendo guías de entrevista, y sigo atormentándome con ellas. Pero en la parte superior de la página, donde nadie más la verá, ahora escribo una línea que no es ninguna pregunta. Dice: sostén la tela.
+== GLOSARIO
+rehearsed=ensayado; recited=recitado; arranged=ordenadas; trimmed=recortada, pulida; supervisor=supervisora; approved=aprobado; proof=prueba; courtyard=patio; fabric=tela; corner=esquina; recorder=grabadora; consent form=formulario de consentimiento; saving=ahorrar; as though=como si; hold=sostener; handed=entregó; length=corte, largo; cotton=algodón; folded=doblamos; cloth=tela; immaculate=impecable; fading=apagándose; flood=inundación; installments=cuotas; politely=con cortesía; barked=ladrado; transcribing=transcribiendo; savings=ahorros; bolt=rollo de tela; paid=pagado; failed=no logré; recognize=reconocer; arrived=llegado; general=general; particular=particular; carried on=siguió; went off script=se salió del guion
+== VOCABULARIO
+naively | naɪˈivli | adverbio | C1 | | con ingenuidad | He naively believed the story. = Creyó la historia con ingenuidad. | innocently | shrewdly
+the best part of | ðə ˌbɛst ˈpɑrt əv | expresión | C1 | | la mayor parte de, casi (un tiempo) | We waited the best part of a day. = Esperamos casi un día entero. | most of | | Habla de cantidad, no de calidad.
+glance at | ˈɡlæns ət | phrasal verb | C1 | glances at, glanced at, glancing at | echar un vistazo a, mirar de reojo | She glanced at her watch. = Echó un vistazo a su reloj. | | stare at | «Stare» es mirar fijamente; «glance», mirar un instante.
+every now and then | ˌɛvri ˌnaʊ ən ˈðɛn | expresión | C1 | | de vez en cuando | Every now and then we meet for lunch. = De vez en cuando nos vemos para almorzar. | occasionally | constantly
+steer | stɪr | verbo | C1 | steers, steered, steering | dirigir, conducir | He steered the conversation toward money. = Llevó la conversación hacia el dinero. | guide, direct
+dawn on | ˈdɔn ɑn | phrasal verb | C1 | dawns on, dawned on, dawning on | caer en la cuenta, empezar a comprender | It dawned on me that I was wrong. = Caí en la cuenta de que estaba equivocado. | realize | | El sujeto es la idea, no la persona: it dawned on me.
+set aside | ˌsɛt əˈsaɪd | phrasal verb | C1 | sets aside, setting aside | reservar, apartar | Set aside some time for rest. = Reserve algo de tiempo para descansar. | reserve, put by
+agonize over | ˈæɡənaɪz ˌoʊvɚ | phrasal verb | C1 | agonizes over, agonized over, agonise over | atormentarse con (una decisión) | Don't agonize over every word. = No se atormente con cada palabra. | worry about | | En inglés británico se escribe «agonise».
+== PREGUNTAS
+[literal|seleccion] What did the narrator believe when her guide was approved?
+That the interview would go smoothly.
+That her supervisor had not read it.
+That Doña Remedios would refuse to talk.
+That she needed more questions.
+> Lo tomó «rather naively» como prueba de que nada saldría mal.
+
+[inferencial|seleccion] Why was the first question unsuitable for Doña Remedios?
+It used abstract language that was foreign to her experience.
+It was offensive.
+It was about the moon.
+It had not been approved.
+> La comparación con la luna muestra lo extraña que le resultó la formulación.
+
+[interpretativa|seleccion] In what sense was the fabric "the savings"?
+She bought it in good months to sell it in bad ones.
+She hid money inside it.
+She saved cloth for her grandchildren.
+She was paid with cloth.
+> La tela cumplía la función de reserva económica.
+
+[contextual|seleccion] "For the best part of an hour" means:
+for almost an hour
+for the most enjoyable hour
+for less than ten minutes
+for exactly an hour
+> La expresión indica cantidad, no calidad.
+
+[critica|seleccion] What does the line "hold the cloth" remind the narrator to do?
+To follow the participant's way of answering.
+To bring a gift to each interview.
+To abandon interview guides.
+To speak more than the participant.
+> Sigue usando guías; lo que cambia es su disposición a reconocer respuestas inesperadas.
+
+[lexica|completar] That night, it ___ on me what I had been listening to.
+dawned
+> «It dawned on me»: caí en la cuenta.
+
+[interpretativa|seleccion] The image of a dog barking down the street suggests that the narrator's interruptions were:
+heard but treated as unimportant
+frightening
+extremely rude
+impossible to understand
+> Doña Remedios la deja terminar y continúa: el comentario es humorístico y crítico con la propia narradora.

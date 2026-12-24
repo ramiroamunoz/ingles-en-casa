@@ -1,0 +1,89 @@
+titulo: The Elves and the Shoemaker
+nivel: A2
+tipo: relato
+tema: Literatura clásica
+origen: adaptado
+autor: Jacob y Wilhelm Grimm
+referencia: Adaptación del cuento «Die Wichtelmänner» (1812), de los hermanos Grimm
+licencia: Obra original de dominio público. Adaptación y traducción propias de esta aplicación
+== EN
+A shoemaker worked hard, but he became poorer every year. One winter evening, he only had enough leather for one pair of shoes. He cut the leather, left it on the table and went to bed.
+
+The next morning, he couldn't believe his eyes. The shoes were finished, and they were perfect! A customer liked them so much that he paid more than the usual price. With that money, the shoemaker bought leather for two pairs.
+
+Again, he cut the leather in the evening. Again, the shoes were ready in the morning. This went on for weeks, and soon the shoemaker was no longer poor.
+
+One night, before Christmas, he said to his wife, "Let's stay up and find out who is helping us." They lit a candle and hid behind some clothes. At midnight, two tiny elves came in. They had no coats and no shoes. They sat down at the table and worked quickly until everything was done. Then they ran away.
+
+"Those little men have made us rich," said his wife, "and they must be cold. I'll make them some clothes, and you can make them some shoes."
+
+On Christmas Eve, they left the presents on the table. The elves put on their new clothes, laughed and danced around the room. Then they danced out of the door.
+
+They never came back. But the shoemaker did well for the rest of his life, and he never forgot his little friends.
+== ES
+Un zapatero trabajaba mucho, pero cada año era más pobre. Una noche de invierno solo tenía cuero suficiente para un par de zapatos. Cortó el cuero, lo dejó sobre la mesa y se fue a dormir.
+
+A la mañana siguiente no podía creer lo que veía. ¡Los zapatos estaban terminados, y eran perfectos! A un cliente le gustaron tanto que pagó más del precio habitual. Con ese dinero, el zapatero compró cuero para dos pares.
+
+Otra vez cortó el cuero por la noche. Otra vez los zapatos estaban listos por la mañana. Esto continuó durante semanas, y pronto el zapatero dejó de ser pobre.
+
+Una noche, antes de Navidad, le dijo a su esposa: «Quedémonos despiertos y averigüemos quién nos ayuda». Encendieron una vela y se escondieron detrás de unas ropas. A medianoche entraron dos duendes diminutos. No tenían abrigos ni zapatos. Se sentaron a la mesa y trabajaron rápidamente hasta terminar todo. Luego se fueron corriendo.
+
+«Esos hombrecitos nos han hecho ricos», dijo su esposa, «y deben de tener frío. Yo les haré ropa, y tú puedes hacerles zapatos».
+
+En Nochebuena dejaron los regalos sobre la mesa. Los duendes se pusieron su ropa nueva, rieron y bailaron por la habitación. Después salieron bailando por la puerta.
+
+Nunca regresaron. Pero al zapatero le fue bien el resto de su vida, y nunca olvidó a sus pequeños amigos.
+== GLOSARIO
+hard=mucho, duro; became=se volvió; poorer=más pobre; winter=invierno; enough=suficiente; pair=par; pairs=pares; shoes=zapatos; cut=cortó; left=dejó; next=siguiente; believe=creer; finished=terminados; perfect=perfectos; paid=pagó; more than=más de; price=precio; money=dinero; bought=compró; again=otra vez; ready=listos; soon=pronto; christmas=Navidad; christmas eve=Nochebuena; wife=esposa; helping=ayudando; candle=vela; lit=encendieron; behind=detrás de; clothes=ropa; midnight=medianoche; tiny=diminutos; coats=abrigos; sat down=se sentaron; quickly=rápidamente; until=hasta que; done=hecho; ran away=se fueron corriendo; rich=ricos; cold=con frío; presents=regalos; laughed=rieron; danced=bailaron; around=alrededor de; never=nunca; rest=resto; life=vida; forgot=olvidó; must be=deben de estar; weeks=semanas
+== VOCABULARIO
+shoemaker | ˈʃuˌmeɪkɚ | sustantivo | A2 | shoemakers | zapatero | The shoemaker works late. = El zapatero trabaja hasta tarde.
+leather | ˈlɛðɚ | sustantivo | A2 | | cuero | This bag is made of leather. = Este bolso es de cuero.
+customer | ˈkʌstəmɚ | sustantivo | A2 | customers | cliente | The customer is waiting. = El cliente está esperando. | client | | «Customer» compra en una tienda; «client» contrata a un profesional.
+usual | ˈjuʒuəl | adjetivo | A2 | | habitual | We met at the usual place. = Nos vimos en el lugar habitual. | normal | unusual
+go on
+no longer | ˌnoʊ ˈlɔŋɡɚ | expresión | A2 | | ya no | She no longer works here. = Ella ya no trabaja aquí. | not any more | still | Va antes del verbo principal y después de «be».
+stay up | ˌsteɪ ˈʌp | phrasal verb | A2 | stays up, stayed up, staying up | quedarse despierto, no acostarse | We stayed up until two. = Nos quedamos despiertos hasta las dos. | | go to bed
+find out
+hide | haɪd | verbo | A2 | hides, hid, hidden, hiding | esconder, esconderse | The cat hid under the bed. = El gato se escondió bajo la cama. | | show
+put on
+do well | ˌdu ˈwɛl | expresión | A2 | does well, did well, doing well | irle bien, prosperar | He is doing well at school. = Le va bien en la escuela. | succeed | do badly
+== PREGUNTAS
+[literal|seleccion] What did the shoemaker find in the morning?
+Finished shoes.
+More leather.
+A letter from the elves.
+A bag of money.
+> «The shoes were finished, and they were perfect!».
+
+[literal|seleccion] Why did the shoemaker and his wife stay up?
+To see who was helping them.
+To finish the shoes.
+To celebrate Christmas.
+To wait for a customer.
+> Querían averiguar quién los ayudaba: «find out who is helping us».
+
+[inferencial|seleccion] Why did they give clothes to the elves?
+To thank them.
+To sell them.
+Because it was the elves' birthday.
+Because the elves asked for them.
+> Los duendes los habían ayudado y no tenían abrigo.
+
+[contextual|seleccion] "He was no longer poor" means that:
+he was poor before, but not now
+he was still poor
+he was never poor
+he would be poor soon
+> «No longer» equivale a «ya no».
+
+[lexica|completar] Let's stay ___ and find out who is helping us.
+up
+> «Stay up» es quedarse despierto.
+
+[interpretativa|seleccion] What is the main idea of the story?
+Kindness should be answered with kindness.
+Christmas presents are expensive.
+Nobody should work at night.
+Shoes are more important than clothes.
+> La ayuda recibida se agradece con otra ayuda.

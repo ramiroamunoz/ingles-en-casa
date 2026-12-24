@@ -1,0 +1,109 @@
+titulo: The Gift of the Magi
+nivel: B1
+tipo: relato
+tema: Literatura clásica
+origen: adaptado
+autor: O. Henry
+referencia: Adaptación del cuento «The Gift of the Magi» (1905), de O. Henry
+licencia: Obra original de dominio público. Adaptación y traducción propias de esta aplicación
+== EN
+Della counted the money three times. One dollar and eighty-seven cents. The next day would be Christmas, and that was all she had to buy a present for her husband, Jim.
+
+They lived in a cheap apartment, and Jim's salary was small. However, there were two things they were both proud of. One was Jim's gold watch, which had belonged to his father and his grandfather. The other was Della's long, beautiful hair.
+
+Suddenly, she put on her old brown jacket and hurried down the stairs. She stopped at a shop with a sign that said, "Hair of all kinds." "Will you buy my hair?" she asked. "Twenty dollars," said the woman.
+
+For the next two hours, Della looked for the perfect present. At last she found it: an elegant chain for Jim's watch. He had always used an old piece of leather instead of a chain.
+
+At seven o'clock, Jim came in. He stared at Della and said nothing. She couldn't understand the expression on his face. "I sold my hair to buy you a present," she said. "It will grow again, Jim. Please don't be angry."
+
+Jim took a small package out of his pocket. "I'll always love you, whatever you do with your hair," he said. "But if you open that, you'll see why I was so surprised."
+
+Inside was a set of combs, the ones Della had admired in a shop window for months. They were made for long hair.
+
+She gave him the chain. "Give me your watch. I want to see how it looks."
+
+Jim sat down and smiled. "Let's put our presents away for a while," he said. "They're too nice to use now. I sold the watch to buy your combs."
+
+They had each given up their greatest treasure for the other. Of all the people who give gifts, perhaps these two were the wisest.
+== ES
+Della contó el dinero tres veces. Un dólar con ochenta y siete centavos. Al día siguiente sería Navidad, y eso era todo lo que tenía para comprarle un regalo a su esposo, Jim.
+
+Vivían en un departamento barato, y el sueldo de Jim era pequeño. Sin embargo, había dos cosas de las que ambos estaban orgullosos. Una era el reloj de oro de Jim, que había pertenecido a su padre y a su abuelo. La otra era la hermosa y larga cabellera de Della.
+
+De pronto, se puso su vieja chaqueta marrón y bajó las escaleras de prisa. Se detuvo en una tienda con un letrero que decía: «Cabello de todo tipo». «¿Me compra el cabello?», preguntó. «Veinte dólares», dijo la mujer.
+
+Durante las dos horas siguientes, Della buscó el regalo perfecto. Por fin lo encontró: una elegante cadena para el reloj de Jim. Él siempre había usado un viejo trozo de cuero en lugar de una cadena.
+
+A las siete entró Jim. Miró fijamente a Della y no dijo nada. Ella no podía entender la expresión de su cara. «Vendí mi cabello para comprarte un regalo», dijo. «Volverá a crecer, Jim. Por favor, no te enojes».
+
+Jim sacó del bolsillo un paquetito. «Siempre te querré, hagas lo que hagas con tu cabello», dijo. «Pero, si abres eso, verás por qué me sorprendí tanto».
+
+Adentro había un juego de peinetas, las que Della había admirado durante meses en una vitrina. Estaban hechas para el cabello largo.
+
+Ella le dio la cadena. «Dame tu reloj. Quiero ver cómo queda».
+
+Jim se sentó y sonrió. «Guardemos nuestros regalos por un tiempo», dijo. «Son demasiado bonitos para usarlos ahora. Vendí el reloj para comprar tus peinetas».
+
+Cada uno había renunciado a su mayor tesoro por el otro. De todas las personas que hacen regalos, quizá estos dos fueron los más sabios.
+== GLOSARIO
+counted=contó; christmas=Navidad; present=regalo; presents=regalos; gifts=regalos; gift=regalo; magi=Reyes Magos; husband=esposo; cheap=barato; salary=sueldo; both=ambos; proud=orgullosos; gold=oro; grandfather=abuelo; hair=cabello; suddenly=de pronto; jacket=chaqueta; stairs=escaleras; sign=letrero; kinds=tipos; sold=vendí; elegant=elegante; piece=trozo; leather=cuero; understand=entender; expression=expresión; face=cara; grow=crecer; package=paquete; pocket=bolsillo; surprised=sorprendido; inside=adentro; set=juego; shop window=vitrina; months=meses; for a while=por un tiempo; nice=bonitos; each=cada uno; greatest=mayor; perhaps=quizá; wisest=más sabios; watch=reloj; next=siguiente; perfect=perfecto; at last=por fin
+== VOCABULARIO
+however
+belong to | bɪˈlɔŋ tə | phrasal verb | B1 | belongs to, belonged to | pertenecer a | This book belongs to me. = Este libro me pertenece. | | | No se usa en tiempos continuos.
+hurry | ˈhɝi | verbo | B1 | hurries, hurried, hurrying | ir de prisa, apresurarse | We hurried to the station. = Fuimos de prisa a la estación. | rush | take one's time
+look for
+chain | tʃeɪn | sustantivo | B1 | chains | cadena | She wears a silver chain. = Ella lleva una cadena de plata.
+instead of | ɪnˈstɛd əv | expresión | B1 | | en lugar de | I had tea instead of coffee. = Tomé té en lugar de café. | rather than | | Si sigue un verbo, lleva -ing.
+stare | stɛr | verbo | B1 | stares, stared, staring, stared at, stare at | mirar fijamente | Don't stare at people. = No mires fijamente a la gente. | | glance
+whatever | wətˈɛvɚ | conector | B1 | | cualquier cosa que, lo que sea que | Whatever you decide, I'll help you. = Decidas lo que decidas, te ayudaré.
+comb | koʊm | sustantivo | B1 | combs | peine; peineta | He has a comb in his pocket. = Tiene un peine en el bolsillo. | | | La b final no se pronuncia.
+put away | ˌpʊt əˈweɪ | phrasal verb | B1 | puts away, putting away, put our presents away | guardar (en su lugar) | Put away your toys. = Guarda tus juguetes. | tidy up | take out | Es separable: put your toys away.
+give up
+treasure | ˈtrɛʒɚ | sustantivo | B1 | treasures | tesoro | They found a treasure. = Encontraron un tesoro.
+== PREGUNTAS
+[literal|seleccion] How did Della get the money for the present?
+She sold her hair.
+She asked her father.
+She worked in a shop.
+She sold Jim's watch.
+> Vendió su cabello por veinte dólares.
+
+[literal|seleccion] What did Jim buy for Della?
+A set of combs.
+A gold watch.
+A brown jacket.
+A chain.
+> Le compró las peinetas que ella había admirado durante meses.
+
+[inferencial|seleccion] Why did Jim stare at Della when he came in?
+Her short hair made his present useless.
+He was angry about the money.
+He didn't recognize the apartment.
+He had forgotten Christmas.
+> Las peinetas eran para el cabello largo.
+
+[interpretativa|seleccion] What is ironic about the presents?
+Each person sold the thing that the other's present was for.
+Both presents were the same.
+The presents were cheap.
+Nobody bought anything.
+> La cadena era para el reloj vendido, y las peinetas, para el cabello vendido.
+
+[critica|seleccion] Why does the narrator call them "the wisest"?
+Their gifts showed how much they valued each other.
+They saved a lot of money.
+They bought useful things.
+They knew what the other had bought.
+> El valor está en el sacrificio, no en la utilidad de los objetos.
+
+[lexica|completar] They had each given ___ their greatest treasure.
+up
+> «Give up» significa aquí renunciar a algo.
+
+[lexica|seleccion] "Let's put our presents away" means:
+Let's keep them in their place for now.
+Let's return them to the shop.
+Let's throw them in the bin.
+Let's give them to someone else.
+> «Put away» es guardar.

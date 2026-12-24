@@ -1,0 +1,91 @@
+titulo: The Emperor's New Clothes
+nivel: A2
+tipo: relato
+tema: Literatura clásica
+origen: adaptado
+autor: Hans Christian Andersen
+referencia: Adaptación del cuento «Kejserens nye klæder» (1837), de Hans Christian Andersen
+licencia: Obra original de dominio público. Adaptación y traducción propias de esta aplicación
+== EN
+Many years ago, there was an emperor who loved clothes. He had a different coat for every hour of the day.
+
+One day, two strangers came to the city. "We make the most beautiful cloth in the world," they said. "But stupid people can't see it." The emperor gave them a lot of money, and they pretended to work. There was nothing on the table.
+
+The emperor sent an old minister to look at the cloth. "I can't see anything!" the minister thought. "Am I stupid? Nobody must know." So he said, "It's wonderful!" Other people came, and they all said the same thing.
+
+At last, the emperor went to see the cloth himself. He saw nothing, but he was too proud to admit it. "It's beautiful," he said.
+
+On the day of the great parade, the two men pretended to dress the emperor. He walked through the streets, and everybody shouted, "What wonderful clothes!" Nobody wanted to look stupid.
+
+Then a little child said, "But he isn't wearing anything!"
+
+People began to whisper. Soon, the whole city was shouting, "He isn't wearing anything!"
+
+The emperor turned red. He knew that they were right. But he held his head up and carried on walking, and his servants carried on holding a coat that wasn't there.
+== ES
+Hace muchos años había un emperador que adoraba la ropa. Tenía un abrigo distinto para cada hora del día.
+
+Un día llegaron a la ciudad dos forasteros. «Hacemos la tela más hermosa del mundo», dijeron. «Pero la gente tonta no puede verla». El emperador les dio mucho dinero, y ellos fingieron trabajar. No había nada sobre la mesa.
+
+El emperador envió a un viejo ministro a ver la tela. «¡No veo nada!», pensó el ministro. «¿Soy tonto? Nadie debe saberlo». Así que dijo: «¡Es maravillosa!». Vinieron otras personas, y todas dijeron lo mismo.
+
+Por fin, el emperador fue a ver la tela en persona. No vio nada, pero era demasiado orgulloso para admitirlo. «Es hermosa», dijo.
+
+El día del gran desfile, los dos hombres fingieron vestir al emperador. Él caminó por las calles, y todos gritaban: «¡Qué ropa tan maravillosa!». Nadie quería parecer tonto.
+
+Entonces un niño pequeño dijo: «¡Pero si no lleva nada puesto!».
+
+La gente empezó a susurrar. Pronto, toda la ciudad gritaba: «¡No lleva nada puesto!».
+
+El emperador se puso rojo. Sabía que tenían razón. Pero mantuvo la cabeza en alto y siguió caminando, y sus sirvientes siguieron sosteniendo un abrigo que no existía.
+== GLOSARIO
+ago=hace (tiempo); loved=adoraba; clothes=ropa; different=distinto; coat=abrigo; hour=hora; beautiful=hermosa; world=mundo; stupid=tonto; gave=dio; money=dinero; nothing=nada; sent=envió; minister=ministro; anything=nada; thought=pensó; nobody=nadie; wonderful=maravillosa; same=mismo; himself=él mismo; great=gran; dress=vestir; through=por, a través de; streets=calles; everybody=todos; shouted=gritaban; shouting=gritando; child=niño; began=empezó; soon=pronto; whole=toda, entera; turned red=se puso rojo; were right=tenían razón; held=mantuvo; head=cabeza; servants=sirvientes; holding=sosteniendo; city=ciudad; saw=vio; new=nueva; at last=por fin; look=parecer; knew=sabía
+== VOCABULARIO
+emperor | ˈɛmpɚɚ | sustantivo | A2 | emperors, emperor's | emperador | The emperor lived in a palace. = El emperador vivía en un palacio.
+stranger | ˈstreɪndʒɚ | sustantivo | A2 | strangers | desconocido, forastero | Don't talk to strangers. = No hables con desconocidos. | | friend | No es «extranjero», que se dice «foreigner».
+cloth | klɔθ | sustantivo | A2 | | tela | She bought some blue cloth. = Compró tela azul. | fabric | | «Cloth» es tela; «clothes», ropa.
+pretend | prɪˈtɛnd | verbo | A2 | pretends, pretended, pretending | fingir | He pretended to be asleep. = Fingió estar dormido. | | | Es un falso amigo: «pretender» se dice «intend» o «want to».
+proud | praʊd | adjetivo | A2 | prouder | orgulloso | I'm proud of you. = Estoy orgulloso de ti. | | ashamed
+parade | pəˈreɪd | sustantivo | A2 | parades | desfile | We watched the parade. = Vimos el desfile.
+wear | wɛr | verbo | A2 | wears, wore, worn, wearing | llevar puesto | She is wearing a hat. = Ella lleva un sombrero. | | | «Wear» es llevar puesto; «put on», ponerse.
+whisper | ˈwɪspɚ | verbo | A2 | whispers, whispered, whispering | susurrar | They whispered in class. = Susurraban en clase. | | shout
+carry on
+== PREGUNTAS
+[literal|seleccion] What did the two strangers say about their cloth?
+Stupid people couldn't see it.
+It was very cheap.
+It was from another country.
+Only the emperor could wear it.
+> «Stupid people can't see it»: esa era la trampa.
+
+[inferencial|seleccion] Why did the minister lie?
+He was afraid of looking stupid.
+He was a friend of the strangers.
+He wanted the cloth for himself.
+He couldn't see well.
+> «Am I stupid? Nobody must know».
+
+[literal|seleccion] Who told the truth first?
+A child.
+The minister.
+The emperor.
+A servant.
+> Un niño dijo lo que todos veían.
+
+[contextual|seleccion] "They pretended to work" means that:
+they acted as if they were working
+they wanted to work
+they worked very hard
+they tried to find work
+> «Pretend» es fingir. Es un falso amigo de «pretender».
+
+[critica|seleccion] Why does everybody start to shout the truth after the child speaks?
+They discover that others see the same as they do.
+The emperor allows it.
+They hate the child.
+They receive money.
+> Cada uno callaba porque creía ser el único que no veía la ropa.
+
+[lexica|completar] He isn't ___ anything! (wear)
+wearing
+> Presente continuo: is/isn't + verbo con -ing.

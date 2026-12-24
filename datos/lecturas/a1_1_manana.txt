@@ -1,0 +1,65 @@
+titulo: Ana's Morning
+nivel: A1
+tipo: cotidiano
+tema: Vida diaria
+== EN
+Ana is a nurse. She lives in a small apartment with her brother, Luis. Every day she gets up at five thirty. It is dark and the street is quiet.
+
+First, she takes a shower. Then she makes coffee and eats bread with cheese. Luis is still asleep, so Ana doesn't turn on the radio.
+
+At six fifteen she leaves the house. She usually takes the bus, but today is different. The weather is nice, and she has time. Today she walks to the hospital.
+
+On the way, she sees an old man with a dog. "Good morning!" he says. "You are early today." Ana smiles. It is a good start to the day.
+== ES
+Ana es enfermera. Vive en un departamento pequeño con su hermano, Luis. Todos los días se levanta a las cinco y media. Está oscuro y la calle está tranquila.
+
+Primero se ducha. Luego prepara café y come pan con queso. Luis todavía duerme, así que Ana no enciende la radio.
+
+A las seis y cuarto sale de la casa. Por lo general toma el autobús, pero hoy es diferente. Hace buen tiempo y no tiene prisa. Hoy va caminando al hospital.
+
+En el camino ve a un hombre mayor con un perro. «¡Buenos días!», le dice él. «Hoy es temprano para usted». Ana sonríe. Es un buen comienzo del día.
+== GLOSARIO
+small=pequeño; apartment=departamento; with=con; brother=hermano; every day=todos los días; every=cada; dark=oscuro; street=calle; first=primero; then=luego; bread=pan; cheese=queso; still=todavía; so=así que; today=hoy; different=diferente; weather=clima, tiempo; nice=agradable; time=tiempo; walks=camina; old=viejo, mayor; dog=perro; smiles=sonríe; start=comienzo; lives=vive; makes=prepara, hace; eats=come; says=dice; coffee=café; but=pero; day=día; morning=mañana; good=bueno, buen
+== VOCABULARIO
+nurse | nɝs | sustantivo | A1 | nurses | enfermera, enfermero | My sister is a nurse. = Mi hermana es enfermera.
+get up | ˌɡɛt ˈʌp | phrasal verb | A1 | gets up, got up, getting up | levantarse (de la cama) | I get up at seven. = Me levanto a las siete. | | go to bed | «Wake up» es despertarse; «get up» es salir de la cama.
+quiet | ˈkwaɪət | adjetivo | A1 | quieter | tranquilo, silencioso | The house is quiet at night. = La casa está en silencio por la noche. | calm, silent | noisy, loud | No confundir con «quite», que significa «bastante».
+take a shower | ˌteɪk ə ˈʃaʊɚ | expresión | A1 | takes a shower, took a shower, taking a shower | ducharse | He takes a shower in the evening. = Él se ducha por la noche. | have a shower | | «Have a shower» es más frecuente en inglés británico.
+asleep | əˈslip | adjetivo | A1 | | dormido | The baby is asleep. = El bebé está dormido. | sleeping | awake
+turn on | ˌtɝn ˈɑn | phrasal verb | A1 | turns on, turned on, turning on | encender (un aparato o la luz) | Please turn on the light. = Por favor, enciende la luz. | switch on | turn off | Es separable: turn on the light, turn the light on, turn it on.
+leave | liv | verbo | A1 | leaves, left, leaving | salir de, irse | We leave the office at six. = Salimos de la oficina a las seis. | go away | arrive | «Leave» no lleva «from» cuando se nombra el lugar: leave the house.
+usually | ˈjuʒuəli | adverbio | A1 | | por lo general, normalmente | I usually drink tea. = Por lo general tomo té. | normally | rarely
+early | ˈɝli | adverbio | A1 | earlier | temprano | She arrives early. = Ella llega temprano. | | late
+== PREGUNTAS
+[literal|seleccion] What is Ana's job?
+She is a nurse.
+She is a driver.
+She is a teacher.
+She works on the radio.
+> La primera oración lo dice: «Ana is a nurse».
+
+[literal|vf] Ana lives with her brother.
+true
+> Vive «with her brother, Luis».
+
+[inferencial|seleccion] Why doesn't Ana turn on the radio?
+Because Luis is sleeping.
+Because the radio is broken.
+Because she doesn't like music.
+Because it is late.
+> El conector «so» une la causa y la consecuencia: Luis duerme, así que ella no hace ruido.
+
+[lexica|completar] Ana ___ up at five thirty every day.
+gets
+> Con «she» el verbo lleva -s: she gets up.
+
+[literal|seleccion] How does Ana go to the hospital today?
+On foot.
+By bus.
+By car.
+By bicycle.
+> Normalmente toma el autobús, pero hoy camina: «Today she walks to the hospital».
+
+[lexica|ordenar] Put the words in order. (Ella por lo general toma el autobús.)
+She usually takes the bus.
+> Los adverbios de frecuencia van antes del verbo principal: usually takes.

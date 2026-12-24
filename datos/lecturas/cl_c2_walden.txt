@@ -1,0 +1,69 @@
+titulo: To Live Deliberately
+nivel: C2
+tipo: ensayo
+tema: Literatura clásica
+origen: clasico
+autor: Henry David Thoreau
+referencia: Thoreau, H. D. (1854). Walden (Where I Lived, and What I Lived For, fragmentos). Edición digital de Standard Ebooks: https://standardebooks.org/ebooks/henry-david-thoreau/walden
+licencia: Dominio público. Traducción al español propia de esta aplicación
+== EN
+I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived. I did not wish to live what was not life, living is so dear; nor did I wish to practise resignation, unless it was quite necessary. I wanted to live deep and suck out all the marrow of life, to live so sturdily and Spartan-like as to put to rout all that was not life, to cut a broad swath and shave close, to drive life into a corner, and reduce it to its lowest terms, and, if it proved to be mean, why then to get the whole and genuine meanness of it, and publish its meanness to the world; or if it were sublime, to know it by experience, and be able to give a true account of it in my next excursion.
+
+[…] Time is but the stream I go a-fishing in. I drink at it; but while I drink I see the sandy bottom and detect how shallow it is. Its thin current slides away, but eternity remains. I would drink deeper; fish in the sky, whose bottom is pebbly with stars. I cannot count one. I know not the first letter of the alphabet. I have always been regretting that I was not as wise as the day I was born.
+== ES
+Fui a los bosques porque quería vivir deliberadamente, enfrentar solo los hechos esenciales de la vida y ver si podía aprender lo que ella tenía que enseñar, para no descubrir, cuando me llegara la muerte, que no había vivido. No quería vivir lo que no fuera vida, porque vivir es algo muy preciado; ni quería practicar la resignación, a menos que fuera del todo necesario. Quería vivir a fondo y extraer todo el tuétano de la vida, vivir con tanta firmeza y tan a la manera espartana como para poner en fuga todo lo que no fuera vida, abrir una franja amplia y cortar al ras, arrinconar la vida y reducirla a sus términos más simples; y, si resultaba mezquina, obtener entonces toda su genuina mezquindad y hacerla pública ante el mundo; o, si era sublime, conocerla por experiencia y poder dar cuenta fiel de ella en mi próxima excursión.
+
+[…] El tiempo no es más que el arroyo en el que voy a pescar. Bebo en él; pero, mientras bebo, veo el fondo arenoso y advierto lo poco profundo que es. Su delgada corriente se desliza y se va, pero la eternidad permanece. Quisiera beber más hondo; pescar en el cielo, cuyo fondo está empedrado de estrellas. No sé contar hasta uno. No conozco la primera letra del alfabeto. Siempre he lamentado no ser tan sabio como el día en que nací.
+== GLOSARIO
+woods=bosques; wished=quería; front=enfrentar; essential=esenciales; facts=hechos; teach=enseñar; discover=descubrir; dear=preciado, costoso; resignation=resignación; unless=a menos que; quite=del todo; necessary=necesario; suck out=extraer, succionar; sturdily=con firmeza; spartan-like=a la manera espartana; broad=amplia; shave=cortar al ras; close=al ras; reduce=reducir; lowest=más bajos; terms=términos; proved=resultaba; genuine=genuina; meanness=mezquindad; publish=hacer público; sublime=sublime; experience=experiencia; account=relato; excursion=excursión; stream=arroyo; drink=bebo; sandy=arenoso; bottom=fondo; shallow=poco profundo; thin=delgada; current=corriente; slides=se desliza; eternity=eternidad; remains=permanece; deeper=más hondo; sky=cielo; whose=cuyo; stars=estrellas; count=contar; regretting=lamentando; wise=sabio; born=nacido; a-fishing=a pescar (forma antigua)
+== VOCABULARIO
+deliberately | dɪˈlɪbɚətli | adverbio | C2 | | deliberadamente, con plena conciencia | She spoke slowly and deliberately. = Habló despacio y midiendo sus palabras. | consciously, intentionally | carelessly
+marrow | ˈmæroʊ | sustantivo | C2 | | tuétano, médula; la esencia (figurado) | The cold went to the marrow of my bones. = El frío me llegó hasta los huesos. | essence, core
+put to rout | ˌpʊt tə ˈraʊt | expresión | C2 | puts to rout, putting to rout | poner en fuga, derrotar por completo | The army put the enemy to rout. = El ejército puso en fuga al enemigo. | defeat, drive away | | Es de origen militar y hoy resulta literaria.
+cut a swath | ˌkʌt ə ˈswɑθ | expresión | C2 | cut a broad swath, cuts a swath, cutting a swath | abrir una franja al segar; abrirse paso | The storm cut a swath through the forest. = La tormenta abrió una franja en el bosque. | | | Es una imagen de la siega con guadaña.
+drive into a corner | ˌdraɪv ɪntu ə ˈkɔrnɚ | expresión | C2 | drive life into a corner, drove into a corner, driven into a corner | arrinconar, acorralar | He felt driven into a corner. = Se sintió acorralado. | trap
+mean | min | adjetivo | C2 | meaner, meanest | mezquino, pobre, bajo | It was a mean little room. = Era un cuartucho miserable. | base, shabby | noble, generous | Es distinto del verbo «mean» (significar) y del sustantivo «mean» (promedio).
+detect | dɪˈtɛkt | verbo | C2 | detects, detected, detecting | advertir, percibir | I detected a note of irony. = Advertí un tono de ironía. | notice, perceive | overlook
+pebbly | ˈpɛbli | adjetivo | C2 | | lleno de guijarros | We walked along a pebbly beach. = Caminamos por una playa de guijarros.
+== PREGUNTAS
+[literal|seleccion] Why did Thoreau go to the woods?
+To live with full awareness of what is essential.
+To escape from a crime.
+To study wild animals.
+To practise resignation.
+> «I wished to live deliberately, to front only the essential facts of life».
+
+[inferencial|seleccion] What did he fear most?
+Reaching death without having really lived.
+Being alone.
+Losing his money.
+Finding wild animals.
+> «...and not, when I came to die, discover that I had not lived».
+
+[contextual|seleccion] In "if it proved to be mean", the word "mean" is closest to:
+low and miserable
+average
+significant
+angry
+> Se opone a «sublime» en la misma oración.
+
+[interpretativa|seleccion] The images of cutting a swath, shaving close and driving life into a corner share the idea of:
+removing everything that is not essential
+working in agriculture
+hurting other people
+living in luxury
+> Las tres figuras hablan de reducir la vida a su núcleo.
+
+[critica|seleccion] What is the effect of comparing time to a shallow stream?
+It makes time seem small beside eternity.
+It shows that the author disliked fishing.
+It proves that time does not exist.
+It describes a real river in detail.
+> La corriente pasa, «but eternity remains».
+
+[interpretativa|seleccion] "I have always been regretting that I was not as wise as the day I was born" suggests that:
+education can take us away from a first kind of wisdom
+the author had a poor memory
+babies can read
+schools should be longer
+> Es una paradoja: presenta el nacimiento, y no el estudio, como el punto de mayor sabiduría.

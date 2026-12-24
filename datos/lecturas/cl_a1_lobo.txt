@@ -1,0 +1,81 @@
+titulo: The Boy Who Cried Wolf
+nivel: A1
+tipo: relato
+tema: Literatura clásica
+origen: adaptado
+autor: Esopo
+referencia: Adaptación de la fábula «El pastor mentiroso», atribuida a Esopo
+licencia: Obra original de dominio público. Adaptación y traducción propias de esta aplicación
+== EN
+A boy looks after the sheep near a small village. Every day he sits on the hill. Nothing happens. He is bored.
+
+One morning he has an idea. He runs to the village and shouts, "Wolf! Wolf! A wolf is eating the sheep!"
+
+The people stop their work and run up the hill. But there is no wolf. The boy laughs. "It's a joke!" he says. The people are angry, and they go home.
+
+The next week, the boy does it again. "Wolf! Wolf!" The people run up the hill again. There is no wolf, and the boy laughs again.
+
+Then, one evening, a real wolf comes. The boy is very afraid. "Wolf! Wolf! Please help me!" he shouts. The people hear him, but nobody comes. "It's only a joke," they say.
+
+That night, the wolf eats many sheep. The boy sits on the hill and cries. Nobody believes a liar, even when he tells the truth.
+== ES
+Un muchacho cuida las ovejas cerca de un pueblo pequeño. Todos los días se sienta en la colina. No pasa nada. Está aburrido.
+
+Una mañana tiene una idea. Corre al pueblo y grita: «¡El lobo! ¡El lobo! ¡Un lobo se está comiendo las ovejas!».
+
+La gente deja su trabajo y sube corriendo la colina. Pero no hay ningún lobo. El muchacho se ríe. «¡Es una broma!», dice. La gente se enoja y se va a casa.
+
+La semana siguiente, el muchacho lo hace otra vez. «¡El lobo! ¡El lobo!». La gente vuelve a subir corriendo la colina. No hay ningún lobo, y el muchacho se ríe otra vez.
+
+Entonces, una noche, llega un lobo de verdad. El muchacho tiene mucho miedo. «¡El lobo! ¡El lobo! ¡Por favor, ayúdenme!», grita. La gente lo oye, pero nadie viene. «Es solo una broma», dicen.
+
+Esa noche el lobo se come muchas ovejas. El muchacho se sienta en la colina y llora. Nadie le cree a un mentiroso, ni siquiera cuando dice la verdad.
+== GLOSARIO
+boy=muchacho, niño; near=cerca de; small=pequeño; every day=todos los días; every=cada; day=día; sits=se sienta; hill=colina; nothing=nada; happens=pasa; morning=mañana; idea=idea; runs=corre; run=corren; eating=comiendo; eats=come; people=gente; stop=dejan, detienen; work=trabajo; no=ningún, no; angry=enojados; home=casa; next=siguiente; week=semana; again=otra vez; then=entonces; evening=noche (temprano); real=de verdad; comes=viene, llega; very=muy, mucho; please=por favor; help=ayudar; hear=oyen; nobody=nadie; only=solo; night=noche; many=muchas; cries=llora; even=incluso, ni siquiera; when=cuando; tells=dice, cuenta; truth=verdad; says=dice; say=dicen; laughs=se ríe
+== VOCABULARIO
+look after
+village
+wolf | wʊlf | sustantivo | A1 | wolves | lobo | A wolf lives in the forest. = Un lobo vive en el bosque. | | | Un lobo: wolf. Dos lobos: wolves.
+sheep | ʃip | sustantivo | A1 | | oveja, ovejas | There are ten sheep. = Hay diez ovejas. | | | Es igual en singular y en plural: one sheep, two sheep.
+bored | bɔrd | adjetivo | A1 | | aburrido (persona) | I'm bored. = Estoy aburrido. | | interested | «Bored» es cómo se siente alguien; «boring», lo que causa aburrimiento.
+shout | ʃaʊt | verbo | A1 | shouts, shouted, shouting | gritar | Don't shout! = ¡No grites! | yell | whisper
+joke | dʒoʊk | sustantivo | A1 | jokes | broma, chiste | It's only a joke. = Es solo una broma.
+afraid | əˈfreɪd | adjetivo | A1 | | con miedo | She is afraid of dogs. = Ella tiene miedo a los perros. | scared | brave | Se dice «I am afraid», no «I have afraid».
+believe | bɪˈliv | verbo | A1 | believes, believed, believing | creer | I believe you. = Te creo.
+liar | ˈlaɪɚ | sustantivo | A2 | liars | mentiroso | He is a liar. = Él es un mentiroso.
+== PREGUNTAS
+[literal|seleccion] What is the boy's job?
+He looks after sheep.
+He sells sheep.
+He teaches children.
+He makes jokes in the market.
+> «Look after» es cuidar: cuida las ovejas.
+
+[literal|seleccion] Why does the boy shout "Wolf!" the first time?
+He is bored.
+He sees a wolf.
+He is hungry.
+He is lost.
+> «He is bored»: lo hace para divertirse.
+
+[literal|vf] The people help the boy when the real wolf comes.
+false
+> Lo oyen, pero piensan que es otra broma: «nobody comes».
+
+[inferencial|seleccion] Why does nobody come the last time?
+They think the boy is lying.
+They are afraid of the wolf.
+They are sleeping.
+They don't hear him.
+> Dicen: «It's only a joke».
+
+[lexica|completar] The boy looks ___ the sheep.
+after
+> «Look after» es cuidar.
+
+[interpretativa|seleccion] What does the story teach?
+People stop believing a person who lies.
+Wolves are funny.
+Children must not work.
+Sheep are dangerous.
+> Es la enseñanza de la última oración.

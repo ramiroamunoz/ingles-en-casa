@@ -1,0 +1,71 @@
+titulo: The Hare and the Tortoise
+nivel: A1
+grupo: ninos
+tipo: relato
+tema: Fábulas y cuentos
+origen: adaptado
+autor: Esopo
+referencia: Adaptación de la fábula «La liebre y la tortuga», atribuida a Esopo
+licencia: Obra original de dominio público. Adaptación y traducción propias de esta aplicación
+== EN
+The hare is fast.
+
+The tortoise is slow.
+
+"Let's race!" says the tortoise.
+
+The hare runs and runs. Then he stops and sleeps.
+
+The tortoise walks and walks. She does not stop.
+
+The tortoise wins!
+== ES
+La liebre es rápida.
+
+La tortuga es lenta.
+
+«¡Hagamos una carrera!», dice la tortuga.
+
+La liebre corre y corre. Luego se detiene y duerme.
+
+La tortuga camina y camina. No se detiene.
+
+¡La tortuga gana!
+== DIBUJOS
+liebre
+tortuga
+tortuga
+liebre
+tortuga
+meta
+== GLOSARIO
+the=el, la; is=es; let's=hagamos, vamos a; says=dice; runs=corre; and=y; then=luego; he=él; she=ella; stops=se detiene; stop=detenerse; sleeps=duerme; walks=camina; does not=no; does=hace (aquí ayuda a negar); not=no
+== VOCABULARIO
+hare | hɛr | sustantivo | A1 | hares | liebre | The hare runs. = La liebre corre. | | | Se parece a «rabbit» (conejo), pero es más grande y más veloz.
+tortoise | ˈtɔrtəs | sustantivo | A1 | tortoises | tortuga (de tierra) | The tortoise is slow. = La tortuga es lenta. | | | La tortuga de mar se llama «turtle».
+fast | fæst | adjetivo | A1 | faster | rápido | My dog is fast. = Mi perro es rápido. | quick | slow
+slow | sloʊ | adjetivo | A1 | slower | lento | The bus is slow. = El autobús es lento. | | fast
+race | reɪs | verbo | A1 | races, raced, racing | competir en una carrera | Let's race to the tree! = ¡Una carrera hasta el árbol!
+win | wɪn | verbo | A1 | wins, won, winning | ganar | I want to win. = Quiero ganar. | | lose
+== PREGUNTAS
+[literal|seleccion] Who is slow?
+the tortoise @tortuga
+the hare @liebre
+the lion @leon
+> La tortuga es lenta: «The tortoise is slow».
+
+[literal|seleccion] Who sleeps?
+the hare @liebre
+the tortoise @tortuga
+the mouse @raton
+> La liebre se detiene y se duerme.
+
+[literal|seleccion] Who wins?
+the tortoise @meta
+the hare @liebre
+the crow @cuervo
+> Gana la tortuga.
+
+[inferencial|vf] The tortoise wins because she does not stop.
+true
+> No es la más rápida, pero sigue sin parar.

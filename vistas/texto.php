@@ -1,0 +1,27 @@
+<?php $id = (int) $x['id']; $es = ['borrador' => 'Borrador', 'publicado' => 'Publicado', 'archivado' => 'Archivado']; ?>
+<p><a href="<?= url('contenidos') ?>"><?= te('Volver a Contenidos') ?></a></p><h1><?= e($titulo) ?></h1>
+<?php if ($id): ?><form class="estado-texto" method="post" action="<?= url('texto_estado') ?>"><?= campo_ficha() ?><input type="hidden" name="id" value="<?= $id ?>"><p><?= te('Estado') ?>: <b><?= te($es[$x['estado']]) ?></b></p>
+<?php if ($x['estado'] !== 'publicado'): ?><button name="estado" value="publicado"><?= te('Publicar') ?></button><?php endif ?>
+<?php if ($x['estado'] !== 'borrador'): ?><button name="estado" value="borrador"><?= te('Pasar a borrador') ?></button><?php endif ?>
+<?php if ($x['estado'] !== 'archivado'): ?><button name="estado" value="archivado"><?= te('Archivar') ?></button><?php else: ?><button class="texto" name="estado" value="borrar" data-confirmar="<?= te('¿Borrar este texto y sus preguntas? No se puede deshacer.') ?>"><?= te('Borrar') ?></button><?php endif ?>
+<a href="<?= url('leer', ['id' => $id]) ?>"><?= te('Ver como lectura') ?></a></form><?php endif ?>
+<form class="ficha-form ancha" method="post" action="<?= url('texto_guardar') ?>"><?= campo_ficha() ?><input type="hidden" name="id" value="<?= $id ?>">
+<label for="titulo"><?= te('Título en inglés') ?></label><input id="titulo" name="titulo" lang="en" value="<?= e($x['titulo']) ?>" maxlength="160" required>
+<div class="fila"><div><label for="nivel"><?= te('Nivel') ?></label><?= selector('nivel', array_filter(lista_niveles(), fn($n) => !str_contains($n, '+')), $x['nivel']) ?></div><div><label for="grupo"><?= te('Desde qué edad') ?></label><?= selector('grupo', GRUPOS, $x['grupo']) ?></div><div><label for="tipo"><?= te('Tipo') ?></label><?= selector('tipo', TIPOS_TEXTO, $x['tipo']) ?></div><div><label for="tema_id"><?= te('Tema') ?></label><?= selector('tema_id', ['0' => 'Sin tema'] + $temas, (string) $x['tema_id']) ?></div></div>
+<label for="cuerpo"><?= te('Texto en inglés') ?></label><textarea id="cuerpo" name="cuerpo" lang="en" rows="12" required><?= e($x['cuerpo']) ?></textarea><small><?= te('Separe los párrafos con una línea en blanco.') ?></small>
+<label for="traduccion"><?= te('Traducción al español') ?></label><textarea id="traduccion" name="traduccion" rows="12"><?= e($x['traduccion']) ?></textarea><small><?= te('Los mismos párrafos, en el mismo orden. Puede dejarla vacía.') ?></small>
+<label for="glosario"><?= te('Glosario rápido') ?></label><textarea id="glosario" name="glosario" rows="3"><?= e($x['glosario']) ?></textarea><small><?= te('Palabras que solo necesitan una traducción breve. Ejemplo: ripe=maduro; stall=puesto') ?></small>
+<details><summary><?= te('Dibujos y fuente') ?></summary>
+<label for="dibujos"><?= te('Dibujos, uno por párrafo y por línea') ?></label><textarea id="dibujos" name="dibujos" rows="4"><?= e($x['dibujos']) ?></textarea><small><?= te('Se muestran a los niños. Disponibles:') ?> <?= e(implode(', ', array_keys(DIBUJOS))) ?></small>
+<label for="portada"><?= te('Ilustración de portada') ?></label><?= selector('portada', nombres_portadas(), $x['portada']) ?>
+<label for="origen"><?= te('Origen') ?></label><?= selector('origen', ORIGENES, $x['origen']) ?>
+<label for="autor"><?= te('Autor') ?></label><input id="autor" name="autor" value="<?= e($x['autor']) ?>" maxlength="160">
+<label for="licencia"><?= te('Licencia o permiso') ?></label><input id="licencia" name="licencia" value="<?= e($x['licencia']) ?>" maxlength="160">
+<label for="referencia"><?= te('Referencia bibliográfica') ?></label><textarea id="referencia" name="referencia" rows="2"><?= e($x['referencia']) ?></textarea></details>
+<button class="principal"><?= te('Guardar texto') ?></button></form>
+<?php if ($id): ?>
+<section id="vocabulario"><h2><?= te('Palabras clave') ?></h2>
+<?php if ($entradas): ?><ul class="lista-simple"><?php foreach ($entradas as $n): ?><li><span><a lang="en" href="<?= url('entrada', ['id' => $n['id'], 'texto' => $id]) ?>"><?= e($n['termino']) ?></a> <span class="es"><?= e($n['significado']) ?></span></span><form method="post" action="<?= url('texto_palabra') ?>"><?= campo_ficha() ?><input type="hidden" name="id" value="<?= $id ?>"><button class="texto" name="quitar" value="<?= (int) $n['id'] ?>"><?= te('Quitar') ?></button></form></li><?php endforeach ?></ul><?php endif ?>
+<form class="filtros" method="post" action="<?= url('texto_palabra') ?>"><?= campo_ficha() ?><input type="hidden" name="id" value="<?= $id ?>"><div><label for="termino"><?= te('Palabra o expresión') ?></label><input id="termino" name="termino" lang="en" maxlength="80" autocapitalize="none" required></div><button><?= te('Agregar') ?></button></form></section>
+<section id="preguntas"><h2><?= te('Preguntas') ?></h2><?php if ($preguntas): ?><ul class="lista-simple"><?php foreach ($preguntas as $q): ?><li><span><a lang="en" href="<?= url('pregunta', ['id' => $q['id']]) ?>"><?= e($q['enunciado']) ?></a><br><small><?= te(HABILIDADES[$q['habilidad']] ?? '') ?>, <?= te(tipos_ejercicio()[$q['tipo']]['nombre']) ?></small></span><form method="post" action="<?= url('pregunta_borrar') ?>" data-confirmar="<?= te('¿Borrar esta pregunta?') ?>"><?= campo_ficha() ?><input type="hidden" name="id" value="<?= (int) $q['id'] ?>"><button class="texto"><?= te('Borrar') ?></button></form></li><?php endforeach ?></ul><?php endif ?>
+<p><a class="boton" href="<?= url('pregunta', ['texto' => $id]) ?>"><?= te('Agregar pregunta') ?></a></p></section><?php endif ?>

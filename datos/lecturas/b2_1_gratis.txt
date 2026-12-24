@@ -1,0 +1,78 @@
+titulo: The Price of Free Apps
+nivel: B2
+tipo: negocios
+tema: Negocios y tecnología
+== EN
+When was the last time you paid for an app? For many people, the answer is never. We check maps, send messages, edit photographs and play games without spending a cent. Yet the companies behind these products employ thousands of people and pay for enormous computer centers. Somebody must be footing the bill.
+
+In many cases, that somebody is an advertiser. The more time you spend on a free app, the more advertisements you can be shown, and the more the company learns about what you are likely to buy. From this point of view, your attention is not a side effect of the business. It is what is being sold.
+
+This has consequences for the way apps are designed. A product that charges a fee has to be useful enough for customers to renew it. A product that lives on advertising has to be hard to put down. Endless feeds, notifications and videos that start by themselves are not accidents. They are the result of careful testing to work out what keeps people looking at the screen.
+
+It would be unfair to conclude that free services are simply a trick. Millions of people who could not afford a subscription have benefited from them, and plenty of small businesses rely on them to reach customers. Nor does paying guarantee privacy: some paid products collect data as well.
+
+The real issue is whether we know what we are agreeing to. Few users read the terms of service, which are often long and written by lawyers for lawyers. If a shop asked to follow you home in exchange for a free coffee, you would probably turn the offer down. Online, a similar question is asked dozens of times a year, and we click "accept" without looking up.
+== ES
+¿Cuándo fue la última vez que pagó por una aplicación? Para mucha gente, la respuesta es nunca. Consultamos mapas, enviamos mensajes, editamos fotografías y jugamos sin gastar un centavo. Sin embargo, las empresas que están detrás de esos productos emplean a miles de personas y pagan enormes centros de computación. Alguien tiene que estar pagando la cuenta.
+
+En muchos casos, ese alguien es un anunciante. Cuanto más tiempo pasa usted en una aplicación gratuita, más anuncios se le pueden mostrar y más aprende la empresa sobre lo que probablemente comprará. Desde este punto de vista, su atención no es un efecto secundario del negocio. Es lo que se está vendiendo.
+
+Esto influye en la forma en que se diseñan las aplicaciones. Un producto que cobra una cuota debe ser lo bastante útil para que los clientes la renueven. Un producto que vive de la publicidad debe ser difícil de soltar. Las listas sin fin, las notificaciones y los videos que empiezan solos no son casualidad. Son el resultado de pruebas cuidadosas para averiguar qué mantiene a la gente mirando la pantalla.
+
+Sería injusto concluir que los servicios gratuitos son un simple engaño. Millones de personas que no podrían pagar una suscripción se han beneficiado de ellos, y muchos pequeños negocios dependen de ellos para llegar a sus clientes. Pagar tampoco garantiza la privacidad: algunos productos de pago también recopilan datos.
+
+La verdadera cuestión es si sabemos qué estamos aceptando. Pocos usuarios leen las condiciones del servicio, que suelen ser largas y estar escritas por abogados para abogados. Si una tienda le pidiera seguirlo hasta su casa a cambio de un café gratis, probablemente usted rechazaría la oferta. En internet nos hacen una pregunta parecida decenas de veces al año, y pulsamos «aceptar» sin levantar la vista.
+== GLOSARIO
+free=gratuito; behind=detrás de; thousands=miles; enormous=enormes; advertiser=anunciante; advertisements=anuncios; likely=probable; point of view=punto de vista; attention=atención; sold=vendido; consequences=consecuencias; designed=diseñadas; charges=cobra; customers=clientes; renew=renovar; endless=sin fin; feeds=listas de publicaciones; themselves=sí mismos; careful=cuidadoso; unfair=injusto; conclude=concluir; trick=engaño; afford=permitirse, poder pagar; subscription=suscripción; plenty=muchos; reach=llegar a; nor=ni, tampoco; privacy=privacidad; collect=recopilar; issue=cuestión, problema; agreeing=aceptando; few=pocos; terms of service=condiciones del servicio; lawyers=abogados; dozens=decenas; yet=sin embargo
+== VOCABULARIO
+foot the bill | ˌfʊt ðə ˈbɪl | expresión | B2 | foots the bill, footed the bill, footing the bill | pagar la cuenta, hacerse cargo del gasto | The company footed the bill. = La empresa pagó la cuenta. | pay, pick up the tab | | Suele sugerir que quien paga lo hace por otros.
+side effect | ˈsaɪd ɪˌfɛkt | sustantivo | B2 | side effects | efecto secundario | Tiredness is a common side effect. = El cansancio es un efecto secundario frecuente.
+fee | fi | sustantivo | B2 | fees | cuota, honorario, tarifa | There is a monthly fee. = Hay una cuota mensual. | charge | | «Price» es el precio de un producto; «fee», el pago por un servicio o derecho; «fare», el de un viaje.
+put down | ˌpʊt ˈdaʊn | phrasal verb | B2 | puts down, putting down | soltar, dejar (algo que se tiene en la mano) | I couldn't put the book down. = No podía soltar el libro. | | pick up | Dicho de una persona significa menospreciarla.
+work out | ˌwɝk ˈaʊt | phrasal verb | B2 | works out, worked out, working out | averiguar, resolver | We worked out the total cost. = Calculamos el costo total. | figure out, solve | | También significa hacer ejercicio, o que algo sale bien: It worked out in the end.
+rely on | rɪˈlaɪ ˌɑn | phrasal verb | B2 | relies on, relied on, relying on | depender de, confiar en | You can rely on her. = Puedes confiar en ella. | depend on, count on | distrust
+in exchange for | ɪn ɪksˈtʃeɪndʒ fɚ | expresión | B2 | | a cambio de | He fixed my car in exchange for lessons. = Arregló mi auto a cambio de clases. | in return for
+turn down | ˌtɝn ˈdaʊn | phrasal verb | B2 | turns down, turned down, turning down, turn the offer down | rechazar (una oferta o invitación) | She turned down the job. = Ella rechazó el trabajo. | reject, refuse | accept | También significa bajar el volumen: Turn down the music.
+== PREGUNTAS
+[literal|seleccion] According to the text, who often pays for free apps?
+Advertisers.
+Governments.
+The users' employers.
+Computer centers.
+> «In many cases, that somebody is an advertiser».
+
+[inferencial|seleccion] Why does the writer say that attention "is what is being sold"?
+Because companies earn money by showing ads to users.
+Because users pay with their credit cards.
+Because attention is bad for health.
+Because apps are sold in shops.
+> El anunciante paga por llegar a quien está mirando la pantalla.
+
+[contextual|seleccion] "Hard to put down" describes a product that:
+people find difficult to stop using
+is physically heavy
+is difficult to understand
+is often criticized
+> El sentido aquí es figurado: cuesta soltarlo, dejar de usarlo.
+
+[critica|seleccion] How does the writer deal with the opposite opinion?
+By admitting that free services bring real benefits.
+By ignoring it.
+By saying that only lawyers believe it.
+By offering statistics against it.
+> El cuarto párrafo comienza con «It would be unfair to conclude...» y reconoce ventajas de los servicios gratuitos.
+
+[interpretativa|seleccion] What is the function of the example of the shop and the coffee?
+To make an online habit look strange by comparing it with daily life.
+To recommend cheaper coffee.
+To show that shops follow their customers.
+To explain how advertisements are made.
+> La comparación hace visible algo que en internet aceptamos sin pensar.
+
+[lexica|completar] You would probably turn the offer ___.
+down
+> «Turn down» es rechazar. Es separable: turn the offer down.
+
+[literal|vf] The writer believes that paid apps always protect your data.
+false
+> «Nor does paying guarantee privacy»: pagar tampoco garantiza la privacidad.

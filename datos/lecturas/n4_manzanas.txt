@@ -1,0 +1,64 @@
+titulo: Three Red Apples
+nivel: A1
+grupo: ninos
+tipo: relato
+tema: La familia
+== EN
+I see a big tree.
+
+I see three red apples.
+
+One apple is for Mom.
+
+One apple is for Dad.
+
+And one apple is for me!
+
+Yum! I like apples.
+== ES
+Veo un árbol grande.
+
+Veo tres manzanas rojas.
+
+Una manzana es para mamá.
+
+Una manzana es para papá.
+
+¡Y una manzana es para mí!
+
+¡Qué rico! Me gustan las manzanas.
+== DIBUJOS
+arbol
+manzanas
+mama
+papa
+nino
+manzana
+== GLOSARIO
+i=yo; see=veo; a=un, una; big=grande; three=tres; red=rojo, roja; one=uno, una; is=es; for=para; and=y; me=mí; yum=¡qué rico!; like=me gusta
+== VOCABULARIO
+tree | tri | sustantivo | A1 | trees | árbol | The tree is big. = El árbol es grande.
+apple | ˈæpəl | sustantivo | A1 | apples | manzana | I eat an apple. = Como una manzana.
+mom | mɑm | sustantivo | A1 | moms | mamá | My mom is here. = Mi mamá está aquí. | mother
+dad | dæd | sustantivo | A1 | dads | papá | My dad is tall. = Mi papá es alto. | father
+== PREGUNTAS
+[literal|seleccion] What is in the tree?
+apples @manzanas
+a boat @barco
+a ball @pelota
+> En el árbol hay tres manzanas.
+
+[literal|completar] I see ___ red apples. (a number)
+three
+3
+> Son tres: «three».
+
+[literal|seleccion] Who gets the first apple?
+Mom @mama
+Dad @papa
+the bird @pajaro
+> La primera manzana es para mamá.
+
+[literal|vf] One apple is for Dad.
+true
+> La segunda manzana es para papá.

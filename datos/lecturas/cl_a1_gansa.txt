@@ -1,0 +1,86 @@
+titulo: The Goose with the Golden Eggs
+nivel: A1
+tipo: relato
+tema: Literatura clásica
+origen: adaptado
+autor: Esopo
+referencia: Adaptación de la fábula «La gallina de los huevos de oro», atribuida a Esopo
+licencia: Obra original de dominio público. Adaptación y traducción propias de esta aplicación
+== EN
+A farmer and his wife are poor. They have a small house, a garden and one white goose.
+
+One morning, the farmer finds a yellow egg. It is very heavy. "Look!" he says to his wife. "This egg is gold!"
+
+Every day the goose lays one golden egg. Every day the farmer sells it at the market. Soon they have a big house, new clothes and good food.
+
+But the farmer is not happy. "One egg a day is not enough," he says. "I want all the gold today. There is a lot of gold inside the goose!"
+
+"Be patient," says his wife. "We have everything we need."
+
+The farmer doesn't listen. He kills the goose and looks inside. There is no gold. It is a goose like any other goose.
+
+Now they have no goose and no golden eggs. The farmer wanted everything, and he lost everything.
+== ES
+Un granjero y su esposa son pobres. Tienen una casa pequeña, un huerto y una gansa blanca.
+
+Una mañana, el granjero encuentra un huevo amarillo. Es muy pesado. «¡Mira!», le dice a su esposa. «¡Este huevo es de oro!».
+
+Todos los días la gansa pone un huevo de oro. Todos los días el granjero lo vende en el mercado. Pronto tienen una casa grande, ropa nueva y buena comida.
+
+Pero el granjero no está contento. «Un huevo al día no es suficiente», dice. «Quiero todo el oro hoy. ¡Hay mucho oro dentro de la gansa!».
+
+«Ten paciencia», dice su esposa. «Tenemos todo lo que necesitamos».
+
+El granjero no escucha. Mata a la gansa y mira adentro. No hay oro. Es una gansa como cualquier otra.
+
+Ahora no tienen gansa ni huevos de oro. El granjero lo quería todo, y lo perdió todo.
+== GLOSARIO
+wife=esposa; small=pequeña; garden=huerto, jardín; white=blanca; finds=encuentra; yellow=amarillo; look=mira; looks=mira; gold=oro; every day=todos los días; every=cada; day=día; market=mercado; soon=pronto; big=grande; new=nueva; clothes=ropa; good=buena; food=comida; happy=contento; want=quiero; wanted=quería; today=hoy; a lot of=mucho; inside=dentro, adentro; everything=todo; need=necesitamos; listen=escuchar; kills=mata; like=como; any other=cualquier otra; now=ahora; lost=perdió; morning=mañana; they=ellos; this=este; sells=vende; one=un, uno; house=casa; says=dice
+== VOCABULARIO
+farmer | ˈfɑrmɚ | sustantivo | A1 | farmers | granjero, agricultor | The farmer has ten cows. = El granjero tiene diez vacas.
+goose | ɡus | sustantivo | A1 | geese | ganso, gansa | The goose is white. = La gansa es blanca. | | | Una gansa: goose. Dos gansas: geese.
+golden | ˈɡoʊldən | adjetivo | A2 | | de oro, dorado | She has golden hair. = Ella tiene el cabello dorado.
+lay | leɪ | verbo | A2 | lays, laid, laying | poner (huevos) | Hens lay eggs. = Las gallinas ponen huevos.
+poor | pʊr | adjetivo | A1 | poorer | pobre | They were poor but happy. = Eran pobres pero felices. | | rich
+heavy | ˈhɛvi | adjetivo | A1 | heavier | pesado | This bag is heavy. = Esta bolsa es pesada. | | light
+enough | ɪˈnʌf | adverbio | A1 | | suficiente | Is there enough bread? = ¿Hay suficiente pan? | | | Se pronuncia con f final.
+patient | ˈpeɪʃənt | adjetivo | A2 | | paciente | Be patient with him. = Ten paciencia con él. | | impatient | También significa «paciente» de un médico.
+== PREGUNTAS
+[literal|seleccion] What is special about the goose?
+It lays golden eggs.
+It can speak.
+It is very big.
+It is yellow.
+> «Every day the goose lays one golden egg».
+
+[literal|seleccion] What does the farmer do with the eggs?
+He sells them.
+He eats them.
+He gives them to his friends.
+He keeps them in the garden.
+> Los vende en el mercado.
+
+[inferencial|seleccion] Why does the farmer kill the goose?
+He thinks there is a lot of gold inside.
+He is hungry.
+The goose is old.
+His wife tells him to do it.
+> Quiere todo el oro en un solo día.
+
+[literal|vf] There is gold inside the goose.
+false
+> «There is no gold».
+
+[lexica|seleccion] The opposite of "poor" is:
+rich
+small
+happy
+heavy
+> «Rich» es rico.
+
+[interpretativa|seleccion] Which sentence is the best lesson for this story?
+If you want too much, you can lose what you have.
+Gold is bad for animals.
+Farmers should not have geese.
+It is good to sell eggs.
+> La última oración lo resume: lo quería todo y lo perdió todo.

@@ -1,0 +1,70 @@
+titulo: Fog Everywhere
+nivel: C2
+tipo: relato
+tema: Literatura clásica
+origen: clasico
+autor: Charles Dickens
+referencia: Dickens, C. (1853). Bleak House (capítulo 1, fragmento). Edición digital de Standard Ebooks: https://standardebooks.org/ebooks/charles-dickens/bleak-house
+licencia: Dominio público. Traducción al español propia de esta aplicación
+== EN
+London. Michaelmas term lately over, and the Lord Chancellor sitting in Lincoln’s Inn Hall. Implacable November weather. As much mud in the streets as if the waters had but newly retired from the face of the earth, and it would not be wonderful to meet a Megalosaurus, forty feet long or so, waddling like an elephantine lizard up Holborn Hill. Smoke lowering down from chimney-pots, making a soft black drizzle, with flakes of soot in it as big as full-grown snowflakes—gone into mourning, one might imagine, for the death of the sun. Dogs, undistinguishable in mire. Horses, scarcely better; splashed to their very blinkers. Foot passengers, jostling one another’s umbrellas in a general infection of ill temper, and losing their foothold at street-corners, where tens of thousands of other foot passengers have been slipping and sliding since the day broke (if this day ever broke), adding new deposits to the crust upon crust of mud, sticking at those points tenaciously to the pavement, and accumulating at compound interest.
+
+Fog everywhere. Fog up the river, where it flows among green aits and meadows; fog down the river, where it rolls defiled among the tiers of shipping and the waterside pollutions of a great (and dirty) city. Fog on the Essex marshes, fog on the Kentish heights. Fog creeping into the cabooses of collier-brigs; fog lying out on the yards and hovering in the rigging of great ships; fog drooping on the gunwales of barges and small boats. Fog in the eyes and throats of ancient Greenwich pensioners, wheezing by the firesides of their wards; fog in the stem and bowl of the afternoon pipe of the wrathful skipper, down in his close cabin; fog cruelly pinching the toes and fingers of his shivering little ’prentice boy on deck. Chance people on the bridges peeping over the parapets into a nether sky of fog, with fog all round them, as if they were up in a balloon and hanging in the misty clouds.
+== ES
+Londres. Hace poco que ha terminado el período de sesiones de San Miguel, y el Lord Canciller está reunido en el salón de Lincoln's Inn. Un tiempo implacable de noviembre. Tanto barro en las calles como si las aguas acabaran de retirarse de la faz de la tierra, y no sería asombroso encontrarse con un Megalosaurus, de unos doce metros de largo, contoneándose como un lagarto elefantino por Holborn Hill. El humo desciende de las chimeneas y forma una llovizna suave y negra, con copos de hollín tan grandes como copos de nieve bien crecidos, que se han puesto de luto, podría uno imaginar, por la muerte del sol. Perros, indistinguibles en el fango. Caballos, apenas mejor; salpicados hasta las anteojeras. Peatones que hacen chocar sus paraguas, contagiados todos de mal humor, y que pierden pie en las esquinas, donde decenas de miles de otros peatones han venido resbalando y patinando desde que amaneció (si es que este día llegó a amanecer), y añaden nuevos depósitos a las costras y costras de barro, que en esos puntos se adhieren con tenacidad al pavimento y se acumulan a interés compuesto.
+
+Niebla por todas partes. Niebla río arriba, donde fluye entre islotes y prados verdes; niebla río abajo, donde rueda sucia entre las hileras de barcos y las inmundicias ribereñas de una ciudad grande (y mugrienta). Niebla en los pantanos de Essex, niebla en las alturas de Kent. Niebla que se cuela en las cocinas de los bergantines carboneros; niebla tendida sobre las vergas y suspendida en los aparejos de los grandes barcos; niebla que cae sobre las bordas de barcazas y botes. Niebla en los ojos y gargantas de los viejos pensionados de Greenwich, que resuellan junto al fuego en sus salas; niebla en la boquilla y la cazoleta de la pipa que fuma por la tarde el iracundo patrón, abajo, en su camarote cerrado; niebla que pellizca con crueldad los dedos de los pies y de las manos de su pequeño aprendiz, que tirita en cubierta. Gente que pasa por los puentes y se asoma por los parapetos a un cielo inferior de niebla, con niebla a su alrededor, como si estuviera en un globo, suspendida entre las nubes brumosas.
+== GLOSARIO
+michaelmas term=período de sesiones judiciales de otoño; michaelmas=San Miguel; term=período; lately=hace poco; over=terminado; lord chancellor=Lord Canciller, juez supremo de la Cancillería; weather=tiempo; mud=barro; streets=calles; newly=recién; retired=retirado; earth=tierra; wonderful=asombroso; lizard=lagarto; elephantine=enorme como un elefante; smoke=humo; lowering=descendiendo; chimney-pots=chimeneas; drizzle=llovizna; flakes=copos; soot=hollín; snowflakes=copos de nieve; full-grown=bien crecidos; undistinguishable=indistinguibles; scarcely=apenas; splashed=salpicados; blinkers=anteojeras; foot passengers=peatones; umbrellas=paraguas; infection=contagio; losing=perdiendo; foothold=apoyo del pie; slipping=resbalando; sliding=patinando; adding=añadiendo; deposits=depósitos; crust=costra; sticking=adhiriéndose; pavement=pavimento; accumulating=acumulándose; fog=niebla; everywhere=por todas partes; flows=fluye; aits=islotes de río; meadows=prados; rolls=rueda; defiled=ensuciada; tiers=hileras; shipping=barcos; waterside=ribereñas; marshes=pantanos; heights=alturas; creeping=colándose; cabooses=cocinas de barco; collier-brigs=bergantines carboneros; yards=vergas; hovering=suspendida; rigging=aparejos; drooping=cayendo; gunwales=bordas; barges=barcazas; throats=gargantas; pensioners=pensionados; firesides=junto al fuego; wards=salas; stem=boquilla; bowl=cazoleta; skipper=patrón de barco; cabin=camarote; cruelly=con crueldad; pinching=pellizcando; toes=dedos del pie; shivering=que tirita; deck=cubierta; chance=casual; bridges=puentes; peeping=asomándose; parapets=parapetos; nether=inferior; balloon=globo; hanging=suspendidos; misty=brumosas; hall=salón
+== VOCABULARIO
+implacable | ɪmˈplækəbəl | adjetivo | C2 | | implacable | He faced an implacable enemy. = Se enfrentó a un enemigo implacable. | relentless | merciful
+waddle | ˈwɑdəl | verbo | C2 | waddles, waddled, waddling | andar contoneándose, como un pato | The ducks waddled across the road. = Los patos cruzaron el camino contoneándose.
+go into mourning | ˌɡoʊ ɪntu ˈmɔrnɪŋ | expresión | C2 | gone into mourning, went into mourning, goes into mourning | ponerse de luto | The country went into mourning. = El país se puso de luto. | grieve
+mire | maɪɚ | sustantivo | C2 | | fango, lodo | The cart sank in the mire. = La carreta se hundió en el fango. | mud
+jostle | ˈdʒɑsəl | verbo | C2 | jostles, jostled, jostling | empujar, chocar (en una multitud) | Fans jostled for a better view. = Los aficionados se empujaban para ver mejor. | push, elbow
+tenaciously | təˈneɪʃəsli | adverbio | C2 | | con tenacidad | She held tenaciously to her plan. = Se aferró con tenacidad a su plan. | firmly | loosely
+compound interest | ˌkɑmpaʊnd ˈɪntrəst | sustantivo | C2 | | interés compuesto | Savings grow through compound interest. = Los ahorros crecen con el interés compuesto. | | | Dickens aplica al barro un término financiero.
+wheeze | wiz | verbo | C2 | wheezes, wheezed, wheezing | respirar con silbido, resollar | The old dog wheezed. = El viejo perro resollaba.
+wrathful | ˈræθfəl | adjetivo | C2 | | iracundo | He gave us a wrathful look. = Nos lanzó una mirada iracunda. | furious, angry | calm
+== PREGUNTAS
+[literal|seleccion] When does the scene take place?
+On a November day.
+On a summer night.
+At dawn in spring.
+At Christmas.
+> «Implacable November weather».
+
+[interpretativa|seleccion] What is the effect of the Megalosaurus?
+London seems to return to a prehistoric age of mud.
+The reader expects a real monster.
+The story becomes a children's tale.
+It shows that Dickens was a scientist.
+> El barro es tanto que las aguas parecen haberse retirado hace poco de la tierra.
+
+[inferencial|seleccion] Why are the flakes of soot "gone into mourning"?
+They are black, as if the sun had died.
+Somebody important has died.
+They fall very slowly.
+They are made of paper.
+> Copos negros en vez de blancos: la ropa de luto de la nieve.
+
+[critica|seleccion] Many sentences have no main verb ("London." "Fog everywhere."). What does this achieve?
+It gives still, repeated impressions, as if nothing could move forward.
+It is a grammatical mistake.
+It makes the action very fast.
+It imitates a dialogue.
+> La sintaxis detenida imita una ciudad inmóvil bajo la niebla.
+
+[interpretativa|seleccion] The mud accumulates "at compound interest". This phrase:
+links the dirt of the city to the language of money
+explains how banks work
+describes a pleasant scene
+means that the mud is valuable
+> Es una metáfora financiera, adecuada para una novela sobre un pleito interminable por una herencia.
+
+[contextual|seleccion] "If this day ever broke" plays with the expression "day broke", which means that:
+the sun came up
+the day was ruined
+the clock stopped
+the work ended
+> «Break» se dice del amanecer: «daybreak». La duda sugiere que nunca aclaró.

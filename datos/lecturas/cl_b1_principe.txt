@@ -1,0 +1,100 @@
+titulo: The Happy Prince
+nivel: B1
+tipo: relato
+tema: Literatura clásica
+origen: adaptado
+autor: Oscar Wilde
+referencia: Adaptación del cuento «The Happy Prince» (1888), de Oscar Wilde
+licencia: Obra original de dominio público. Adaptación y traducción propias de esta aplicación
+== EN
+High above the city stood the statue of the Happy Prince. He was covered with thin leaves of gold, his eyes were two blue sapphires, and there was a red ruby on his sword.
+
+One autumn night, a little swallow flew over the city. His friends had already left for Egypt, where it was warm. He settled down between the feet of the statue. Just as he was falling asleep, a drop of water fell on him. Then another. The Happy Prince was crying.
+
+"When I was alive," said the statue, "I lived in a palace, and I never saw sorrow. Now I stand so high that I can see all the misery of my city. In a poor house, a woman is sewing. Her son is ill, and she has nothing to give him but water. Will you take her the ruby from my sword?"
+
+"They are waiting for me in Egypt," said the swallow. But the prince looked so sad that he agreed to stay one night.
+
+The next day, the prince asked him to take a sapphire to a young writer who was too cold to finish his play. The day after, he gave the other sapphire to a girl who sold matches. "Now you are blind," said the swallow, "so I will stay with you always."
+
+The swallow flew over the city and told the prince what he saw: hungry children under the bridges. Leaf by leaf, he took off the gold and gave it to the poor.
+
+Then the snow came. The swallow grew colder and colder, but he would not leave the prince. At last he knew that he was going to die. He kissed the prince and fell down at his feet. At that moment, something cracked inside the statue. It was the prince's heart.
+
+"How ugly he looks without his gold!" said the mayor the next morning, and the statue was pulled down.
+== ES
+En lo alto, sobre la ciudad, se alzaba la estatua del Príncipe Feliz. Estaba cubierta de finas hojas de oro, sus ojos eran dos zafiros azules y en su espada había un rubí rojo.
+
+Una noche de otoño, una pequeña golondrina voló sobre la ciudad. Sus amigas ya se habían ido a Egipto, donde hacía calor. Se acomodó entre los pies de la estatua. Justo cuando se estaba quedando dormida, le cayó encima una gota de agua. Luego otra. El Príncipe Feliz estaba llorando.
+
+«Cuando estaba vivo», dijo la estatua, «vivía en un palacio y nunca vi el dolor. Ahora estoy tan alto que puedo ver toda la miseria de mi ciudad. En una casa pobre hay una mujer que cose. Su hijo está enfermo, y ella no tiene nada que darle, salvo agua. ¿Le llevarías el rubí de mi espada?».
+
+«Me están esperando en Egipto», dijo la golondrina. Pero el príncipe parecía tan triste que aceptó quedarse una noche.
+
+Al día siguiente, el príncipe le pidió que llevara un zafiro a un joven escritor que tenía demasiado frío para terminar su obra de teatro. Un día después, le dio el otro zafiro a una niña que vendía fósforos. «Ahora estás ciego», dijo la golondrina, «así que me quedaré contigo para siempre».
+
+La golondrina volaba sobre la ciudad y le contaba al príncipe lo que veía: niños hambrientos bajo los puentes. Hoja por hoja, fue quitando el oro y se lo dio a los pobres.
+
+Entonces llegó la nieve. La golondrina tenía cada vez más frío, pero no quiso dejar al príncipe. Por fin supo que iba a morir. Besó al príncipe y cayó a sus pies. En ese momento, algo se quebró dentro de la estatua. Era el corazón del príncipe.
+
+«¡Qué feo se ve sin su oro!», dijo el alcalde a la mañana siguiente, y derribaron la estatua.
+== GLOSARIO
+high above=en lo alto, sobre; stood=se alzaba; covered=cubierta; thin=finas; leaves=hojas; leaf=hoja; gold=oro; eyes=ojos; blue=azules; ruby=rubí; autumn=otoño; flew=voló; already=ya; left=se habían ido; warm=cálido; drop=gota; crying=llorando; alive=vivo; palace=palacio; misery=miseria; ill=enfermo; nothing but=nada más que; waiting=esperando; sad=triste; agreed=aceptó; stay=quedarse; writer=escritor; cold=con frío; colder=con más frío; play=obra de teatro; matches=fósforos; always=para siempre; told=contó; hungry=hambrientos; bridges=puentes; took off=quitó; snow=nieve; die=morir; kissed=besó; fell=cayó; inside=dentro de; heart=corazón; ugly=feo; without=sin; prince=príncipe; happy=feliz; between=entre; poor=pobres; feet=pies; at last=por fin; grew=se volvió
+== VOCABULARIO
+statue | ˈstætʃu | sustantivo | B1 | statues | estatua | There is a statue in the square. = Hay una estatua en la plaza. | | | No confundir con «status» (condición, categoría).
+sapphire | ˈsæfaɪɚ | sustantivo | B1 | sapphires | zafiro | The ring has a sapphire. = El anillo tiene un zafiro.
+sword | sɔrd | sustantivo | B1 | swords | espada | The king had a sword. = El rey tenía una espada. | | | La w no se pronuncia.
+swallow | ˈswɑloʊ | sustantivo | B1 | swallows | golondrina | A swallow flew past the window. = Una golondrina pasó volando frente a la ventana. | | | Como verbo significa «tragar».
+settle down | ˌsɛtəl ˈdaʊn | phrasal verb | B1 | settles down, settled down, settling down | acomodarse, ponerse cómodo | She settled down with a book. = Se acomodó con un libro. | | | También significa sentar cabeza: They settled down and had children.
+fall asleep | ˌfɔl əˈslip | expresión | B1 | falls asleep, fell asleep, falling asleep | quedarse dormido | I fell asleep on the bus. = Me quedé dormido en el autobús. | | wake up
+sorrow | ˈsɑroʊ | sustantivo | B1 | sorrows | pena, dolor | His face was full of sorrow. = Su rostro estaba lleno de pena. | sadness, grief | joy
+sew | soʊ | verbo | B1 | sews, sewed, sewn, sewing | coser | My aunt taught me to sew. = Mi tía me enseñó a coser. | | | Suena igual que «so».
+blind | blaɪnd | adjetivo | B1 | | ciego | The old man is blind. = El anciano es ciego.
+crack | kræk | verbo | B1 | cracks, cracked, cracking | quebrarse, agrietarse | The glass cracked. = El vaso se quebró. | break
+pull down | ˌpʊl ˈdaʊn | phrasal verb | B1 | pulls down, pulled down, pulling down | derribar, demoler | They pulled down the old theater. = Derribaron el viejo teatro. | demolish, knock down | build, put up
+== PREGUNTAS
+[literal|seleccion] Why was the prince crying?
+He could see the suffering in his city.
+He wanted to go to Egypt.
+He had lost his sword.
+The swallow had left him.
+> Desde lo alto veía toda la miseria de la ciudad.
+
+[literal|seleccion] Who received the ruby?
+A woman with a sick child.
+A young writer.
+A girl who sold matches.
+The mayor.
+> El rubí fue para la mujer que cosía; los zafiros, para el escritor y la niña.
+
+[inferencial|seleccion] Why did the swallow stay after the prince gave away his eyes?
+He had grown to love him.
+He didn't know the way to Egypt.
+He wanted the gold.
+The mayor ordered him to stay.
+> «Now you are blind, so I will stay with you always».
+
+[interpretativa|seleccion] What is ironic about the name "Happy Prince"?
+He is unhappy because he finally sees the truth.
+He was never a real prince.
+He laughs all the time.
+Nobody in the city knows him.
+> Fue feliz mientras ignoraba el sufrimiento de los demás.
+
+[critica|seleccion] What does the mayor's comment show?
+He only sees the value of the outside.
+He understands what the prince did.
+He is sorry about the swallow.
+He wants to help the poor.
+> Juzga la estatua por el oro que perdió, sin preguntarse a dónde fue.
+
+[contextual|seleccion] "The statue was pulled down" means that it was:
+destroyed or removed
+painted again
+moved to a palace
+covered with gold
+> «Pull down» es derribar.
+
+[lexica|completar] He was falling ___ when a drop of water fell on him.
+asleep
+> «Fall asleep» es quedarse dormido.

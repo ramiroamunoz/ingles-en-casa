@@ -1,0 +1,82 @@
+titulo: On Being Wrong in Public
+nivel: C2
+tipo: ensayo
+tema: Ciencias sociales
+== EN
+There is a peculiar silence that follows a public mistake. The lecturer who has misattributed a quotation, the manager whose forecast has come spectacularly undone, the uncle who has held forth at dinner on a subject that his niece turns out to have studied: each inhabits, for a second or two, a space in which everything remains possible. What is said next will be remembered long after the error itself has been forgotten.
+
+Most of us, alas, use those seconds badly. We quibble. We discover that we had been speaking loosely, or that the question was ill posed, or that we had meant the opposite all along. The maneuver seldom convinces anyone, but conviction is hardly the point; we are not so much defending a claim as defending a self. To concede the one feels perilously close to surrendering the other.
+
+And yet it is by no means obvious that the two should be so tightly bound. A scientist who revises a hypothesis in the light of new evidence is held up as a model of integrity. A politician who does precisely the same is accused of having no spine. We profess to admire the open mind, provided that we are never obliged to watch it change. Small wonder, then, that people learn to alter their opinions the way one leaves a tedious party, by edging discreetly towards the door and hoping that nobody will ask for an explanation.
+
+I do not wish to make a virtue of error, still less to join the chorus that urges us to "embrace failure" from the comfort of conspicuous success. Mistakes can be costly, and the cost is often borne by those who did not make them. An apology that comes too easily may be merely another form of evasion. What I have in mind is more pedestrian: the plain sentence, uttered without theatre, in which a person says what she had believed, what she now believes, and what it was that made the difference.
+
+Such sentences are rarer than they ought to be, and they do something that no amount of being right can accomplish. They let the rest of us see how a mind is moved. They also make it marginally safer for the next person, sitting further down the table, turning pink, to put up a hand and say: I'm afraid I got that wrong.
+== ES
+Hay un silencio peculiar que sigue a un error público. El conferencista que atribuyó mal una cita, la gerente cuyo pronóstico se vino abajo de manera espectacular, el tío que pontificó durante la cena sobre un tema que, según resulta, su sobrina ha estudiado: cada uno habita, durante uno o dos segundos, un espacio en el que todo sigue siendo posible. Lo que se diga a continuación se recordará mucho después de que el error mismo se haya olvidado.
+
+La mayoría de nosotros, por desgracia, usamos mal esos segundos. Buscamos evasivas. Descubrimos que hablábamos en sentido amplio, o que la pregunta estaba mal planteada, o que siempre habíamos querido decir lo contrario. La maniobra rara vez convence a alguien, pero convencer no es realmente lo que importa; más que defender una afirmación, nos defendemos a nosotros mismos. Ceder en lo primero se siente peligrosamente cerca de entregar lo segundo.
+
+Y, sin embargo, no es en absoluto evidente que ambas cosas deban estar tan atadas. A un científico que revisa una hipótesis a la luz de nueva evidencia se lo presenta como modelo de integridad. A un político que hace exactamente lo mismo se lo acusa de no tener carácter. Decimos admirar la mente abierta, siempre que no nos veamos obligados a verla cambiar. No sorprende, entonces, que la gente aprenda a modificar sus opiniones como quien se va de una fiesta tediosa: acercándose con discreción a la puerta y esperando que nadie pida explicaciones.
+
+No quiero hacer del error una virtud, y menos aún sumarme al coro que nos exhorta a «abrazar el fracaso» desde la comodidad de un éxito notorio. Los errores pueden ser costosos, y el costo lo cargan a menudo quienes no los cometieron. Una disculpa que llega con demasiada facilidad puede ser tan solo otra forma de evasión. Lo que tengo en mente es más pedestre: la oración sencilla, dicha sin teatro, en la que una persona explica qué creía, qué cree ahora y qué fue lo que marcó la diferencia.
+
+Esas oraciones son más escasas de lo que deberían, y consiguen algo que no se logra por más que uno tenga razón. Nos dejan ver cómo se mueve una mente. También hacen un poco más seguro que la siguiente persona, sentada más allá en la mesa, sonrojándose, levante la mano y diga: me temo que me equivoqué.
+== GLOSARIO
+peculiar=peculiar; mistake=error; lecturer=conferencista; misattributed=atribuido mal; quotation=cita; forecast=pronóstico; niece=sobrina; inhabits=habita; remains=sigue siendo; forgotten=olvidado; alas=por desgracia; loosely=en sentido amplio; ill posed=mal planteada; opposite=contrario; all along=todo el tiempo; maneuver=maniobra; seldom=rara vez; claim=afirmación; perilously=peligrosamente; surrendering=entregar; bound=atadas; evidence=evidencia; held up=presentado; spine=carácter (literalmente, columna vertebral); provided that=siempre que; provided=siempre que; obliged=obligados; alter=modificar; tedious=tedioso; edging=acercándose poco a poco; discreetly=con discreción; virtue=virtud; chorus=coro; urges=exhorta; embrace=abrazar; failure=fracaso; conspicuous=notorio; costly=costosos; apology=disculpa; merely=meramente; evasion=evasión; plain=sencilla; uttered=pronunciada; rarer=más escasas; ought=deberían; accomplish=lograr; marginally=ligeramente; pink=rosado; self=uno mismo, el yo
+== VOCABULARIO
+come undone | ˌkʌm ʌnˈdʌn | expresión | C2 | comes undone, came undone, coming undone, come spectacularly undone | venirse abajo, deshacerse | The plan came undone in a week. = El plan se vino abajo en una semana. | fall apart, unravel | hold together | En sentido literal se dice de un nudo o un botón que se suelta.
+hold forth | ˌhoʊld ˈfɔrθ | phrasal verb | C2 | holds forth, held forth, holding forth | pontificar, disertar largamente | He held forth on the subject of wine. = Disertó largamente sobre el vino. | pontificate | | Sugiere que el hablante aburre o presume.
+quibble | ˈkwɪbəl | verbo | C2 | quibbles, quibbled, quibbling | discutir por minucias, usar evasivas | Let's not quibble over a few cents. = No discutamos por unos centavos. | nitpick, split hairs
+concede | kənˈsid | verbo | C2 | concedes, conceded, conceding | admitir, ceder (a disgusto) | She conceded that he was right. = Admitió que él tenía razón. | admit, acknowledge | deny | Implica más resistencia que «admit».
+by no means | baɪ ˌnoʊ ˈminz | expresión | C2 | | de ninguna manera, en absoluto | It is by no means certain. = No es seguro en absoluto. | not at all | certainly
+profess | prəˈfɛs | verbo | C2 | professes, professed, professing | declarar, decir (con dudosa sinceridad) | He professes to love opera. = Dice que ama la ópera. | claim | | A menudo insinúa que la declaración no es del todo sincera.
+small wonder | ˌsmɔl ˈwʌndɚ | expresión | C2 | | no es de extrañar | Small wonder that he left. = No es de extrañar que se fuera. | no wonder
+bear | bɛr | verbo | C2 | bears, bore, borne, bearing | cargar con, soportar | The poor bear the cost. = Los pobres cargan con el costo. | carry, shoulder | | «Borne» es el participio de cargar; «born», el de nacer.
+pedestrian | pəˈdɛstriən | adjetivo | C2 | | pedestre, corriente, sin brillo | The prose is rather pedestrian. = La prosa es más bien corriente. | ordinary, prosaic | brilliant, inspired | Como sustantivo significa «peatón».
+== PREGUNTAS
+[literal|seleccion] According to the writer, what tends to be remembered longest?
+The reaction that follows the mistake.
+The mistake itself.
+The name of the lecturer.
+The silence.
+> «What is said next will be remembered long after the error itself has been forgotten».
+
+[interpretativa|seleccion] What do we really defend when we quibble?
+Our image of ourselves.
+The facts of the case.
+Other people's feelings.
+Our professional rules.
+> «We are not so much defending a claim as defending a self».
+
+[inferencial|seleccion] The contrast between the scientist and the politician is meant to show that:
+we judge the same behavior by different standards
+politicians are less intelligent than scientists
+scientists never make mistakes
+evidence has no place in politics
+> Ambos hacen «precisely the same», pero uno recibe elogios y el otro reproches.
+
+[contextual|seleccion] "What I have in mind is more pedestrian" means that the proposal is:
+simple and ordinary
+related to walking
+dull and useless
+impossible to achieve
+> «Pedestrian» suele ser peyorativo; aquí el autor lo usa con modestia irónica.
+
+[critica|seleccion] What is the writer's attitude to the slogan "embrace failure"?
+Skeptical, because it often comes from people who can afford to fail.
+Enthusiastic, because failure is always useful.
+Neutral, because it is only a slogan.
+Confused, because its meaning is unclear.
+> La clave es «from the comfort of conspicuous success».
+
+[lexica|completar] The cost is often ___ by those who did not make the mistakes. (participle of "bear")
+borne
+> «Borne» con e final: cargado, soportado. «Born» se reserva para el nacimiento.
+
+[critica|seleccion] Which of these replies would the writer value most?
+"I thought sales would rise; the March figures have changed my mind."
+"You must have misunderstood my question."
+"Sorry, sorry, it's all my fault, let's move on."
+"I was speaking in very general terms."
+> Dice qué creía, qué cree ahora y qué marcó la diferencia: las tres partes que pide el cuarto párrafo.

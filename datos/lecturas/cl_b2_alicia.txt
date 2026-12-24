@@ -1,0 +1,75 @@
+titulo: Down the Rabbit-Hole
+nivel: B2
+tipo: relato
+tema: Literatura clásica
+origen: clasico
+autor: Lewis Carroll
+referencia: Carroll, L. (1865). Alice's Adventures in Wonderland (capítulo 1, fragmento). Edición digital de Standard Ebooks: https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel
+licencia: Dominio público. Traducción al español propia de esta aplicación
+== EN
+Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, “and what is the use of a book,” thought Alice “without pictures or conversations?”
+
+So she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid), whether the pleasure of making a daisy-chain would be worth the trouble of getting up and picking the daisies, when suddenly a White Rabbit with pink eyes ran close by her.
+
+There was nothing so very remarkable in that; nor did Alice think it so very much out of the way to hear the Rabbit say to itself, “Oh dear! Oh dear! I shall be late!” (when she thought it over afterwards, it occurred to her that she ought to have wondered at this, but at the time it all seemed quite natural); but when the Rabbit actually took a watch out of its waistcoat-pocket, and looked at it, and then hurried on, Alice started to her feet, for it flashed across her mind that she had never before seen a rabbit with either a waistcoat-pocket, or a watch to take out of it, and burning with curiosity, she ran across the field after it, and fortunately was just in time to see it pop down a large rabbit-hole under the hedge.
+
+In another moment down went Alice after it, never once considering how in the world she was to get out again.
+The rabbit-hole went straight on like a tunnel for some way, and then dipped suddenly down, so suddenly that Alice had not a moment to think about stopping herself before she found herself falling down a very deep well.
+== ES
+Alicia empezaba a cansarse mucho de estar sentada junto a su hermana en la orilla sin tener nada que hacer. Una o dos veces había echado una mirada al libro que leía su hermana, pero no tenía dibujos ni diálogos. «¿Y de qué sirve un libro», pensó Alicia, «sin dibujos ni diálogos?».
+
+Así que estaba considerando para sus adentros (lo mejor que podía, porque el calor del día la hacía sentirse muy adormilada y torpe) si el placer de hacer una cadena de margaritas valdría la molestia de levantarse a recogerlas, cuando de pronto un Conejo Blanco de ojos rosados pasó corriendo cerca de ella.
+
+No había en eso nada tan extraordinario; tampoco le pareció a Alicia tan fuera de lo común oír que el Conejo se decía: «¡Ay, ay! ¡Voy a llegar tarde!» (cuando lo pensó después, se le ocurrió que debería haberse extrañado, pero en ese momento todo le pareció muy natural). Pero cuando el Conejo sacó de verdad un reloj del bolsillo del chaleco, lo miró y siguió de prisa, Alicia se puso en pie de un salto, porque de repente comprendió que nunca había visto un conejo con bolsillo de chaleco ni con un reloj que sacar de él. Muerta de curiosidad, corrió tras él por el campo y, por suerte, llegó justo a tiempo para verlo meterse de golpe en una gran madriguera, bajo el seto.
+
+Un momento después, allá fue Alicia tras él, sin pensar ni una vez cómo se las iba a arreglar para salir.
+La madriguera seguía recta como un túnel durante un trecho y luego se hundía de repente, tan de repente que Alicia no tuvo ni un instante para pensar en detenerse antes de verse cayendo por un pozo muy profundo.
+== GLOSARIO
+tired=cansada; bank=orilla; once or twice=una o dos veces; conversations=diálogos; considering=considerando; own=propia; mind=mente; sleepy=adormilada; stupid=torpe; pleasure=placer; daisy-chain=cadena de margaritas; daisies=margaritas; getting up=levantarse; picking=recoger; suddenly=de repente; rabbit=conejo; close=cerca; remarkable=extraordinario; late=tarde; afterwards=después; wondered=extrañado; quite=muy, bastante; watch=reloj; waistcoat-pocket=bolsillo del chaleco; hurried=se apresuró; before=antes; field=campo; fortunately=por suerte; pop=meterse de golpe; rabbit-hole=madriguera de conejo; hedge=seto; straight=recto; tunnel=túnel; dipped=se hundió; falling=cayendo; deep=profundo; well=pozo; stopping=detenerse; use=utilidad
+== VOCABULARIO
+peep | pip | verbo | B2 | peeps, peeped, peeping | echar una mirada rápida, espiar | He peeped through the window. = Echó una mirada por la ventana. | glance | stare
+be worth | bi ˈwɝθ | expresión | B2 | be worth, is worth, was worth | valer la pena, valer | The museum is worth a visit. = El museo merece una visita. | | | Si sigue un verbo, lleva -ing: It's worth trying.
+out of the way | ˌaʊt əv ðə ˈweɪ | expresión | B2 | | fuera de lo común (uso antiguo); apartado | They live in an out of the way village. = Viven en un pueblo apartado. | unusual, remote | | En la frase de Carroll significa «raro». Hoy se usa sobre todo para lugares apartados.
+occur to | əˈkɝ tə | phrasal verb | B2 | occurs to, occurred to, occurring to | ocurrírsele (a alguien) | It occurred to me that he was lying. = Se me ocurrió que él mentía. | cross someone's mind
+ought to | ˈɔtə | expresión | B2 | | debería | You ought to rest. = Deberías descansar. | should | | «Ought to have» + participio habla de algo que no se hizo.
+flash across | ˌflæʃ əˈkrɔs | phrasal verb | B2 | flashes across, flashed across | cruzar de pronto (una idea por la mente) | An idea flashed across her mind. = Una idea cruzó su mente. | | | Con «through» es más frecuente hoy: flashed through her mind.
+burn with | ˈbɝn wɪð | phrasal verb | B2 | burns with, burned with, burning with | arder de, morirse de (curiosidad, rabia) | He was burning with anger. = Ardía de rabia.
+== PREGUNTAS
+[literal|seleccion] Why was Alice bored?
+She had nothing to do.
+Her sister was talking too much.
+The weather was cold.
+She had lost her watch.
+> «...and of having nothing to do». El libro de su hermana tampoco le interesaba.
+
+[literal|seleccion] What finally made Alice jump to her feet?
+The Rabbit took a watch out of its pocket.
+The Rabbit had pink eyes.
+The Rabbit spoke.
+Her sister called her.
+> Que el Conejo hablara le pareció natural; lo que la sorprendió fue el reloj.
+
+[inferencial|seleccion] What is humorous about Alice's reaction?
+She is not surprised by a talking rabbit at first.
+She is afraid of rabbits.
+She thinks the rabbit is her sister.
+She wants to buy the watch.
+> El narrador aclara que solo después pensó que debería haberse extrañado.
+
+[contextual|seleccion] "Whether the pleasure of making a daisy-chain would be worth the trouble" means that Alice is asking herself if:
+the result justifies the effort
+the daisies cost money
+making the chain is dangerous
+her sister will be angry
+> «Be worth the trouble»: compensar la molestia.
+
+[interpretativa|seleccion] "Never once considering how in the world she was to get out again" shows that Alice is:
+impulsive
+patient
+unhappy
+careful
+> Se lanza tras el Conejo sin pensar en las consecuencias.
+
+[lexica|completar] Later, it ___ to her that she ought to have wondered at this. (past of "occur")
+occurred
+> El pasado de «occur» duplica la r: occurred.

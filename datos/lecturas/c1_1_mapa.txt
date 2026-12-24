@@ -1,0 +1,82 @@
+titulo: What the Map Leaves Out
+nivel: C1
+tipo: ensayo
+tema: Ciencias sociales
+== EN
+Every map is a set of decisions disguised as a fact. Someone has had to determine which roads deserve a line, which rivers deserve a name, and which neighborhoods can be summed up in a patch of grey. None of this makes maps dishonest. A map that included everything would be the size of the territory and about as useful as no map at all.
+
+The same holds true for the figures with which we describe a society. An average income, a literacy rate or a measure of household size compresses thousands of lives into something that can be printed in a table. The compression is precisely what makes the figure valuable: it allows us to compare, to notice change, and to argue about something other than our own anecdotes. Trouble arises only when we lose sight of the fact that something has been left out.
+
+Consider the household, a unit that surveys tend to take for granted. Is it the people who sleep under one roof, or those who eat from the same pot? What of the son who works abroad and sends money home every month? Depending on the definition adopted, he is either a member of the family economy or a stranger to it. Neither answer is wrong, yet each will yield a different picture of who depends on whom.
+
+It might be tempting to infer from this that figures can be made to say anything and should therefore be ignored. This would be to throw out the baby with the bathwater. A definition that has been stated openly can be examined, criticized and improved; a vague impression cannot. What distinguishes a careful researcher is not the possession of perfect categories but the willingness to say where they begin to blur.
+
+Readers, for their part, can cultivate a modest habit. Faced with a striking number, they might ask not only whether it is true but what had to be decided before it could be counted. The question rarely demolishes the figure. More often than not, it makes it speak.
+== ES
+Todo mapa es un conjunto de decisiones disfrazado de hecho. Alguien ha tenido que determinar qué caminos merecen una línea, qué ríos merecen un nombre y qué barrios pueden resumirse en una mancha gris. Nada de esto vuelve deshonestos a los mapas. Un mapa que lo incluyera todo tendría el tamaño del territorio y sería casi tan útil como no tener ninguno.
+
+Lo mismo vale para las cifras con que describimos una sociedad. Un ingreso promedio, una tasa de alfabetización o una medida del tamaño del hogar comprimen miles de vidas en algo que puede imprimirse en una tabla. Esa compresión es precisamente lo que hace valiosa la cifra: nos permite comparar, notar cambios y discutir sobre algo que no sean nuestras propias anécdotas. El problema surge solo cuando perdemos de vista que algo quedó afuera.
+
+Pensemos en el hogar, una unidad que las encuestas suelen dar por sentada. ¿Son las personas que duermen bajo un mismo techo o las que comen de la misma olla? ¿Y el hijo que trabaja en el extranjero y envía dinero cada mes? Según la definición que se adopte, es un miembro de la economía familiar o un extraño a ella. Ninguna de las dos respuestas es errónea, pero cada una arrojará una imagen distinta de quién depende de quién.
+
+Podría ser tentador inferir de esto que a las cifras se les puede hacer decir cualquier cosa y que, por lo tanto, habría que ignorarlas. Eso sería tirar al bebé junto con el agua de la bañera. Una definición expresada abiertamente puede examinarse, criticarse y mejorarse; una impresión vaga, no. Lo que distingue a un investigador cuidadoso no es poseer categorías perfectas, sino estar dispuesto a decir dónde empiezan a desdibujarse.
+
+Los lectores, por su parte, pueden cultivar un hábito modesto. Ante una cifra llamativa, podrían preguntarse no solo si es verdadera, sino también qué hubo que decidir antes de poder contarla. La pregunta rara vez derriba la cifra. Las más de las veces, la hace hablar.
+== GLOSARIO
+set=conjunto; disguised=disfrazado; determine=determinar; deserve=merecen; neighborhoods=barrios; summed up=resumidos; patch=mancha, retazo; dishonest=deshonestos; size=tamaño; useful=útil; figures=cifras; figure=cifra; average income=ingreso promedio; literacy rate=tasa de alfabetización; household=hogar; compresses=comprime; valuable=valioso; allows=permite; argue=discutir; trouble=problema; left out=omitido; surveys=encuestas; roof=techo; pot=olla; abroad=en el extranjero; stranger=extraño; neither=ninguno (de dos); tempting=tentador; infer=inferir; therefore=por lo tanto; ignored=ignoradas; stated=expresada; openly=abiertamente; vague=vaga; willingness=disposición; cultivate=cultivar; modest=modesto; habit=hábito; faced=ante, frente a; rarely=rara vez; demolishes=derriba; whom=quién; leaves out=omite
+== VOCABULARIO
+hold true | ˌhoʊld ˈtru | expresión | C1 | holds true, held true | ser válido, cumplirse | The rule holds true for all cases. = La regla vale para todos los casos. | apply
+arise | əˈraɪz | verbo | C1 | arises, arose, arisen, arising | surgir (un problema, una duda) | Problems may arise later. = Pueden surgir problemas después. | emerge, occur | | Es más formal que «come up». No confundir con «rise» (subir) ni con «raise» (levantar algo).
+lose sight of | ˌluz ˈsaɪt əv | expresión | C1 | loses sight of, lost sight of, losing sight of | perder de vista, olvidar | Don't lose sight of your goal. = No pierda de vista su objetivo. | forget | keep in mind
+take for granted | ˌteɪk fɚ ˈɡræntɪd | expresión | C1 | takes for granted, took for granted, taken for granted | dar por sentado; no valorar | We take clean water for granted. = Damos por sentada el agua limpia. | assume | question, appreciate
+yield | jild | verbo | C1 | yields, yielded, yielding | arrojar, producir (un resultado) | The study yielded clear results. = El estudio arrojó resultados claros. | produce, provide | | Es frecuente en textos de investigación. También significa «ceder».
+throw out the baby with the bathwater | ˌθroʊ aʊt ðə ˈbeɪbi wɪð ðə ˈbæθˌwɔtɚ | expresión | C1 | throwing out the baby with the bathwater | desechar lo valioso junto con lo que no sirve | Let's fix the plan, not throw out the baby with the bathwater. = Corrijamos el plan, no desechemos también lo bueno.
+blur | blɝ | verbo | C1 | blurs, blurred, blurring | desdibujarse, volverse borroso | The line between work and home has blurred. = La línea entre el trabajo y la casa se ha desdibujado. | become unclear | sharpen
+striking | ˈstraɪkɪŋ | adjetivo | C1 | | llamativo, sorprendente | There is a striking difference. = Hay una diferencia llamativa. | remarkable | ordinary
+more often than not | mɔr ˈɔfən ðən ˈnɑt | expresión | C1 | | las más de las veces | More often than not, he is late. = Las más de las veces llega tarde. | usually | rarely
+== PREGUNTAS
+[literal|seleccion] According to the first paragraph, why must maps leave things out?
+Because a complete map would be useless.
+Because mapmakers want to deceive readers.
+Because rivers change their names.
+Because paper is expensive.
+> Un mapa que incluyera todo tendría el tamaño del territorio.
+
+[interpretativa|seleccion] What is the role of the map in the argument?
+It is an analogy that prepares a point about statistics.
+It is the main subject of the essay.
+It is an example of a dishonest document.
+It is a historical source.
+> «The same holds true for the figures...» marca el paso de la analogía al tema central.
+
+[inferencial|seleccion] What does the example of the son who works abroad show?
+That results depend on how a category is defined.
+That families should not send workers abroad.
+That surveys are always wrong.
+That money is the only link in a family.
+> Según la definición de hogar, el mismo hijo cuenta o no cuenta.
+
+[contextual|seleccion] "Each will yield a different picture" means that each answer will:
+produce a different picture
+hide a different picture
+reject a different picture
+paint over the picture
+> «Yield» aparece a menudo con «results», «data» y «evidence».
+
+[critica|seleccion] Which statement would the writer most likely accept?
+A figure is most useful when its definition is clear.
+Statistics should be replaced by personal stories.
+A good category has no unclear cases.
+Any number can prove any idea, so numbers are worthless.
+> El cuarto párrafo rechaza ignorar las cifras y valora las definiciones expresadas abiertamente.
+
+[lexica|completar] Surveys tend to ___ the household for granted.
+take
+> «Take something for granted»: el complemento va en medio de la expresión.
+
+[critica|seleccion] "It might be tempting to infer..." This opening is used to:
+present a conclusion that the writer is going to reject
+give the writer's final opinion
+introduce new data
+quote another author
+> Es un recurso habitual del inglés académico: se expone una inferencia posible con cautela («might») para luego refutarla.

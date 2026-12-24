@@ -1,0 +1,93 @@
+titulo: At the Market
+nivel: A1
+tipo: conversacion
+tema: Vida diaria
+== EN
+It is Saturday morning. Tom is at the market. He wants to make a fruit salad for his friends.
+
+"Good morning. Can I help you?" asks the seller.
+
+"Yes, please. I'm looking for mangoes," says Tom. "How much are they?"
+
+"They are two dollars each. These are very sweet."
+
+"Great. I'd like four, please. And how much are the bananas?"
+
+"One dollar for six. But look, these are not ripe. They are still green. Wait two days."
+
+"Oh. The party is tonight," says Tom. "Do you have any strawberries?"
+
+"I'm sorry, we are out of strawberries. But we have a nice pineapple."
+
+"Perfect! I'll take it. How much is everything?"
+
+"Eleven dollars, please."
+
+Tom gives her twenty dollars. She gives him nine dollars change. "Have a good party!" she says.
+== ES
+Es sábado por la mañana. Tom está en el mercado. Quiere preparar una ensalada de frutas para sus amigos.
+
+—Buenos días. ¿Puedo ayudarlo? —pregunta la vendedora.
+
+—Sí, por favor. Estoy buscando mangos —dice Tom—. ¿Cuánto cuestan?
+
+—Cuestan dos dólares cada uno. Estos son muy dulces.
+
+—Muy bien. Quisiera cuatro, por favor. ¿Y cuánto cuestan las bananas?
+
+—Un dólar por seis. Pero mire, estas no están maduras. Todavía están verdes. Espere dos días.
+
+—Ah. La fiesta es esta noche —dice Tom—. ¿Tiene frutillas?
+
+—Lo siento, se nos acabaron las frutillas. Pero tenemos una piña muy buena.
+
+—¡Perfecto! Me la llevo. ¿Cuánto es todo?
+
+—Once dólares, por favor.
+
+Tom le da veinte dólares. Ella le da nueve dólares de cambio. —¡Que tenga una buena fiesta! —le dice.
+== GLOSARIO
+saturday=sábado; market=mercado; wants=quiere; make=hacer, preparar; fruit=fruta; salad=ensalada; friends=amigos; help=ayudar; asks=pregunta; please=por favor; great=muy bien; look=mire, mira; green=verde; wait=espere, espera; days=días; party=fiesta; tonight=esta noche; strawberries=frutillas, fresas; pineapple=piña; perfect=perfecto; everything=todo; eleven=once; gives=da; twenty=veinte; nine=nueve; mangoes=mangos; bananas=bananas; these=estos, estas; still=todavía; sorry=lo siento
+== VOCABULARIO
+seller | ˈsɛlɚ | sustantivo | A1 | sellers | vendedor, vendedora | The seller is friendly. = La vendedora es amable. | | buyer
+look for | ˈlʊk fɔr | phrasal verb | A1 | looks for, looked for, looking for | buscar | I'm looking for my keys. = Estoy buscando mis llaves. | search for | find | No se separa: look for it. «Look at» es mirar y «look after» es cuidar.
+how much | ˌhaʊ ˈmʌtʃ | expresión | A1 | | cuánto, cuánto cuesta | How much is this bag? = ¿Cuánto cuesta este bolso? | | | Para precios en plural se dice «How much are they?».
+sweet | swit | adjetivo | A1 | sweeter | dulce | This orange is sweet. = Esta naranja es dulce. | | sour, bitter
+ripe | raɪp | adjetivo | A2 | | maduro (fruta) | The tomatoes are ripe. = Los tomates están maduros. | | unripe, green
+be out of | bi ˈaʊt əv | expresión | A2 | are out of, is out of, am out of, were out of, was out of | no tener más, haberse acabado | We are out of milk. = Se nos acabó la leche. | run out of | have plenty of
+change | tʃeɪndʒ | sustantivo | A2 | | cambio, vuelto (dinero) | Here is your change. = Aquí tiene su cambio. | | | Como verbo significa «cambiar».
+i'd like | aɪd ˈlaɪk | expresión | A1 | | quisiera | I'd like a coffee, please. = Quisiera un café, por favor. | I want | | Es más cortés que «I want».
+== PREGUNTAS
+[literal|seleccion] What does Tom want to make?
+A fruit salad.
+A cake.
+A soup.
+A mango juice.
+> «He wants to make a fruit salad for his friends».
+
+[inferencial|seleccion] Why doesn't Tom buy bananas?
+They are not ready to eat tonight.
+They are too expensive.
+He doesn't like them.
+There are no bananas.
+> Están verdes y la fiesta es esta noche; estarían listas en dos días.
+
+[contextual|seleccion] "We are out of strawberries" means:
+We have no strawberries now.
+The strawberries are outside.
+The strawberries are old.
+We don't like strawberries.
+> «Be out of» indica que algo se acabó. No habla de un lugar.
+
+[literal|vf] Tom buys a pineapple.
+true
+> «Perfect! I'll take it»: decide comprarla.
+
+[literal|completar] Tom gets ___ dollars change. (a number)
+nine
+9
+> Paga con veinte y la cuenta es once: quedan nueve.
+
+[lexica|completar] I'm looking ___ mangoes.
+for
+> «Look for» significa buscar.
