@@ -1,6 +1,6 @@
 <?php
 // Preparación común: errores, sesión, cabeceras de seguridad y archivos de la aplicación.
-const VERSION = '4.0.2';
+const VERSION = '5.0.0';
 date_default_timezone_set('America/La_Paz');
 mb_internal_encoding('UTF-8');
 ini_set('display_errors', '0');
@@ -10,6 +10,7 @@ ini_set('error_log', RAIZ . '/datos/registro.log');
 
 require RAIZ . '/app/nucleo/bd.php';
 require RAIZ . '/app/nucleo/ayudas.php';
+require RAIZ . '/app/nucleo/curso.php';
 require RAIZ . '/app/cuentas/cuentas.php';
 require RAIZ . '/app/configuracion/configuracion.php';
 require RAIZ . '/app/metodologia/evaluacion.php';
@@ -32,7 +33,7 @@ ini_set('session.gc_maxlifetime', (string) (30 * 86400));
 ini_set('session.gc_probability', '1');
 ini_set('session.gc_divisor', '200');
 ini_set('session.use_strict_mode', '1');
-session_name('ingles');
+session_name(nombre_sesion());
 session_set_cookie_params(['lifetime' => 30 * 86400, 'path' => '/', 'secure' => $seguro, 'httponly' => true, 'samesite' => 'Lax']);
 session_start();
 

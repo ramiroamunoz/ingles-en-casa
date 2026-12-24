@@ -1,0 +1,25 @@
+categoria: Construcción de oraciones
+
+[gramatical|ordenar|A1] Metti in ordine le parole. (Me gusta mucho el helado.)
+Mi piace molto il gelato.
+> «Piacere» funciona como «gustar».
+
+[gramatical|ordenar|A2] Metti in ordine le parole. (No he visto nunca este lugar.)
+Non ho mai visto questo posto.
+> «Mai» se coloca entre el auxiliar y el participio.
+
+[gramatical|ordenar|A2] Metti in ordine le parole. (Mi hermana vive en Roma.)
+Mia sorella vive a Roma.
+> Con un familiar en singular, el posesivo no lleva artículo.
+
+[gramatical|ordenar|B1] Metti in ordine le parole. (Se lo digo mañana.)
+Glielo dico domani.
+> Gli + lo se escribe en una sola palabra: glielo.
+
+[gramatical|ordenar|B1] Metti in ordine le parole. (Hace dos años que estudio italiano.)
+Studio italiano da due anni.
+> «Da» + tiempo con el verbo en presente.
+
+[gramatical|ordenar|B2] Metti in ordine le parole. (Creo que tienes razón.)
+Credo che tu abbia ragione.
+> «Credo che» pide subjuntivo, y el pronombre «tu» evita la ambigüedad.

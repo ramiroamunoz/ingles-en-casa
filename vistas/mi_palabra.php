@@ -1,5 +1,5 @@
 <p><a href="<?= url('diccionario') ?>"><?= te('Volver al diccionario') ?></a></p>
-<h1 lang="en" class="titulo-en"><?= e($d['termino']) ?> <?= boton_voz($d['termino']) ?></h1>
+<h1 lang="<?= LENGUA ?>" class="titulo-en"><?= e($d['termino']) ?> <?= boton_voz($d['termino']) ?></h1>
 <?php if ($n) require RAIZ . '/vistas/_entrada.php' ?>
 <p><?= te('Aciertos: %d. Fallos: %d.', $d['aciertos'], $d['fallos']) ?> <?= $d['proximo'] ? te('Próximo repaso: %s', date('d/m/Y', strtotime($d['proximo']))) : '' ?><?php if ($n && $n['tipo'] !== 'palabra' && !es_nino()): ?> <a href="<?= url('ficha', ['id' => $n['id']]) ?>"><?= te('Ver la ficha completa') ?></a><?php endif ?></p>
 <form class="ficha-form" method="post" action="<?= url('mi_palabra_guardar') ?>"><?= campo_ficha() ?><input type="hidden" name="id" value="<?= (int) $d['id'] ?>">

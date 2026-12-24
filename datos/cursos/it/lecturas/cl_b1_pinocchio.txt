@@ -1,0 +1,84 @@
+titulo: C'era una volta un pezzo di legno
+nivel: B1
+tipo: relato
+tema: Literatura clásica
+origen: clasico
+portada: juguetes
+autor: Carlo Collodi
+referencia: Collodi, C. (1902). Le avventure di Pinocchio: Storia di un burattino (cap. I, inicio). R. Bemporad & Figlio. Obra publicada por primera vez en 1883. Edición digital: Project Gutenberg, libro 52484
+licencia: Dominio público. Acentos modernizados (perché). Traducción al español propia de esta aplicación
+== EN
+— C'era una volta...
+
+— Un re! — diranno subito i miei piccoli lettori.
+
+— No, ragazzi, avete sbagliato. C'era una volta un pezzo di legno.
+
+Non era un legno di lusso, ma un semplice pezzo da catasta, di quelli che d'inverno si mettono nelle stufe e nei caminetti per accendere il fuoco e per riscaldare le stanze.
+
+Non so come andasse, ma il fatto gli è che un bel giorno questo pezzo di legno capitò nella bottega di un vecchio falegname, il quale aveva nome mastr'Antonio, se non che tutti lo chiamavano maestro Ciliegia, per via della punta del suo naso, che era sempre lustra e paonazza, come una ciliegia matura.
+
+Appena maestro Ciliegia ebbe visto quel pezzo di legno, si rallegrò tutto; e dandosi una fregatina di mani per la contentezza, borbottò a mezza voce:
+
+— Questo legno è capitato a tempo; voglio servirmene per fare una gamba di tavolino.
+== ES
+—Había una vez...
+
+—¡Un rey! —dirán enseguida mis pequeños lectores.
+
+—No, muchachos, se equivocaron. Había una vez un trozo de madera.
+
+No era una madera de lujo, sino un simple trozo de leña, de esos que en invierno se meten en las estufas y en las chimeneas para encender el fuego y calentar las habitaciones.
+
+No sé cómo fue, pero el caso es que un buen día ese trozo de madera fue a parar al taller de un viejo carpintero que se llamaba maestro Antonio, aunque todos lo llamaban maestro Cereza, a causa de la punta de su nariz, que estaba siempre brillante y morada como una cereza madura.
+
+Apenas maestro Cereza vio aquel trozo de madera, se alegró muchísimo; y frotándose las manos de contento, murmuró a media voz:
+
+—Esta madera llegó a tiempo; quiero usarla para hacer una pata de mesita.
+== GLOSARIO
+re=rey; subito=enseguida; lettori=lectores; piccoli=pequeños; ragazzi=muchachos; legno=madera; lusso=lujo; semplice=simple; catasta=pila de leña; inverno=invierno; stufe=estufas; caminetti=chimeneas; accendere=encender; fuoco=fuego; stanze=habitaciones; vecchio=viejo; punta=punta; naso=nariz; lustra=brillante; ciliegia=cereza; maestro=maestro; appena=apenas; ebbe visto=hubo visto; si rallegrò=se alegró; contentezza=contento; voce=voz; fregatina=frotada; mani=manos; tempo=tiempo; gamba=pata, pierna; tavolino=mesita; fatto=hecho, caso; sempre=siempre
+== VOCABULARIO
+c'era una volta | ˈtʃɛra ˈuna ˈvɔlta | expresión | B1 | c'erano una volta | había una vez, érase una vez | C'era una volta una principessa. = Había una vez una princesa. | | | Comienzo fijo de los cuentos.
+pezzo | ˈpɛttso | sustantivo masculino | A2 | pezzi | trozo, pedazo | Vuoi un pezzo di torta? = ¿Quieres un trozo de torta?
+riscaldare | riskalˈdare | verbo | B1 | riscalda, riscaldato, scaldare | calentar | Il sole riscalda la stanza. = El sol calienta la habitación. | scaldare | raffreddare
+capitare | kapiˈtare | verbo | B1 | capita, capitò, capitato, capitata, capitano | ir a parar, aparecer; ocurrir | Sono cose che capitano. = Son cosas que pasan. | succedere
+bottega | botˈteɡa | sustantivo femenino | B1 | botteghe | taller, tienda pequeña | La bottega del falegname è chiusa. = El taller del carpintero está cerrado. | | | Falso amigo: «bodega» se dice «cantina».
+falegname | faleɲˈɲame | sustantivo masculino | B1 | falegnami | carpintero | Mio nonno faceva il falegname. = Mi abuelo era carpintero.
+borbottare | borbotˈtare | verbo | B1 | borbottò, borbotta, borbottava | murmurar, refunfuñar | Borbotta sempre quando lavora. = Siempre refunfuña cuando trabaja. | mormorare
+servirsi di | serˈvirsi di | verbo | B1 | servirmene, si serve di, mi servo di | usar, valerse de | Mi servo di questo coltello. = Uso este cuchillo. | usare
+== PREGUNTAS
+[literal|seleccion] Che cosa c'era una volta, secondo il narratore?
+Un pezzo di legno.
+Un re.
+Un burattino.
+Un falegname povero.
+> Los lectores esperan un rey, pero el narrador los sorprende.
+
+[literal|seleccion] Perché tutti chiamano il falegname "maestro Ciliegia"?
+Per il colore del suo naso.
+Perché vende frutta.
+Perché ha un ciliegio.
+Perché è il suo cognome.
+> Tenía la nariz siempre brillante y morada como una cereza madura.
+
+[literal|vf] Il pezzo di legno era molto prezioso.
+false
+> «Non era un legno di lusso».
+
+[inferencial|seleccion] Che cosa vuole fare il falegname con il legno?
+Una gamba per un tavolo
+Un burattino
+Un fuoco
+Una porta
+> Quiere «fare una gamba di tavolino»; el muñeco vendrá después.
+
+[critica|seleccion] Che effetto ha l'inizio del racconto?
+Gioca con quello che i lettori si aspettano da una fiaba.
+Spiega come si lavora il legno.
+Presenta un fatto storico.
+Mette paura ai lettori.
+> Usa la fórmula de los cuentos y enseguida rompe la expectativa del rey.
+
+[lexica|completar] C'era una ___ un pezzo di legno.
+volta
+> «C'era una volta» equivale a «había una vez».

@@ -1,0 +1,67 @@
+titulo: La volpe e l'uva
+nivel: A1+
+tipo: relato
+tema: Literatura clásica
+origen: adaptado
+autor: Esopo
+referencia: Adaptación de la fábula «La zorra y las uvas», atribuida a Esopo
+licencia: Obra original de dominio público. Adaptación y traducción propias de esta aplicación
+== EN
+È un pomeriggio d'estate. Una volpe cammina da molte ore e ha fame. A un certo punto vede una vite molto alta, piena di uva.
+
+"Che bella uva!" pensa. "È matura e dolce. È perfetta per me."
+
+La volpe fa un salto, ma non arriva all'uva. Allora torna indietro, corre e salta di nuovo. Niente. Prova tre, quattro, cinque volte. L'uva è sempre troppo in alto.
+
+Alla fine la volpe è stanca. Guarda l'uva un'ultima volta e dice ad alta voce: "Non mi interessa. È ancora acerba!"
+
+Poi se ne va a testa alta. Ma un uccello, sul ramo, ride.
+== ES
+Es una tarde de verano. Una zorra camina desde hace muchas horas y tiene hambre. De pronto ve una parra muy alta, llena de uvas.
+
+«¡Qué uvas tan bonitas!», piensa. «Están maduras y dulces. Son perfectas para mí».
+
+La zorra da un salto, pero no alcanza las uvas. Entonces retrocede, corre y salta de nuevo. Nada. Prueba tres, cuatro, cinco veces. Las uvas siempre están demasiado arriba.
+
+Al final la zorra está cansada. Mira las uvas por última vez y dice en voz alta: «No me interesan. ¡Todavía están verdes!».
+
+Luego se va con la cabeza en alto. Pero un pájaro, en la rama, se ríe.
+== GLOSARIO
+pomeriggio=tarde; estate=verano; cammina=camina; ore=horas; vite=parra; alta=alta; piena=llena; bella=bonita; pensa=piensa; matura=madura; dolce=dulce; fa un salto=da un salto; salto=salto; arriva=alcanza, llega; allora=entonces; corre=corre; salta=salta; niente=nada; prova=prueba; volte=veces; volta=vez; sempre=siempre; troppo=demasiado; in alto=arriba; alla fine=al final; stanca=cansada; guarda=mira; ultima=última; ad alta voce=en voz alta; ancora=todavía; poi=luego; testa=cabeza; uccello=pájaro; ramo=rama; ride=se ríe; interessa=interesa
+== VOCABULARIO
+volpe | ˈvolpe | sustantivo femenino | A1 | volpi | zorra, zorro | La volpe è furba. = La zorra es astuta.
+uva | ˈuva | sustantivo femenino | A1 | | uvas | L'uva è dolce. = Las uvas son dulces. | | | En italiano se usa en singular: «mangio l'uva». Un solo grano es «un acino».
+avere fame | aˈvere ˈfame | expresión | A1 | ha fame, ho fame, hai fame | tener hambre | Hai fame? = ¿Tienes hambre? | | essere sazio
+tornare indietro | torˈnare inˈdjɛtro | verbo con partícula | A1 | torna indietro, torno indietro, tornato indietro | volver atrás, retroceder | Ho dimenticato le chiavi: torno indietro. = Olvidé las llaves: vuelvo atrás. | | andare avanti
+di nuovo | di ˈnwɔvo | expresión | A1 | | otra vez, de nuevo | Il telefono suona di nuovo. = El teléfono suena otra vez. | ancora
+acerbo | aˈtʃɛrbo | adjetivo | A1 | acerba, acerbi, acerbe | verde, sin madurar | La mela è acerba. = La manzana está verde. | | maturo
+andarsene | anˈdarsene | verbo con partícula | A2 | se ne va, me ne vado, te ne vai, se n'è andato, andarmene | irse, marcharse | È tardi, me ne vado. = Es tarde, me voy. | andare via | restare
+== PREGUNTAS
+[literal|seleccion] Perché la volpe vuole l'uva?
+Perché ha fame.
+Perché ha sete.
+Perché la vuole vendere.
+Perché è per un amico.
+> «Una volpe cammina da molte ore e ha fame».
+
+[literal|vf] La volpe salta una volta sola.
+false
+> Prueba tres, cuatro, cinco veces.
+
+[inferencial|seleccion] Perché dice che l'uva è acerba?
+Perché non può prenderla.
+Perché l'ha mangiata.
+Perché è verde.
+Perché glielo dice l'uccello.
+> Al principio la veía «matura e dolce». Cambia de opinión cuando no la alcanza.
+
+[interpretativa|seleccion] Che cosa insegna la favola?
+A volte disprezziamo quello che non possiamo avere.
+Chi cammina molto ha fame.
+L'uva è buona solo d'estate.
+Gli uccelli sono cattivi.
+> Todavía se dice «fare come la volpe con l'uva».
+
+[lexica|completar] La volpe se ne ___ a testa alta.
+va
+> «Andarsene»: me ne vado, te ne vai, se ne va.

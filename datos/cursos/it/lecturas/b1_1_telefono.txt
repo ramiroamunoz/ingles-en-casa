@@ -1,0 +1,71 @@
+titulo: Una settimana senza telefono
+nivel: B1
+tipo: articulo
+tema: Negocios y tecnología
+portada: telefono_anzuelo
+== EN
+Tutto è cominciato con una scommessa. Mia figlia sosteneva che non sarei riuscito a vivere sette giorni senza smartphone. Le ho dato il telefono, ho tirato fuori dal cassetto un vecchio orologio e ho accettato la sfida.
+
+I primi due giorni sono stati i peggiori. Ogni volta che aspettavo qualcosa, l'autobus o un caffè, la mano andava da sola verso la tasca vuota. Mi sono accorto che non cercavo un'informazione: cercavo di non annoiarmi.
+
+Al terzo giorno mi sono perso. Senza mappa ho dovuto chiedere indicazioni a una signora, che non solo mi ha accompagnato fino all'angolo, ma mi ha anche consigliato una trattoria. Ci sono andato, e aveva ragione lei.
+
+Naturalmente ci sono stati anche dei problemi. Ho mancato un appuntamento perché nessuno poteva avvisarmi che l'orario era cambiato, e in banca mi hanno guardato come se venissi da un altro secolo.
+
+Alla fine della settimana ho riacceso il telefono: centoquarantatré messaggi, di cui sei importanti. L'ho tenuto, ovviamente. Però adesso, la sera, lo metto via in quel cassetto. L'orologio, invece, lo porto ancora.
+== ES
+Todo empezó con una apuesta. Mi hija sostenía que yo no sería capaz de vivir siete días sin smartphone. Le di el teléfono, saqué del cajón un viejo reloj y acepté el desafío.
+
+Los dos primeros días fueron los peores. Cada vez que esperaba algo, el autobús o un café, la mano iba sola hacia el bolsillo vacío. Me di cuenta de que no buscaba información: trataba de no aburrirme.
+
+Al tercer día me perdí. Sin mapa tuve que pedirle indicaciones a una señora, que no solo me acompañó hasta la esquina, sino que además me recomendó una fonda. Fui, y ella tenía razón.
+
+Naturalmente también hubo problemas. Falté a una cita porque nadie podía avisarme de que el horario había cambiado, y en el banco me miraron como si viniera de otro siglo.
+
+Al final de la semana volví a encender el teléfono: ciento cuarenta y tres mensajes, de los cuales seis eran importantes. Me lo quedé, por supuesto. Pero ahora, por la noche, lo guardo en aquel cajón. El reloj, en cambio, todavía lo llevo.
+== GLOSARIO
+scommessa=apuesta; figlia=hija; senza=sin; cassetto=cajón; vecchio=viejo; orologio=reloj; peggiori=peores; aspettavo=esperaba; mano=mano; verso=hacia; tasca=bolsillo; vuota=vacío; cercavo=buscaba; mi sono perso=me perdí; mappa=mapa; indicazioni=indicaciones; signora=señora; accompagnato=acompañado; angolo=esquina; consigliato=recomendado; trattoria=fonda, restaurante sencillo; ragione=razón; mancato=faltado a; appuntamento=cita; avvisarmi=avisarme; orario=horario; banca=banco; secolo=siglo; riacceso=vuelto a encender; messaggi=mensajes; tenuto=conservado; ovviamente=por supuesto; invece=en cambio; porto=llevo; ancora=todavía; naturalmente=naturalmente; però=pero
+== VOCABULARIO
+sostenere | sosteˈnere | verbo | B1 | sosteneva, sostiene, sostengo, sostengono, sostenuto | sostener, afirmar | Sostiene di avere ragione. = Sostiene que tiene razón. | affermare | negare
+tirare fuori | tiˈrare ˈfwɔri | verbo con partícula | B1 | tirato fuori, tira fuori, tiro fuori | sacar (de un lugar) | Ha tirato fuori le chiavi dalla borsa. = Sacó las llaves del bolso. | estrarre | mettere via
+sfida | ˈsfida | sustantivo femenino | B1 | sfide | desafío, reto | È una sfida difficile. = Es un reto difícil.
+accorgersi | akˈkɔrdʒersi | verbo | B1 | mi sono accorto, si accorge, mi accorgo, si è accorta | darse cuenta | Non mi sono accorto dell'errore. = No me di cuenta del error. | rendersi conto | | Pide «di» + sustantivo o «che» + oración.
+annoiarsi | annoˈjarsi | verbo | B1 | annoiarmi, si annoia, mi annoio, annoiato | aburrirse | Mi annoio la domenica. = Me aburro los domingos. | | divertirsi
+come se | ˈkome ˈse | conector | B1 | | como si | Parla come se sapesse tutto. = Habla como si lo supiera todo. | | | Siempre va con subjuntivo imperfecto: come se fosse, come se venisse.
+mettere via | ˈmettere ˈvia | verbo con partícula | B1 | metto via, mette via, messo via, metti via, metterlo via | guardar, poner en su lugar | Metti via i giocattoli! = ¡Guarda los juguetes! | riporre | tirare fuori
+== PREGUNTAS
+[literal|seleccion] Perché l'autore ha rinunciato al telefono?
+Per una scommessa con la figlia.
+Perché si era rotto.
+Per risparmiare.
+Perché lo aveva perso.
+> «Tutto è cominciato con una scommessa».
+
+[inferencial|seleccion] Che cosa ha capito nei primi giorni?
+Che usava il telefono per non annoiarsi.
+Che aveva bisogno di molte informazioni.
+Che gli autobus erano sempre in ritardo.
+Che la figlia aveva torto.
+> «Non cercavo un'informazione: cercavo di non annoiarmi».
+
+[literal|vf] La trattoria consigliata dalla signora non gli è piaciuta.
+false
+> «Aveva ragione lei»: la recomendación era buena.
+
+[critica|seleccion] Qual è la posizione dell'autore?
+Il telefono è utile, ma conviene mettergli un limite.
+Il telefono è del tutto inutile.
+Bisogna usare il telefono di più.
+Solo i giovani dovrebbero averlo.
+> Reconoce problemas sin teléfono y lo conserva, pero lo guarda por la noche.
+
+[gramatical|completar] Mi guardavano come se ___ (venire) da un altro secolo.
+venissi
+> «Come se» exige el subjuntivo imperfecto.
+
+[lexica|seleccion] "Lo metto via" significa:
+lo ripongo al suo posto
+lo butto
+lo vendo
+lo accendo
+> «Mettere via» es guardar. «Buttare via» sería tirar a la basura.

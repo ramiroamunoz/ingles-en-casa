@@ -1,0 +1,68 @@
+titulo: Il corvo assetato
+nivel: A1
+grupo: ninos
+tipo: relato
+tema: Fábulas y cuentos
+origen: adaptado
+autor: Esopo
+referencia: Adaptación de la fábula «El cuervo y la jarra», atribuida a Esopo
+licencia: Obra original de dominio público. Adaptación y traducción propias de esta aplicación
+== EN
+Un corvo ha molta sete. Fa caldo.
+
+Il corvo vede una brocca. Dentro c'è poca acqua.
+
+Il corvo non arriva all'acqua. Che cosa fa?
+
+Prende un sasso e lo mette nella brocca.
+
+Poi mette un altro sasso, e un altro ancora. L'acqua sale!
+
+Adesso il corvo beve. È un corvo intelligente!
+== ES
+Un cuervo tiene mucha sed. Hace calor.
+
+El cuervo ve una jarra. Dentro hay poca agua.
+
+El cuervo no alcanza el agua. ¿Qué hace?
+
+Toma una piedra y la pone en la jarra.
+
+Luego pone otra piedra, y otra más. ¡El agua sube!
+
+Ahora el cuervo bebe. ¡Es un cuervo inteligente!
+== DIBUJOS
+sol
+jarra
+cuervo
+piedra
+jarra_piedras
+cuervo
+== GLOSARIO
+ha=tiene; molta=mucha; fa caldo=hace calor; vede=ve; dentro=dentro; c'è=hay; poca=poca; non arriva=no alcanza; arriva=llega; che cosa=qué; fa=hace; prende=toma; mette=pone; lo=lo; nella=en la; poi=luego; un altro=otro; altro=otro; ancora=más, todavía; sale=sube; adesso=ahora; beve=bebe; intelligente=inteligente
+== VOCABULARIO
+corvo | ˈkɔrvo | sustantivo masculino | A1 | corvi | cuervo | Il corvo è nero. = El cuervo es negro.
+sete | ˈsete | sustantivo femenino | A1 | | sed | Ho sete! = ¡Tengo sed! | | | Se dice «avere sete», como en español «tener sed».
+acqua | ˈakkwa | sustantivo femenino | A1 | acque | agua | Bevo l'acqua. = Bebo el agua.
+sasso | ˈsasso | sustantivo masculino | A1 | sassi | piedra | Il sasso è piccolo. = La piedra es pequeña. | pietra
+brocca | ˈbrɔkka | sustantivo femenino | A1 | brocche | jarra | La brocca è sul tavolo. = La jarra está sobre la mesa.
+== PREGUNTAS
+[literal|seleccion] Che cosa vuole il corvo?
+l'acqua @jarra
+una mela @manzana
+una palla @pelota
+> El cuervo tiene sed: «ha molta sete».
+
+[literal|seleccion] Che cosa mette nella brocca?
+i sassi @piedra
+una foglia @hoja
+un pesce @pez
+> «Prende un sasso e lo mette nella brocca».
+
+[inferencial|vf] Alla fine il corvo ha ancora sete.
+false
+> Al final bebe: «Adesso il corvo beve».
+
+[lexica|ordenar] Metti in ordine le parole. (Ahora el cuervo bebe.)
+Adesso il corvo beve.
+> «Adesso» significa «ahora».

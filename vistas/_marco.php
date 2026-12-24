@@ -24,7 +24,7 @@ if ($u) {
 <link rel="stylesheet" href="recursos/estilo.css?v=<?= VERSION ?>">
 <script src="recursos/app.js?v=<?= VERSION ?>" defer></script>
 </head>
-<body class="<?= $nino ? 'ninos' : '' ?> <?= $u ? 'letra-' . e(config('letra')) . ' lee-' . e(config('fuente') === 'auto' ? ($nino ? 'andika' : 'literata') : config('fuente')) . ' app-' . e(config('fuente_app')) : 'fuera' ?>" data-ficha="<?= ficha() ?>"
+<body class="<?= $nino ? 'ninos' : '' ?> <?= $u ? 'letra-' . e(config('letra')) . ' lee-' . e(config('fuente') === 'auto' ? ($nino ? 'andika' : 'literata') : config('fuente')) . ' app-' . e(config('fuente_app')) : 'fuera' ?>" data-ficha="<?= ficha() ?>" data-lengua="<?= LENGUA ?>"
  <?php if ($u): ?>data-acento="<?= e(config('acento')) ?>" data-velocidad="<?= e(config('velocidad')) ?>"<?php endif ?>>
 <a class="saltar" href="#principal"><?= te('Ir al contenido') ?></a>
 <?php if ($u): ?>

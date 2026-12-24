@@ -7,7 +7,7 @@ return [
         foreach ($ej['datos']['opciones'] as $i => $o) {
             $img = !empty($o['img']) ? dibujo($o['img']) : '';
             $h .= '<label class="opcion' . ($img ? ' con-dibujo' : '') . '"><input type="radio" name="' . $campo . '" value="' . $i . '" required>'
-                . $img . '<span lang="en">' . e($o['t']) . '</span></label>';
+                . $img . '<span lang="' . LENGUA . '">' . e($o['t']) . '</span></label>';
         }
         return $h . '</div>';
     },

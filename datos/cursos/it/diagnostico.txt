@@ -1,0 +1,149 @@
+A1
+[lexica|seleccion] Mia sorella ___ insegnante.
+è
+sono
+sei
+ha
+
+[lexica|seleccion] ___ piace il caffè?
+Ti
+Tu
+Tuo
+Te lo
+
+[contextual|seleccion] "Dove abiti?"
+A La Paz.
+Alle sei.
+Sì, mi piace.
+Con una penna.
+
+[contextual|seleccion] Fa freddo. Per favore, ___ la finestra.
+chiudi
+mangia
+siediti
+leggi
+=====
+A2
+[lexica|seleccion] Ieri noi ___ al mare.
+siamo andati
+abbiamo andato
+andiamo
+andremo
+
+[lexica|seleccion] Questa borsa è ___ cara di quella.
+più
+molto
+la più
+tanto
+
+[contextual|seleccion] "Il negozio è chiuso. Torni domani." Lei deve:
+venire il giorno dopo
+aspettare dentro
+comprare subito
+andare in un'altra città
+
+[lexica|seleccion] Ho chiamato Luca e ___ ho detto tutto.
+gli
+lo
+la
+ne
+=====
+B1
+[lexica|seleccion] Studio italiano ___ due anni.
+da
+fa
+in
+tra
+
+[lexica|seleccion] Mentre ___, è arrivata Anna.
+mangiavamo
+abbiamo mangiato
+mangeremo
+mangiassimo
+
+[contextual|seleccion] "Tommaso ha smesso di fumare l'anno scorso." Tommaso:
+adesso non fuma
+ha cominciato l'anno scorso
+fuma meno
+vende sigarette
+
+[inferencial|seleccion] "Stavo per chiamarti, ma si è scaricato il telefono." Chi parla:
+non ha chiamato
+ha chiamato tardi
+ha chiamato due volte
+ha perso il numero
+=====
+B2
+[lexica|seleccion] Quando siamo arrivati, il film ___.
+era già cominciato
+è già cominciato
+comincia già
+sarà cominciato
+
+[lexica|seleccion] Credo che Marta ___ ragione.
+abbia
+hanno
+avere
+abbiano
+
+[contextual|seleccion] "Il progetto è andato in fumo." Il progetto:
+non si è realizzato
+è stato un successo
+costa meno
+è stato approvato
+
+[inferencial|seleccion] "Potevi almeno avvisarmi!" Chi parla:
+non è stato avvisato ed è seccato
+ringrazia per l'avviso
+chiede un permesso
+dà un consiglio per il futuro
+=====
+C1
+[lexica|seleccion] Se me l'avessi detto, ti ___.
+avrei aiutato
+aiuterò
+aiutassi
+ho aiutato
+
+[lexica|seleccion] Nonostante ___ stanco, è rimasto fino alla fine.
+fosse
+era
+sarebbe
+è
+
+[contextual|seleccion] "Ha preso la palla al balzo." La persona:
+ha sfruttato subito l'occasione
+ha giocato bene
+ha perso la pazienza
+ha rinviato la decisione
+
+[inferencial|seleccion] "La relazione, per così dire completa, non cita alcuna fonte." Chi scrive pensa che la relazione:
+non sia davvero completa
+sia eccellente
+abbia troppe fonti
+sia troppo lunga
+=====
+C2
+[lexica|seleccion] Non c'è dubbio che la sua sia un'analisi acuta, ___ parziale.
+ancorché
+affinché
+giacché
+sicché
+
+[lexica|seleccion] Il direttore ha voluto ___ ogni responsabilità.
+declinare
+inclinare
+reclinare
+coniugare
+
+[contextual|seleccion] "Mena il can per l'aia" chi:
+prende tempo per non arrivare al punto
+lavora in campagna
+parla con franchezza
+si vanta dei propri successi
+
+[inferencial|seleccion] "Lungi da me voler insinuare che abbia mentito; mi limito a notare che le date non coincidono." Chi parla:
+suggerisce che qualcuno abbia mentito
+difende la persona
+si scusa per un errore
+non ha controllato le date

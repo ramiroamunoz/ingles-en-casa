@@ -1,0 +1,72 @@
+titulo: Il treno sbagliato
+nivel: A2
+tipo: cotidiano
+tema: Viajes
+portada: mapa
+== EN
+La settimana scorsa Giulia doveva andare a Bologna per un colloquio di lavoro. È arrivata in stazione con dieci minuti di anticipo, ha comprato un caffè ed è salita sul treno al binario quattro.
+
+Dopo mezz'ora ha guardato fuori dal finestrino e ha visto il mare. "Che strano", ha pensato. "Tra Firenze e Bologna non c'è il mare!" Ha chiesto a un signore seduto accanto a lei: "Scusi, questo treno va a Bologna?" "No, signorina. Questo va a Livorno."
+
+Giulia è scesa alla prima stazione. Era molto agitata, ma ha telefonato subito all'azienda e ha detto la verità: "Mi dispiace tanto, ho preso il treno sbagliato."
+
+La direttrice si è messa a ridere. "È successo anche a me, il mio primo giorno di lavoro. Facciamo il colloquio al telefono, adesso?"
+
+Seduta su una panchina, davanti ai binari, Giulia ha risposto a tutte le domande. Ha ottenuto il posto. E da quel giorno controlla sempre il tabellone due volte.
+== ES
+La semana pasada Giulia tenía que ir a Bolonia para una entrevista de trabajo. Llegó a la estación con diez minutos de anticipación, compró un café y subió al tren del andén cuatro.
+
+Media hora después miró por la ventanilla y vio el mar. «Qué raro», pensó. «¡Entre Florencia y Bolonia no hay mar!». Le preguntó a un señor sentado a su lado: «Disculpe, ¿este tren va a Bolonia?». «No, señorita. Este va a Livorno».
+
+Giulia bajó en la primera estación. Estaba muy nerviosa, pero llamó enseguida a la empresa y dijo la verdad: «Lo siento mucho, tomé el tren equivocado».
+
+La directora se echó a reír. «A mí también me pasó, en mi primer día de trabajo. ¿Hacemos la entrevista por teléfono, ahora?».
+
+Sentada en un banco, frente a las vías, Giulia respondió a todas las preguntas. Consiguió el puesto. Y desde ese día siempre revisa el tablero dos veces.
+== GLOSARIO
+settimana=semana; scorsa=pasada; doveva=tenía que; stazione=estación; minuti=minutos; comprato=comprado; dopo=después; mezz'ora=media hora; guardato=mirado; fuori=fuera; finestrino=ventanilla; visto=visto; mare=mar; strano=raro; tra=entre; chiesto=preguntado, pedido; seduto=sentado; accanto=al lado; scusi=disculpe; prima=primera; agitata=nerviosa; telefonato=llamado por teléfono; subito=enseguida; azienda=empresa; detto=dicho; verità=verdad; preso=tomado; direttrice=directora; anche=también; adesso=ahora; panchina=banco (para sentarse); davanti=frente; risposto=respondido; domande=preguntas; ottenuto=conseguido; posto=puesto, lugar; controlla=revisa; tabellone=tablero; volte=veces; sempre=siempre
+== VOCABULARIO
+colloquio di lavoro | kolˈlɔkwjo di laˈvoro | expresión | A2 | colloquio, colloqui di lavoro | entrevista de trabajo | Domani ho un colloquio di lavoro. = Mañana tengo una entrevista de trabajo. | | | «Intervista» se usa para la prensa, no para el empleo.
+binario | biˈnarjo | sustantivo masculino | A2 | binari | andén, vía | Il treno parte dal binario due. = El tren sale del andén dos.
+salire | saˈlire | verbo | A2 | sale, salgo, salita, salito, saliti, salgono | subir | Siamo saliti sul treno. = Subimos al tren. | | scendere | Falso amigo: «salir» se dice «uscire».
+scendere | ˈʃendere | verbo | A2 | scende, scendo, scesa, sceso, scesi, scendono | bajar | Scendo alla prossima fermata. = Bajo en la próxima parada. | | salire
+sbagliato | zbaʎˈʎato | adjetivo | A2 | sbagliata, sbagliati, sbagliate | equivocado | Hai il numero sbagliato. = Tienes el número equivocado. | errato | giusto
+mi dispiace | mi disˈpjatʃe | expresión | A2 | ci dispiace | lo siento | Mi dispiace, non posso venire. = Lo siento, no puedo ir. | | | No significa «me disgusta».
+mettersi a | ˈmettersi a | verbo con partícula | A2 | si è messa a, si è messo a, si mette a, mi metto a | ponerse a, echarse a | Il bambino si è messo a piangere. = El niño se echó a llorar. | cominciare a | smettere di
+succedere | sutˈtʃɛdere | verbo | A2 | succede, successo, successa, succedono | ocurrir, pasar | Che cosa è successo? = ¿Qué pasó? | accadere | | El participio «successo» también es sustantivo: éxito.
+== PREGUNTAS
+[literal|seleccion] Dove doveva andare Giulia?
+A Bologna.
+A Livorno.
+A Firenze.
+Al mare.
+> «Doveva andare a Bologna per un colloquio di lavoro».
+
+[inferencial|seleccion] Come ha capito che il treno era sbagliato?
+Ha visto il mare dal finestrino.
+Ha letto il biglietto.
+Il treno era in ritardo.
+La direttrice le ha telefonato.
+> Entre Florencia y Bolonia no hay mar: el paisaje no correspondía.
+
+[literal|vf] La direttrice si è arrabbiata con Giulia.
+false
+> «Si è messa a ridere»: se echó a reír.
+
+[lexica|seleccion] "Salire sul treno" è il contrario di:
+scendere dal treno
+uscire di casa
+perdere il treno
+aspettare il treno
+> «Salire» es subir; «scendere» es bajar.
+
+[gramatical|completar] Giulia ___ scesa alla prima stazione.
+è
+> Los verbos de movimiento como «scendere» forman el pasado con «essere», y el participio concuerda: è scesa.
+
+[interpretativa|seleccion] Perché, secondo te, la direttrice le ha dato fiducia?
+Perché Giulia ha detto subito la verità.
+Perché Giulia era in anticipo.
+Perché conosceva sua madre.
+Perché abitava a Livorno.
+> Llamó enseguida y reconoció el error.

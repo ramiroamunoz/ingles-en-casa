@@ -19,7 +19,7 @@ function exportar_lectura(int $id): string {
     $v = [];
     foreach (filas('SELECT n.* FROM texto_entradas t JOIN entradas n ON n.id=t.entrada_id WHERE t.texto_id=? AND n.activo=1 ORDER BY n.id', [$id]) as $n) {
         $n = completar_entrada($n); $a = $n['acepciones'][0] ?? null; if (!$a) continue; $j = $a['ejemplos'][0] ?? null;
-        $clase = ['phrasal' => 'phrasal verb', 'expresion' => 'expresión', 'conector' => 'conector'][$n['tipo']] ?? $n['clase'];
+        $clase = ['phrasal' => curso('clase_verbo'), 'expresion' => 'expresión', 'conector' => 'conector'][$n['tipo']] ?? $n['clase'];
         $v[] = rtrim(implode(' | ', array_map('una_linea', [$n['termino'], $n['ipa'], $clase, $n['nivel'], implode(', ', json_decode($n['formas'], true) ?: []), $a['significado'],
             $j ? $j['ingles'] . ($j['espanol'] !== '' ? ' = ' . $j['espanol'] : '') : '', $n['sinonimos'], $n['antonimos'], $n['nota']])), ' |');
     }

@@ -1,0 +1,43 @@
+categoria: Sinónimos y antónimos
+
+[lexica|seleccion|A1] Il contrario di "caro" (prezzo) è:
+economico
+vecchio
+costoso
+raro
+> Caro = costoso; lo contrario es «economico» o «a buon mercato».
+
+[lexica|seleccion|A2] Il contrario di "accendere" è:
+spegnere
+aprire
+rompere
+chiudere
+> Accendere la luce, spegnere la luce.
+
+[lexica|seleccion|B1] Un sinonimo di "iniziare" è:
+cominciare
+finire
+imparare
+provare
+> «Iniziare» y «cominciare» son intercambiables casi siempre.
+
+[lexica|seleccion|B1] Il contrario di "pigro" è:
+laborioso
+lento
+stanco
+gentile
+> «Pigro» es perezoso.
+
+[lexica|seleccion|B2] Un sinonimo di "tuttavia" è:
+però
+ancora
+sempre
+quindi
+> «Tuttavia» significa «sin embargo», no «todavía».
+
+[lexica|seleccion|C1] Un sinonimo di "esauriente" (una spiegazione) è:
+completa
+faticosa
+breve
+confusa
+> «Esauriente» agota el tema, no al lector: es una explicación completa.

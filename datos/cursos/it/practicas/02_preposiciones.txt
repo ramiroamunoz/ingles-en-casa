@@ -1,0 +1,47 @@
+categoria: Preposiciones
+
+[gramatical|seleccion|A1] Vado ___ scuola a piedi.
+a
+in
+di
+da
+> Se dice «a scuola», «a casa», «a teatro», sin artículo.
+
+[gramatical|seleccion|A1] Abito ___ Italia, a Torino.
+in
+a
+da
+di
+> «In» con países y regiones; «a» con ciudades.
+
+[gramatical|seleccion|A2] Stasera vado ___ dentista.
+dal
+al
+nel
+del
+> Para ir adonde está una persona se usa «da»: da Marco, dal medico.
+
+[gramatical|seleccion|A2] Vivo qui ___ cinque anni.
+da
+per
+fa
+tra
+> «Da» + presente expresa una acción que empezó en el pasado y continúa.
+
+[gramatical|seleccion|B1] Il treno parte ___ dieci minuti.
+tra
+da
+fa
+per
+> «Tra» (o «fra») mira al futuro: dentro de diez minutos.
+
+[gramatical|completar|B1] Il libro è ___ tavolo. (su + il)
+sul
+> Las preposiciones a, da, di, in, su se unen al artículo: su + il = sul.
+
+[gramatical|seleccion|B2] Non sono d'accordo ___ quello che dici.
+con
+di
+a
+in
+> Essere d'accordo con qualcuno o con qualcosa.

@@ -2,14 +2,14 @@
 <div class="lector" data-texto="<?= (int) $x['id'] ?>">
 <article>
   <?= portada($x['portada']) ?>
-  <h1 class="titulo-en" lang="en"><?= e($x['titulo']) ?></h1>
+  <h1 class="titulo-en" lang="<?= LENGUA ?>"><?= e($x['titulo']) ?></h1>
   <?php if ($x['autor'] !== ''): ?><p class="autor"><?= $x['origen'] === 'adaptado' ? te('Adaptado de %s', $x['autor']) : e($x['autor']) ?></p><?php endif ?>
   <p class="datos-texto"><span class="nivel"><?= e($x['nivel']) ?></span> <?= te(TIPOS_TEXTO[$x['tipo']] ?? '') ?>, <?= te('%d palabras.', $x['palabras']) ?>
   <?php if (puede_editar_contenido($x)): ?><a href="<?= url('texto', ['id' => $x['id']]) ?>"><?= te('Editar este texto') ?></a><?php endif ?></p>
   <?php require RAIZ . '/vistas/_tamano.php' ?>
   <p class="ayuda"><?= te('Toque una palabra para ver su significado. Las subrayadas son las palabras clave.') ?></p>
   <?php foreach ($en as $i => $p): ?>
-  <div class="parrafo"><p lang="en"><?= pintar_parrafo($p, $entradas) ?></p>
+  <div class="parrafo"><p lang="<?= LENGUA ?>"><?= pintar_parrafo($p, $entradas) ?></p>
     <div class="herramientas"><?= boton_voz($p, t('Escuchar')) ?>
     <?php if ($tr === 'demanda' && isset($es[$i])): ?><details class="traduccion"><summary><?= te('Traducir este párrafo') ?></summary><p lang="es"><?= e($es[$i]) ?></p></details>
     <?php elseif ($tr === 'siempre' && isset($es[$i])): ?><p class="traduccion" lang="es"><?= e($es[$i]) ?></p><?php endif ?></div></div>

@@ -10,7 +10,7 @@ function tipos_ejercicio(): array {
 
 /** Iguala mayúsculas, espacios, apóstrofos y puntuación final para comparar respuestas escritas. */
 function normalizar(string $s): string {
-    $s = str_replace(['’', '‘', '´', '`'], "'", mb_strtolower($s));
+    $s = str_replace(['’', '‘', '´', '`'], "'", mb_strtolower($s)); if ($f = curso('igualar')) $s = $f($s);
     return trim(preg_replace('/\s+/', ' ', preg_replace('/[.,;:!?"“”]+/u', ' ', $s)));
 }
 

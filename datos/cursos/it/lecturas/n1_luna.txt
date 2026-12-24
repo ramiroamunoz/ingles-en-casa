@@ -1,0 +1,65 @@
+titulo: La mia gatta Luna
+nivel: A1
+grupo: ninos
+tipo: relato
+tema: Animales
+== EN
+Ho una gatta.
+
+Si chiama Luna.
+
+Luna gioca con una palla rossa.
+
+Vede un uccello blu.
+
+Adesso Luna è stanca. Dorme sul mio letto.
+
+Buonanotte, Luna!
+== ES
+Tengo una gata.
+
+Se llama Luna.
+
+Luna juega con una pelota roja.
+
+Ve un pájaro azul.
+
+Ahora Luna está cansada. Duerme en mi cama.
+
+¡Buenas noches, Luna!
+== DIBUJOS
+gato
+gato
+pelota
+pajaro
+cama
+luna
+== GLOSARIO
+ho=tengo; una=una; un=un; si chiama=se llama; chiama=llama; gioca=juega; con=con; rossa=roja; vede=ve; blu=azul; adesso=ahora; è=está; stanca=cansada; dorme=duerme; sul=en, sobre el; mio=mi; mia=mi; buonanotte=buenas noches
+== VOCABULARIO
+gatta | ˈɡatta | sustantivo femenino | A1 | gatte, gatto, gatti | gata | La gatta beve il latte. = La gata bebe la leche. | | | El macho es «il gatto».
+palla | ˈpalla | sustantivo femenino | A1 | palle | pelota | La palla è rossa. = La pelota es roja.
+uccello | utˈtʃɛllo | sustantivo masculino | A1 | uccelli | pájaro | L'uccello vola. = El pájaro vuela.
+letto | ˈlɛtto | sustantivo masculino | A1 | letti | cama | Dormo nel mio letto. = Duermo en mi cama.
+== PREGUNTAS
+[literal|seleccion] Chi è Luna?
+una gatta @gato
+un uccello @pajaro
+un pesce @pez
+> Luna es una gata: «Ho una gatta».
+
+[literal|seleccion] Con che cosa gioca Luna?
+con una palla @pelota
+con un ombrello @paraguas
+con una barca @barco
+> Luna juega con una pelota roja.
+
+[literal|vf] L'uccello è blu.
+true
+> El cuento dice «un uccello blu»: un pájaro azul.
+
+[literal|seleccion] Dove dorme Luna?
+sul letto @cama
+sull'albero @arbol
+sulla barca @barco
+> Luna duerme en la cama.

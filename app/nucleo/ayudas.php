@@ -21,6 +21,7 @@ function t(string $s, ...$v): string {
     static $dic = [];
     $i = $GLOBALS['idioma'] ?? 'es';
     if ($i !== 'es') { $dic[$i] ??= require RAIZ . "/idiomas/$i.php"; $s = $dic[$i][$s] ?? $s; }
+    if ($s !== 'English' && ($c = curso('textos')[$i] ?? [])) $s = strtr($s, $c); // «inglés» pasa a ser el idioma del curso.
     return $v ? vsprintf($s, $v) : $s;
 }
 function te(string $s, ...$v): string { return e(t($s, ...$v)); }

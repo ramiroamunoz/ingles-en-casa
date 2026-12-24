@@ -1,0 +1,67 @@
+titulo: La mattina di Anna
+nivel: A1
+tipo: cotidiano
+tema: Vida diaria
+portada: calle_amanecer
+== EN
+Anna è un'infermiera. Vive in un piccolo appartamento con suo fratello, Luca. Ogni giorno si alza alle cinque e mezza. È buio e la strada è silenziosa.
+
+Prima fa la doccia. Poi prepara il caffè e mangia pane e marmellata. Luca dorme ancora, quindi Anna non accende la radio.
+
+Alle sei e un quarto esce di casa. Di solito prende l'autobus, ma oggi è diverso. Fa bel tempo e lei non ha fretta. Oggi va all'ospedale a piedi.
+
+Per strada vede un signore anziano con un cane. "Buongiorno!" dice lui. "Oggi è in anticipo." Anna sorride. La giornata comincia bene.
+== ES
+Anna es enfermera. Vive en un departamento pequeño con su hermano, Luca. Todos los días se levanta a las cinco y media. Está oscuro y la calle está en silencio.
+
+Primero se ducha. Luego prepara el café y come pan con mermelada. Luca duerme todavía, así que Anna no enciende la radio.
+
+A las seis y cuarto sale de casa. Por lo general toma el autobús, pero hoy es diferente. Hace buen tiempo y ella no tiene prisa. Hoy va al hospital a pie.
+
+En la calle ve a un señor mayor con un perro. «¡Buenos días!», dice él. «Hoy llega temprano». Anna sonríe. El día empieza bien.
+== GLOSARIO
+vive=vive; piccolo=pequeño; con=con; suo=su; fratello=hermano; ogni=cada; giorno=día; alle=a las; strada=calle; silenziosa=silenciosa; prima=primero, antes; poi=luego; prepara=prepara; caffè=café; mangia=come; pane=pan; marmellata=mermelada; dorme=duerme; ancora=todavía; quindi=así que; non=no; radio=radio; casa=casa; prende=toma; ma=pero; oggi=hoy; diverso=diferente; fa bel tempo=hace buen tiempo; ospedale=hospital; vede=ve; signore=señor; anziano=mayor; cane=perro; buongiorno=buenos días; dice=dice; lui=él; lei=ella; sorride=sonríe; giornata=día, jornada; comincia=empieza; bene=bien; mattina=mañana
+== VOCABULARIO
+infermiera | inferˈmjɛra | sustantivo femenino | A1 | infermiere, infermieri | enfermera | Mia sorella è infermiera. = Mi hermana es enfermera. | | | El masculino es «infermiere».
+alzarsi | alˈtsarsi | verbo | A1 | si alza, mi alzo, ti alzi, alzarsi, si alzano, alzato, alzata | levantarse | Mi alzo alle sette. = Me levanto a las siete. | | andare a letto
+buio | ˈbujo | adjetivo | A1 | buia, bui, buie | oscuro, sin luz | La stanza è buia. = La habitación está oscura. | scuro | luminoso | También es sustantivo: «il buio» es la oscuridad.
+fare la doccia | ˈfare la ˈdottʃa | expresión | A1 | fa la doccia, faccio la doccia, fatto la doccia | ducharse | Faccio la doccia la sera. = Me ducho por la noche.
+accendere | atˈtʃɛndere | verbo | A1 | accende, accendo, accendi, accendono, acceso, accesa | encender | Accendi la luce, per favore. = Enciende la luz, por favor. | | spegnere
+uscire | uʃˈʃire | verbo | A1 | esce, esco, esci, usciamo, uscite, escono, uscito, uscita | salir | Esco di casa alle otto. = Salgo de casa a las ocho. | | entrare | ¡Atención! «Salire» no es salir, sino subir.
+di solito | di ˈsɔlito | expresión | A1 | | por lo general | Di solito bevo il tè. = Por lo general tomo té. | normalmente | raramente
+avere fretta | aˈvere ˈfretta | expresión | A1 | ha fretta, ho fretta, non ha fretta | tener prisa | Scusa, ho fretta! = Perdona, ¡tengo prisa!
+a piedi | a ˈpjɛdi | expresión | A1 | | a pie, caminando | Vado a scuola a piedi. = Voy a la escuela a pie.
+in anticipo | in anˈtitʃipo | expresión | A1 | | antes de la hora, temprano | Il treno è in anticipo. = El tren viene adelantado. | | in ritardo
+== PREGUNTAS
+[literal|seleccion] Che lavoro fa Anna?
+L'infermiera.
+L'insegnante.
+L'autista.
+La cuoca.
+> La primera oración lo dice: «Anna è un'infermiera».
+
+[literal|vf] Anna vive con suo fratello.
+true
+> Vive «con suo fratello, Luca».
+
+[inferencial|seleccion] Perché Anna non accende la radio?
+Perché Luca dorme.
+Perché la radio è rotta.
+Perché non ama la musica.
+Perché è in ritardo.
+> El conector «quindi» une la causa y la consecuencia: Luca duerme, así que ella no hace ruido.
+
+[lexica|completar] Ogni giorno Anna si ___ alle cinque e mezza.
+alza
+> Con «lei» el verbo «alzarsi» es «si alza».
+
+[literal|seleccion] Come va all'ospedale oggi?
+A piedi.
+In autobus.
+In macchina.
+In bicicletta.
+> Normalmente toma el autobús, pero hoy camina: «Oggi va all'ospedale a piedi».
+
+[lexica|ordenar] Metti in ordine le parole. (Por lo general toma el autobús.)
+Di solito prende l'autobus.
+> El sujeto «lei» no hace falta: en italiano, como en español, el verbo ya lo indica.

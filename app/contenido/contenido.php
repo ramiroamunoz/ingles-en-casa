@@ -42,8 +42,8 @@ function pintar_parrafo(string $p, array $entradas, array $marcas = [], ?int $co
     foreach ($entradas as $n) foreach (formas($n) as $f) $mapa[str_replace('’', "'", $f)] ??= $n;
     uksort($mapa, fn($a, $b) => mb_strlen($b) <=> mb_strlen($a));
     $alt = implode('|', array_map(fn($f) => str_replace("'", "['’]", preg_quote($f, '~')), array_keys($mapa)));
-    $palabra = "[\p{L}]+(?:['’\-][\p{L}]+)*";
-    $re = '~' . ($alt ? "(?<![\p{L}'’\-])(?<clave>$alt)(?![\p{L}])|" : '') . "(?<suelta>$palabra)~iu";
+    $palabra = curso('palabra'); $ant = curso('elide') ? '\p{L}\-' : "\p{L}'’\-"; // En «l'amico» hay dos palabras.
+    $re = '~' . ($alt ? "(?<![$ant])(?<clave>$alt)(?![\p{L}])|" : '') . "(?<suelta>$palabra)~iu";
     $h = ''; $pos = 0;
     preg_match_all($re, $p, $m, PREG_SET_ORDER | PREG_OFFSET_CAPTURE);
     foreach ($m as $x) {
@@ -123,7 +123,7 @@ function importar_vocabulario(string $s, ?int $espacio): array {
         if ($ya) { $ids[] = (int) $ya; continue; }
         if ($c[5] === '') throw new RuntimeException("Falta el significado de: $term");
         $id = insertar('entradas', ['espacio_id' => $espacio, 'termino' => $term, 'ipa' => $c[1], 'clase' => $c[2], 'nivel' => $c[3] ?: 'A1',
-            'tipo' => ['phrasal verb' => 'phrasal', 'expresión' => 'expresion', 'conector' => 'conector'][$c[2]] ?? 'palabra',
+            'tipo' => ['phrasal verb' => 'phrasal', 'verbo con partícula' => 'phrasal', 'expresión' => 'expresion', 'conector' => 'conector'][$c[2]] ?? 'palabra',
             'formas' => json_encode(array_values(array_filter(array_map('trim', explode(',', $c[4])))), JSON_UNESCAPED_UNICODE),
             'sinonimos' => $c[7], 'antonimos' => $c[8], 'nota' => $c[9]]);
         $a = insertar('acepciones', ['entrada_id' => $id, 'significado' => $c[5]]);
@@ -151,7 +151,7 @@ function importar_lectura(string $s, ?int $espacio, string $estado = 'publicado'
 }
 
 function importar_diagnostico(): void {
-    foreach (explode('=====', file_get_contents(RAIZ . '/datos/diagnostico.txt')) as $b) {
+    foreach (explode('=====', file_get_contents(datos_curso('diagnostico.txt'))) as $b) {
         [$niv, $resto] = explode("\n", trim($b), 2);
         foreach (interpretar_preguntas($resto) as $o => $q) insertar('ejercicios', ['nivel' => trim($niv)] + $q + ['uso' => 'diagnostico', 'orden' => $o]);
     }

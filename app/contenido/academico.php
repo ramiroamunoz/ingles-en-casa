@@ -63,7 +63,7 @@ function vincular_vocabulario(int $texto, bool $todo = false): int {
     $x = fila('SELECT cuerpo,espacio_id FROM textos WHERE id=?', [$texto]); $c = str_replace('’', "'", mb_strtolower($x['cuerpo'])); $n = 0;
     foreach (filas("SELECT id,termino,formas FROM entradas WHERE activo=1 AND (espacio_id IS NULL OR espacio_id <=> ?) AND (academica<>''" . ($todo ? " OR nivel IN ('B1','B2','C1','C2') OR tipo<>'palabra'" : '') . ')', [$x['espacio_id']]) as $e)
         foreach (formas($e) as $f)
-            if (preg_match('~(?<![\p{L}\'\-])' . preg_quote(str_replace('’', "'", $f), '~') . '(?![\p{L}])~u', $c)) { $n += consulta('INSERT IGNORE INTO texto_entradas VALUES (?,?)', [$texto, $e['id']])->rowCount(); break; }
+            if (preg_match('~(?<![\p{L}' . (curso('elide') ? '' : "'") . '\-])' . preg_quote(str_replace('’', "'", $f), '~') . '(?![\p{L}])~u', $c)) { $n += consulta('INSERT IGNORE INTO texto_entradas VALUES (?,?)', [$texto, $e['id']])->rowCount(); break; }
     return $n;
 }
 
@@ -82,7 +82,7 @@ function importar_diccionario_academico(string $s, ?int $espacio): int {
             actualizar('entradas', ['academica' => $ya['academica'] ?: $c[0], 'funcion' => $ya['funcion'] ?: $c[7], 'formas' => json_encode($f, JSON_UNESCAPED_UNICODE)], (int) $ya['id']); $n++; continue;
         }
         $id = insertar('entradas', ['espacio_id' => $espacio, 'termino' => $term, 'ipa' => $c[2], 'clase' => $c[3], 'nivel' => $c[4], 'academica' => $c[0], 'funcion' => $c[7], 'nota' => $c[9],
-            'tipo' => ['phrasal verb' => 'phrasal', 'expresión' => 'expresion', 'colocación' => 'expresion', 'conector' => 'conector'][$c[3]] ?? 'palabra', 'formas' => json_encode($f, JSON_UNESCAPED_UNICODE)]);
+            'tipo' => ['phrasal verb' => 'phrasal', 'verbo con partícula' => 'phrasal', 'expresión' => 'expresion', 'colocación' => 'expresion', 'conector' => 'conector'][$c[3]] ?? 'palabra', 'formas' => json_encode($f, JSON_UNESCAPED_UNICODE)]);
         $a = insertar('acepciones', ['entrada_id' => $id, 'significado' => $c[6]]);
         [$en, $es] = array_pad(array_map('trim', explode(' = ', $c[8], 2)), 2, '');
         if ($en !== '') insertar('ejemplos', ['acepcion_id' => $a, 'ingles' => $en, 'espanol' => $es]);
@@ -118,7 +118,7 @@ function ordenar_texto(string $s): array {
     }
     $s = preg_replace('/(?<!\n)\n(?!\n)/', "\n\n", $s);
     $p = parrafos(preg_replace('/[ \t]+/', ' ', $s)); $bib = '';
-    foreach ($p as $k => $x) if ($k && preg_match('/^(?:## )?(?:\d+\.? )?(references|bibliography|works cited|literature cited|reference list|referencias|bibliografía)\.?:?$/iu', $x)) { $bib = implode("\n", array_slice($p, $k + 1)); $p = array_slice($p, 0, $k); break; }
-    $p = array_map(fn($x) => preg_match('/^(?:\d+(?:\.\d+)*\.? )?(abstract|summary|introduction|background|literature review|theoretical framework|methods?|methodology|materials and methods|results|findings|discussion|results and discussion|limitations|conclusions?)\.?:?$/iu', $x) ? '## ' . rtrim($x, '.: ') : $x, $p);
+    foreach ($p as $k => $x) if ($k && preg_match('/^(?:## )?(?:\d+\.? )?(references|bibliography|works cited|literature cited|reference list|referencias|bibliografía|bibliografia|riferimenti bibliografici|riferimenti|opere citate)\.?:?$/iu', $x)) { $bib = implode("\n", array_slice($p, $k + 1)); $p = array_slice($p, 0, $k); break; }
+    $p = array_map(fn($x) => preg_match('/^(?:\d+(?:\.\d+)*\.? )?(abstract|summary|introduction|background|literature review|theoretical framework|methods?|methodology|materials and methods|results|findings|discussion|results and discussion|limitations|conclusions?|riassunto|sommario|introduzione|premessa|quadro teorico|metodo|metodi|metodologia|materiali e metodi|risultati|discussione|risultati e discussione|limiti|conclusioni?)\.?:?$/iu', $x) ? '## ' . rtrim($x, '.: ') : $x, $p);
     return [implode("\n\n", $p), $bib];
 }

@@ -5,8 +5,8 @@
 <?php endif ?>
 <?php if ($r1): $ini = preg_split('/\n\s*\n/', $r1['comienzo'])[0]; $ini = mb_strlen($ini) > 170 ? preg_replace('/\s+\S*$/u', '', mb_substr($ini, 0, 170)) . '…' : $ini; ?>
 <section class="portada<?= $r1['portada'] !== '' ? ' ilustrada' : '' ?>"><?= portada($r1['portada']) ?><div>
-  <p class="comienzo" lang="en"><?= e($ini) ?></p>
-  <h1 lang="en"><?= e($r1['titulo']) ?></h1>
+  <p class="comienzo" lang="<?= LENGUA ?>"><?= e($ini) ?></p>
+  <h1 lang="<?= LENGUA ?>"><?= e($r1['titulo']) ?></h1>
   <?php if ($r1['autor'] !== ''): ?><p><?= $r1['origen'] === 'adaptado' ? te('Adaptado de %s', $r1['autor']) : e($r1['autor']) ?></p><?php endif ?>
   <p><?= te('Su próxima lectura: nivel %s, %d palabras.', $r1['nivel'], $r1['palabras']) ?></p>
   <a class="boton" href="<?= url('leer', ['id' => $r1['id']]) ?>"><?= te('Leer') ?></a></div>
@@ -21,11 +21,11 @@
 <section>
   <?php if ($pendiente && (!$r1 || $pendiente['texto_id'] != $r1['id'])): $tot = count(json_decode($pendiente['ejercicios'], true) ?: []); ?>
   <h2><?= te('Quedó a medias') ?></h2>
-  <p><a class="titulo-en" lang="en" href="<?= url('leer', ['id' => $pendiente['texto_id']]) ?>"><?= e($pendiente['titulo']) ?></a><br><?= te('Respondió %d de %d preguntas.', $pendiente['hechas'], $tot) ?></p>
+  <p><a class="titulo-en" lang="<?= LENGUA ?>" href="<?= url('leer', ['id' => $pendiente['texto_id']]) ?>"><?= e($pendiente['titulo']) ?></a><br><?= te('Respondió %d de %d preguntas.', $pendiente['hechas'], $tot) ?></p>
   <?php endif ?>
   <?php if ($recomendadas): ?><h2><?= te('También a su nivel') ?></h2><ul class="textos"><?php foreach ($recomendadas as $x) require RAIZ . '/vistas/_fila_texto.php' ?></ul><?php endif ?>
   <?php if ($ultimas): ?><h2><?= te('Últimas lecturas') ?></h2>
-  <ul class="lista-simple"><?php foreach ($ultimas as $l): ?><li><span><a lang="en" href="<?= url('resultado', ['lectura' => $l['id']]) ?>"><?= e($l['titulo']) ?></a><small><?= e($l['nivel']) ?>, <?= date('d/m/Y', strtotime($l['terminada'])) ?></small></span><span><?= te('%d de %d', $l['aciertos'], $l['total']) ?></span></li><?php endforeach ?></ul><?php endif ?>
+  <ul class="lista-simple"><?php foreach ($ultimas as $l): ?><li><span><a lang="<?= LENGUA ?>" href="<?= url('resultado', ['lectura' => $l['id']]) ?>"><?= e($l['titulo']) ?></a><small><?= e($l['nivel']) ?>, <?= date('d/m/Y', strtotime($l['terminada'])) ?></small></span><span><?= te('%d de %d', $l['aciertos'], $l['total']) ?></span></li><?php endforeach ?></ul><?php endif ?>
 </section>
 <aside>
   <h2><?= te('Mis palabras') ?></h2>

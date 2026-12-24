@@ -3,7 +3,7 @@
 return [
     'nombre' => 'Ordenar oraciones',
     'mostrar' => function (array $ej, string $campo) {
-        $h = '<div class="ordenar"><input class="respuesta" type="text" name="' . $campo . '" lang="en" autocomplete="off" maxlength="300" required aria-label="' . te('Su respuesta en inglés') . '"><div class="fichas" lang="en">';
+        $h = '<div class="ordenar"><input class="respuesta" type="text" name="' . $campo . '" lang="' . LENGUA . '" autocomplete="off" maxlength="300" required aria-label="' . te('Su respuesta en inglés') . '"><div class="fichas" lang="' . LENGUA . '">';
         foreach ($ej['datos']['mezcla'] as $p) $h .= '<button type="button" class="ficha" data-ficha>' . e($p) . '</button>';
         return $h . '</div><button type="button" class="texto" data-vaciar>' . te('Empezar de nuevo') . '</button></div>';
     },

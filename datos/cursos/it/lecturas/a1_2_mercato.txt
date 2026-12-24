@@ -1,0 +1,60 @@
+titulo: Al mercato
+nivel: A1
+tipo: conversacion
+tema: Vida diaria
+portada: puesto_fruta
+== EN
+È sabato mattina. Paolo è al mercato perché ha bisogno di frutta e verdura per la cena.
+
+"Buongiorno, mi dica!" dice la fruttivendola. "Buongiorno. Vorrei un chilo di pomodori, per favore. Sono maturi?" "Maturissimi! Vengono dalla campagna qui vicino."
+
+"Quanto costano le pesche?" chiede Paolo. "Tre euro al chilo." "Sono un po' care... Prendo solo quattro pesche, allora." "Altro?" "No, basta così, grazie. Quant'è?"
+
+"Sono cinque euro e cinquanta." Paolo paga e la signora gli regala un mazzetto di basilico. "Per la salsa!" dice. "Senza basilico non è salsa."
+== ES
+Es sábado por la mañana. Paolo está en el mercado porque necesita fruta y verdura para la cena.
+
+«¡Buenos días, dígame!», dice la verdulera. «Buenos días. Quisiera un kilo de tomates, por favor. ¿Están maduros?». «¡Madurísimos! Vienen del campo, aquí cerca».
+
+«¿Cuánto cuestan los duraznos?», pregunta Paolo. «Tres euros el kilo». «Son un poco caros... Entonces llevo solo cuatro duraznos». «¿Algo más?». «No, eso es todo, gracias. ¿Cuánto es?».
+
+«Son cinco euros con cincuenta». Paolo paga y la señora le regala un manojo de albahaca. «¡Para la salsa!», dice. «Sin albahaca no es salsa».
+== GLOSARIO
+sabato=sábado; mattina=mañana; al=en el, al; perché=porque; frutta=fruta; verdura=verdura; per=para; cena=cena; mi dica=dígame; fruttivendola=verdulera; chilo=kilo; per favore=por favor; vengono=vienen; dalla=del, de la; campagna=campo; qui=aquí; vicino=cerca; quanto=cuánto; costano=cuestan; chiede=pregunta; euro=euros; un po'=un poco; po=poco; care=caras; prendo=llevo, tomo; solo=solo; allora=entonces; altro=algo más; grazie=gracias; quant'è=cuánto es; paga=paga; gli=le; regala=regala; mazzetto=manojo; salsa=salsa; senza=sin; buongiorno=buenos días
+== VOCABULARIO
+avere bisogno di | aˈvere biˈzoɲɲo di | expresión | A1 | ha bisogno di, ho bisogno di, hanno bisogno di | necesitar | Ho bisogno di un caffè. = Necesito un café. | | | Lleva siempre «di»: ho bisogno di te.
+vorrei | vorˈrɛi | verbo | A1 | vorresti, vorrebbe, vorremmo | quisiera (para pedir con cortesía) | Vorrei un bicchiere d'acqua. = Quisiera un vaso de agua. | | | «Voglio» también es correcto, pero suena brusco al pedir algo.
+pomodoro | pomoˈdɔro | sustantivo masculino | A1 | pomodori | tomate | Mi piacciono i pomodori. = Me gustan los tomates.
+maturo | maˈturo | adjetivo | A1 | matura, maturi, mature, maturissimi | maduro | La banana non è matura. = El plátano no está maduro. | | acerbo
+pesca | ˈpɛska | sustantivo femenino | A1 | pesche | durazno, melocotón | Mangio una pesca. = Como un durazno. | | | Con «e» cerrada, «la pesca» es la acción de pescar.
+basta così | ˈbasta koˈzi | expresión | A1 | | eso es todo, así está bien | Basta così, grazie. = Eso es todo, gracias.
+basilico | baˈziliko | sustantivo masculino | A1 | | albahaca | Il basilico è fresco. = La albahaca está fresca.
+== PREGUNTAS
+[literal|seleccion] Perché Paolo va al mercato?
+Per comprare frutta e verdura.
+Per incontrare un'amica.
+Per vendere pomodori.
+Per comprare il pane.
+> «Ha bisogno di frutta e verdura per la cena».
+
+[literal|seleccion] Quante pesche compra?
+Quattro
+Tre
+Un chilo
+Cinque
+> Le parecen caras y lleva solo cuatro.
+
+[inferencial|vf] Per Paolo le pesche costano poco.
+false
+> Dice que «sono un po' care».
+
+[lexica|completar] ___ un chilo di pomodori, per favore.
+Vorrei
+> «Vorrei» es la forma cortés para pedir.
+
+[contextual|seleccion] "Altro?" In un negozio questa domanda significa:
+Vuole comprare qualcos'altro?
+È un'altra persona?
+Vuole pagare un altro giorno?
+Preferisce un altro negozio?
+> Es la manera breve de preguntar «¿algo más?».

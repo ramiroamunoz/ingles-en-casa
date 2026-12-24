@@ -27,7 +27,7 @@ return [
  'traduccion'        => ['Ayudas', 'Traducción de los textos', '', 'una', ['demanda' => 'Cuando la pida', 'siempre' => 'Siempre visible', 'nunca' => 'No disponible'], 'demanda'],
  'ipa'               => ['Ayudas', 'Mostrar la pronunciación (IPA)', '', 'si_no', null, true],
  'guardar_auto'      => ['Ayudas', 'Guardar cada palabra que consulto', 'Va al diccionario personal sin pulsar «Guardar».', 'si_no', null, false],
- 'acento'            => ['Ayudas', 'Acento de la voz', '', 'una', ['en-US' => 'Americano', 'en-GB' => 'Británico'], 'en-US'],
+ 'acento'            => ['Ayudas', 'Acento de la voz', '', 'una', curso('acentos'), array_key_first(curso('acentos'))],
  'velocidad'         => ['Ayudas', 'Velocidad de la voz', '', 'una', ['lenta' => 'Lenta', 'normal' => 'Normal'], 'normal'],
  'fuente'            => ['Letra', 'Letra de los textos', '', 'una', ['auto' => 'Recomendada para la edad', 'literata' => 'Literata: libro digital', 'garamond' => 'EB Garamond: libro clásico', 'source' => 'Source Sans: moderna, sin remates', 'atkinson' => 'Atkinson Hyperlegible: letras fáciles de distinguir', 'andika' => 'Andika: para quienes aprenden a leer'], 'auto'],
  'fuente_app'        => ['Letra', 'Letra de la aplicación', 'Menús, botones y explicaciones.', 'una', ['andika' => 'Andika', 'source' => 'Source Sans', 'atkinson' => 'Atkinson Hyperlegible'], 'andika'],

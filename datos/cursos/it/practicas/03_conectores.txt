@@ -1,0 +1,43 @@
+categoria: Conectores y discurso
+
+[lexica|seleccion|A2] Ho fame, ___ mangio un panino.
+quindi
+perché
+ma
+anche se
+> «Quindi» introduce la consecuencia.
+
+[lexica|seleccion|A2] Vorrei venire, ___ devo lavorare.
+ma
+quindi
+perché
+inoltre
+> «Ma» opone dos ideas.
+
+[lexica|seleccion|B1] ___ piove, prendo l'ombrello.
+Siccome
+Tuttavia
+Invece
+Però
+> «Siccome» expresa la causa y va siempre al principio.
+
+[lexica|seleccion|B2] ___ fosse stanco, ha finito il lavoro.
+Benché
+Siccome
+Poiché
+Quindi
+> «Benché» es concesivo y pide subjuntivo (fosse). Los otros tres hablan de causa o consecuencia.
+
+[lexica|seleccion|B2] Ti presto la macchina, ___ tu guidi piano.
+purché
+però
+nonostante
+quindi
+> «Purché» introduce una condición y pide subjuntivo; «guidi» coincide en las dos formas.
+
+[lexica|seleccion|C1] Non è stato un caso, ___ una scelta precisa.
+bensì
+però
+eppure
+nonché
+> «Bensì» corrige lo que se acaba de negar: «sino».

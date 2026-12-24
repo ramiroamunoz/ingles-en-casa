@@ -1,0 +1,71 @@
+titulo: Il leone e il topo
+nivel: A1
+grupo: ninos
+tipo: relato
+tema: Fábulas y cuentos
+origen: adaptado
+autor: Esopo
+referencia: Adaptación de la fábula «El león y el ratón», atribuida a Esopo
+licencia: Obra original de dominio público. Adaptación y traducción propias de esta aplicación
+== EN
+Un leone grande dorme sotto un albero.
+
+Arriva un topo piccolo. Il leone si sveglia e prende il topo!
+
+"Per favore, no!" dice il topo. "Un giorno io ti aiuto." Il leone ride, ma lascia andare il topo.
+
+Un altro giorno, il leone è in una rete. Non può uscire.
+
+Il topo sente il leone. Corre e taglia la rete con i denti.
+
+"Grazie, amico mio!" dice il leone. Anche un amico piccolo è un grande amico.
+== ES
+Un león grande duerme debajo de un árbol.
+
+Llega un ratón pequeño. ¡El león se despierta y atrapa al ratón!
+
+«¡Por favor, no!», dice el ratón. «Un día te ayudaré». El león se ríe, pero deja ir al ratón.
+
+Otro día, el león está en una red. No puede salir.
+
+El ratón oye al león. Corre y corta la red con los dientes.
+
+«¡Gracias, amigo mío!», dice el león. También un amigo pequeño es un gran amigo.
+== DIBUJOS
+leon
+raton
+leon
+leon_red
+raton
+leon
+== GLOSARIO
+dorme=duerme; sotto=debajo de; arriva=llega; si sveglia=se despierta; prende=atrapa, toma; per favore=por favor; dice=dice; un giorno=un día; giorno=día; ti=te; aiuto=ayudo; ride=se ríe; ma=pero; lascia andare=deja ir; altro=otro; non può=no puede; può=puede; uscire=salir; sente=oye; corre=corre; taglia=corta; grazie=gracias; anche=también
+== VOCABULARIO
+leone | leˈone | sustantivo masculino | A1 | leoni | león | Il leone è forte. = El león es fuerte.
+topo | ˈtɔpo | sustantivo masculino | A1 | topi | ratón | Il topo mangia il formaggio. = El ratón come queso. | | | ¡Atención! «Topo» es ratón. El topo del español es «la talpa».
+albero | ˈalbero | sustantivo masculino | A1 | alberi | árbol | L'albero è verde. = El árbol es verde.
+amico | aˈmiko | sustantivo masculino | A1 | amici, amica, amiche | amigo | Luca è un mio amico. = Luca es amigo mío.
+rete | ˈrete | sustantivo femenino | A1 | reti | red | Il pesce è nella rete. = El pez está en la red.
+piccolo | ˈpikkolo | adjetivo | A1 | piccola, piccoli, piccole | pequeño | Il topo è piccolo. = El ratón es pequeño. | | grande
+== PREGUNTAS
+[literal|seleccion] Chi dorme sotto l'albero?
+il leone @leon
+il topo @raton
+la tartaruga @tortuga
+> «Un leone grande dorme sotto un albero».
+
+[literal|vf] Il leone mangia il topo.
+false
+> El león lo deja ir: «lascia andare il topo».
+
+[literal|seleccion] Chi taglia la rete?
+il topo @raton
+il corvo @cuervo
+il leone @leon
+> El ratón corta la red con los dientes.
+
+[interpretativa|seleccion] Che cosa insegna la storia?
+Anche i piccoli possono aiutare.
+I leoni dormono molto.
+I topi sono cattivi.
+> El ratón pequeño salva al león grande.

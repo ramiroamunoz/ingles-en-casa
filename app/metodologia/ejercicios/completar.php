@@ -2,7 +2,7 @@
 // Completar el espacio (___ en el enunciado). datos: {"validas":["gave up"]}
 return [
     'nombre' => 'Completar espacios',
-    'mostrar' => fn(array $ej, string $campo) => '<input class="respuesta" type="text" name="' . $campo . '" lang="en" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="80" required aria-label="' . te('Su respuesta en inglés') . '">',
+    'mostrar' => fn(array $ej, string $campo) => '<input class="respuesta" type="text" name="' . $campo . '" lang="' . LENGUA . '" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="80" required aria-label="' . te('Su respuesta en inglés') . '">',
     'acierta' => fn(array $d, string $r) => in_array(normalizar($r), array_map('normalizar', $d['validas']), true),
     'solucion' => fn(array $d) => $d['validas'][0],
     'legible' => fn(array $d, string $r) => $r,

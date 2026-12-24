@@ -1,0 +1,72 @@
+titulo: Elogio dell'errore ben fatto
+nivel: C2
+tipo: ensayo
+tema: Psicología
+portada: lapiz_coma
+== EN
+Si dice volentieri che dagli errori si impara, e lo si dice con tale disinvoltura che verrebbe da chiedersi come mai, con tutta la materia prima a disposizione, non siamo diventati sapienti. La verità è meno edificante: dalla maggior parte degli errori non si impara un bel niente. Li si dimentica, li si attribuisce al vicino, oppure li si ripete con maggiore competenza.
+
+Perché un errore insegni qualcosa occorre che sia, per così dire, ben fatto. Deve nascere da un'ipotesi dichiarata: avevo previsto che accadesse questo, è accaduto quest'altro. Chi non ha previsto nulla non sbaglia, incappa; e chi incappa può tutt'al più lamentarsi del marciapiede.
+
+Occorre poi che qualcuno se ne accorga in tempo utile. Il cuoco assaggia, il musicista ascolta, il falegname vede la fessura: il mestiere stesso presenta il conto. Ci sono invece professioni, e non delle minori, in cui il conto arriva dopo anni, o arriva a qualcun altro. È lì che prosperano le certezze più granitiche.
+
+Resta la condizione più scomoda, giacché dipende dagli altri. In un ufficio dove ogni sbaglio cerca un colpevole, gli sbagli non diminuiscono: si nascondono. Si finisce per scambiare il silenzio per qualità, finché un giorno crolla tutto e si scopre che lo sapevano in dieci.
+
+Non si tratta, beninteso, di celebrare il fallimento, moda che di solito diffonde chi nel frattempo ha avuto successo. Si tratta di trattarlo da bravi artigiani: con curiosità, senza troppa enfasi, e prendendo le misure prima di tagliare di nuovo.
+== ES
+Se suele decir de buen grado que de los errores se aprende, y se dice con tal desenvoltura que daría por preguntarse cómo es que, con toda la materia prima disponible, no nos hemos vuelto sabios. La verdad es menos edificante: de la mayoría de los errores no se aprende absolutamente nada. Se los olvida, se los atribuye al vecino o se los repite con mayor competencia.
+
+Para que un error enseñe algo hace falta que esté, por así decirlo, bien hecho. Debe nacer de una hipótesis declarada: había previsto que ocurriera esto, ocurrió esto otro. Quien no previó nada no se equivoca, tropieza; y quien tropieza puede, a lo sumo, quejarse de la acera.
+
+Hace falta, además, que alguien se dé cuenta a tiempo. El cocinero prueba, el músico escucha, el carpintero ve la grieta: el propio oficio presenta la cuenta. Hay, en cambio, profesiones, y no de las menores, en las que la cuenta llega al cabo de años, o le llega a otro. Es ahí donde prosperan las certezas más graníticas.
+
+Queda la condición más incómoda, puesto que depende de los demás. En una oficina donde cada fallo busca un culpable, los fallos no disminuyen: se esconden. Se acaba por confundir el silencio con la calidad, hasta que un día se derrumba todo y se descubre que lo sabían diez.
+
+No se trata, entiéndase bien, de celebrar el fracaso, moda que suele difundir quien entretanto tuvo éxito. Se trata de tratarlo como buenos artesanos: con curiosidad, sin demasiado énfasis y tomando las medidas antes de volver a cortar.
+== GLOSARIO
+errori=errores; errore=error; impara=aprende; sapienti=sabios; verità=verdad; dimentica=olvida; vicino=vecino; ripete=repite; insegni=enseñe; ipotesi=hipótesis; previsto=previsto; accadesse=ocurriera; accaduto=ocurrido; sbaglia=se equivoca; lamentarsi=quejarse; marciapiede=acera; cuoco=cocinero; assaggia=prueba; falegname=carpintero; fessura=grieta; mestiere=oficio; anni=años; certezze=certezas; scomoda=incómoda; ufficio=oficina; sbaglio=fallo, error; colpevole=culpable; nascondono=esconden; silenzio=silencio; qualità=calidad; finché=hasta que; scopre=descubre; fallimento=fracaso; moda=moda; successo=éxito; artigiani=artesanos; misure=medidas; tagliare=cortar; di nuovo=de nuevo; oppure=o bien; conto=cuenta
+== VOCABULARIO
+un bel niente | un ˈbɛl ˈnjɛnte | expresión | C1 | | absolutamente nada | Non ho capito un bel niente. = No entendí absolutamente nada. | | | «Bel» no significa aquí «bonito»: refuerza la negación.
+incappare | iŋkapˈpare | verbo | C1 | incappa, incappato | tropezar con, toparse con | Sono incappato in un problema. = Me topé con un problema. | imbattersi
+tutt'al più | ˈtutt al ˈpju | expresión | C1 | | a lo sumo, como mucho | Tutt'al più arriveremo tardi. = Como mucho llegaremos tarde. | al massimo | come minimo
+presentare il conto | prezenˈtare il ˈkonto | expresión | C1 | presenta il conto, presentato il conto | pasar la factura (literal y figurado) | Prima o poi la vita presenta il conto. = Tarde o temprano la vida pasa la factura.
+granitico | ɡraˈnitiko | adjetivo | C2 | granitica, granitiche, granitici | firme como el granito | Ha una fiducia granitica in sé stesso. = Tiene una confianza inquebrantable en sí mismo. | incrollabile | fragile
+scambiare per | skamˈbjare per | verbo con partícula | B2 | scambiato per, scambia per, l'ho scambiato per, scambiare | confundir con, tomar por | L'ho scambiato per suo fratello. = Lo confundí con su hermano. | confondere con
+beninteso | beninˈteso | adverbio | C2 | | desde luego, entiéndase bien | Verrò, beninteso, se posso. = Iré, desde luego, si puedo. | s'intende
+giacché | dʒakˈke | conector | C1 | | puesto que | Giacché sei qui, aiutami. = Puesto que estás aquí, ayúdame. | poiché, dato che
+== PREGUNTAS
+[literal|seleccion] Quando un errore è "ben fatto"?
+Quando nasce da una previsione che si può confrontare con i fatti.
+Quando nessuno lo vede.
+Quando non ha conseguenze.
+Quando si ripete molte volte.
+> «Deve nascere da un'ipotesi dichiarata».
+
+[interpretativa|seleccion] "Li si ripete con maggiore competenza" è una frase:
+ironica
+letterale
+tecnica
+affettuosa
+> Repetir un error con más habilidad es lo contrario de aprender.
+
+[inferencial|seleccion] Perché le certezze prosperano dove "il conto arriva dopo anni"?
+Perché nessuno riceve in tempo la prova dell'errore.
+Perché lì lavorano i più bravi.
+Perché i clienti pagano meglio.
+Perché non si fanno errori.
+> Sin consecuencias inmediatas no hay corrección.
+
+[critica|seleccion] Quale rischio denuncia il quarto paragrafo?
+Se si cercano colpevoli, gli errori vengono nascosti.
+Se si perdona troppo, gli errori aumentano.
+Se si parla troppo, si lavora meno.
+Se si cambia ufficio, si perde esperienza.
+> «Gli sbagli non diminuiscono: si nascondono».
+
+[lexica|completar] Si scambia il silenzio ___ qualità.
+per
+> «Scambiare A per B»: tomar una cosa por otra.
+
+[gramatical|completar] Perché un errore ___ (insegnare) qualcosa, occorre un'ipotesi.
+insegni
+> «Perché» con valor de finalidad («para que») pide subjuntivo.

@@ -1,0 +1,50 @@
+categoria: Gramática aplicada
+
+[gramatical|seleccion|A1] ___ studente è simpatico.
+Lo
+Il
+L'
+La
+> Ante s + consonante se usa «lo»: lo studente, gli studenti.
+
+[gramatical|seleccion|A1] Il plurale di "la mano" è:
+le mani
+le mane
+i mani
+le manos
+> «Mano» es femenino, aunque termine en -o, y su plural acaba en -i.
+
+[gramatical|seleccion|A2] Mi ___ gli spaghetti.
+piacciono
+piace
+piaccio
+piacere
+> El verbo concuerda con lo que gusta: gli spaghetti, plural.
+
+[gramatical|seleccion|B1] Vuoi del pane? Sì, ___ voglio un po'.
+ne
+lo
+ci
+gli
+> «Ne» sustituye una cantidad de algo ya mencionado.
+
+[gramatical|seleccion|B1] Vai spesso a Roma? Sì, ___ vado ogni mese.
+ci
+ne
+la
+lo
+> «Ci» sustituye un lugar.
+
+[gramatical|seleccion|B2] Penso che lui ___ stanco.
+sia
+siano
+sii
+essere
+> «Penso che» pide congiuntivo presente: sia.
+
+[gramatical|seleccion|C1] Vorrei che tu ___ più attento.
+fossi
+sia
+sei
+saresti
+> «Vorrei che» pide congiuntivo imperfetto.

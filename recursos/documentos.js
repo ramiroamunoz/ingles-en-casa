@@ -1,7 +1,7 @@
 // Extrae el texto de un PDF, DOCX o TXT en el navegador. El archivo no sale del equipo.
 const base = new URL('.', import.meta.url), FALLO = codigo => Object.assign(new Error(codigo), { codigo });
-const SECCION = /^(?:\d+(?:\.\d+)*\.?\s+|[IVX]+\.\s+)?(abstract|summary|introduction|background|literature review|theoretical framework|(?:materials and |research )?methods?|methodology|(?:results|findings)(?: and discussion)?|(?:general )?discussion(?: and conclusions?)?|limitations|conclusions?|acknowledg(?:e)?ments?|appendix)\.?:?$/i;
-const REFERENCIAS = /^(?:##\s*)?(?:\d+\.?\s*)?(references|bibliography|works cited|literature cited|reference list)\.?:?$/i;
+const SECCION = /^(?:\d+(?:\.\d+)*\.?\s+|[IVX]+\.\s+)?(abstract|summary|introduction|background|literature review|theoretical framework|(?:materials and |research )?methods?|methodology|(?:results|findings)(?: and discussion)?|(?:general )?discussion(?: and conclusions?)?|limitations|conclusions?|riassunto|sommario|introduzione|premessa|quadro teorico|(?:materiali e )?metod(?:o|i|ologia)|risultati(?: e discussione)?|discussione|limiti|conclusioni?|ringraziamenti|appendice|acknowledg(?:e)?ments?|appendix)\.?:?$/i;
+const REFERENCIAS = /^(?:##\s*)?(?:\d+\.?\s*)?(references|bibliography|works cited|literature cited|reference list|bibliografia|riferimenti(?: bibliografici)?|opere citate)\.?:?$/i;
 
 export async function leer(archivo, avance = () => {}) {
   const n = archivo.name.toLowerCase();

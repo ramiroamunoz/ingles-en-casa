@@ -1,0 +1,67 @@
+titulo: Il vento e il sole
+nivel: A2
+tipo: relato
+tema: Literatura clásica
+origen: adaptado
+autor: Esopo
+referencia: Adaptación de la fábula «El viento norte y el sol», atribuida a Esopo
+licencia: Obra original de dominio público. Adaptación y traducción propias de esta aplicación
+== EN
+Un giorno il vento e il sole discutevano. "Io sono il più forte", diceva il vento. "Faccio cadere gli alberi e affondo le navi." Il sole sorrideva e non rispondeva.
+
+In quel momento è passato un viaggiatore con un mantello pesante. "Facciamo una prova", ha detto il sole. "Chi riesce a togliergli il mantello è il più forte. Comincia tu."
+
+Il vento ha soffiato con tutta la sua forza. Le foglie volavano, la polvere copriva la strada. Ma più il vento soffiava, più l'uomo si stringeva nel mantello. Alla fine il vento ha smesso: era senza fiato.
+
+Poi è toccato al sole. È uscito piano dalle nuvole e ha cominciato a scaldare l'aria. Il viaggiatore ha alzato gli occhi, ha sorriso e ha aperto il mantello. Dopo pochi minuti aveva così caldo che se l'è tolto e si è seduto all'ombra.
+
+Il vento non ha detto niente. Aveva capito: con la gentilezza si ottiene più che con la forza.
+== ES
+Un día el viento y el sol discutían. «Yo soy el más fuerte», decía el viento. «Derribo los árboles y hundo los barcos». El sol sonreía y no respondía.
+
+En ese momento pasó un viajero con una capa pesada. «Hagamos una prueba», dijo el sol. «El que logre quitarle la capa es el más fuerte. Empieza tú».
+
+El viento sopló con todas sus fuerzas. Las hojas volaban, el polvo cubría el camino. Pero cuanto más soplaba el viento, más se apretaba el hombre en su capa. Al final el viento paró: estaba sin aliento.
+
+Después le tocó al sol. Salió despacio de entre las nubes y empezó a calentar el aire. El viajero alzó la vista, sonrió y abrió la capa. A los pocos minutos tenía tanto calor que se la quitó y se sentó a la sombra.
+
+El viento no dijo nada. Había comprendido: con la amabilidad se consigue más que con la fuerza.
+== GLOSARIO
+vento=viento; sole=sol; forte=fuerte; cadere=caer; alberi=árboles; affondo=hundo; navi=barcos; sorrideva=sonreía; rispondeva=respondía; passato=pasado; viaggiatore=viajero; pesante=pesado; prova=prueba; comincia=empieza; soffiato=soplado; soffiava=soplaba; foglie=hojas; volavano=volaban; polvere=polvo; copriva=cubría; strada=camino; uomo=hombre; senza fiato=sin aliento; fiato=aliento; nuvole=nubes; scaldare=calentar; aria=aire; occhi=ojos; aperto=abierto; caldo=calor; seduto=sentado; ombra=sombra; niente=nada; capito=comprendido; forza=fuerza; si ottiene=se consigue
+== VOCABULARIO
+discutere | disˈkutere | verbo | A2 | discute, discutevano, discusso, discuto, discutono | discutir, debatir | Discutono sempre di politica. = Siempre discuten de política.
+mantello | manˈtɛllo | sustantivo masculino | A2 | mantelli | capa | Porta un mantello nero. = Lleva una capa negra.
+riuscire a | rjuʃˈʃire a | verbo | A2 | riesce a, riesco a, riescono a, riuscito a, riuscita a | lograr, conseguir | Non riesco a dormire. = No logro dormir. | farcela a | | Pide «a» antes del infinitivo. El pasado va con «essere»: sono riuscito.
+togliersi | ˈtɔʎʎersi | verbo | A2 | togliergli, se l'è tolto, si toglie, mi tolgo, tolto | quitarse (ropa) | Mi tolgo le scarpe. = Me quito los zapatos. | | mettersi
+smettere | ˈzmettere | verbo | A2 | smette, smetto, smesso, smettono | dejar de, parar | Ha smesso di piovere. = Dejó de llover. | | cominciare | Con infinitivo pide «di»: smettere di fumare.
+toccare a | tokˈkare a | expresión | A2 | è toccato al, tocca a, tocca al | ser el turno de | Adesso tocca a te. = Ahora te toca a ti.
+gentilezza | dʒentiˈlettsa | sustantivo femenino | A2 | gentilezze, gentile | amabilidad | Grazie per la sua gentilezza. = Gracias por su amabilidad. | cortesia | scortesia
+== PREGUNTAS
+[literal|seleccion] Qual è la prova?
+Togliere il mantello al viaggiatore.
+Far cadere un albero.
+Affondare una nave.
+Fermare il viaggiatore.
+> «Chi riesce a togliergli il mantello è il più forte».
+
+[literal|vf] Quando il vento soffia, l'uomo si toglie il mantello.
+false
+> Ocurre lo contrario: «si stringeva nel mantello».
+
+[lexica|completar] Ha smesso ___ piovere: possiamo uscire.
+di
+> «Smettere di» + infinitivo.
+
+[gramatical|seleccion] "Il vento soffiava" e "il vento ha soffiato": che differenza c'è?
+La prima descrive un'azione in corso; la seconda, un'azione conclusa.
+La prima è futuro; la seconda, presente.
+Nessuna: significano lo stesso.
+La prima è formale; la seconda, familiare.
+> El «imperfetto» describe, como el español «soplaba»; el «passato prossimo» cuenta un hecho terminado.
+
+[interpretativa|seleccion] Quale frase riassume la morale?
+La gentilezza convince più della forza.
+Chi parla poco è debole.
+Il caldo è pericoloso.
+I viaggiatori sono fortunati.
+> Es la última oración del texto.

@@ -3,7 +3,7 @@ function sesion_abierta(): ?array { return fila('SELECT * FROM sesiones_repaso W
 
 function ruta_repaso() {
     vista('repaso', ['titulo' => t('Repaso'), 'c' => contar_repaso((int) yo()['id']), 'abierta' => sesion_abierta(),
-        'dificiles' => filas("SELECT id,termino,significado,fallos,aciertos FROM diccionario_personal WHERE usuario_id=? AND fallos>0 AND estado<>'conocida' ORDER BY fallos-aciertos DESC, fallos DESC LIMIT 8", [yo()['id']])]);
+        'dificiles' => filas("SELECT id,termino,significado,fallos,aciertos FROM diccionario_personal WHERE usuario_id=? AND fallos>0 AND estado<>'conocida' ORDER BY CAST(fallos AS SIGNED)-CAST(aciertos AS SIGNED) DESC, fallos DESC LIMIT 8", [yo()['id']])]);
 }
 function ruta_repaso_iniciar() {
     if (numero('seguir') && ($a = sesion_abierta())) ir('repasar', ['s' => $a['id']]);

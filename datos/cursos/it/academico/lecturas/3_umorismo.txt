@@ -1,0 +1,97 @@
+titulo: Il sentimento del contrario
+nivel: C1
+grupo: adultos
+tipo: academico
+doc: ensayo
+disciplina: Comunicación
+escalon: avanzado
+origen: clasico
+autor: Luigi Pirandello
+referencia: Pirandello, L. (1920). L'umorismo: Saggio (2.ª ed. aumentada, parte segunda, fragmento). Luigi Battistelli. Obra publicada por primera vez en 1908. Edición digital: Project Gutenberg, libro 56958
+licencia: Dominio público. Acentos modernizados, texto dividido en párrafos y una errata corregida («a prima giunta»). Traducción al español propia de esta aplicación
+== EN
+Vedo una vecchia signora, coi capelli ritinti, tutti unti non si sa di quale orribile manteca, e poi tutta goffamente imbellettata, e parata d'abiti giovanili. Mi metto a ridere. Avverto che quella vecchia signora è il contrario di ciò che una vecchia rispettabile signora dovrebbe essere.
+
+Posso così, a prima giunta e superficialmente, arrestarmi a questa impressione comica. Il comico è appunto un avvertimento del contrario.
+
+Ma se ora interviene in me la riflessione, e mi suggerisce che quella vecchia signora non prova forse nessun piacere a pararsi così come un pappagallo, ma che forse ne soffre e lo fa soltanto perché pietosamente s'inganna che, parata così, nascondendo così le rughe e le canizie, riesca a trattenere a sé l'amore del marito molto più giovine di lei, ecco che io non posso più riderne come prima, perché appunto la riflessione, lavorando in me, mi ha fatto andar oltre a quel primo avvertimento, o piuttosto, più addentro: da quel primo avvertimento del contrario mi ha fatto passare a questo sentimento del contrario.
+
+Ed è tutta qui la differenza, tra il comico e l'umoristico.
+== ES
+Veo a una señora vieja, con el pelo teñido, todo untado de quién sabe qué horrible pomada, y además torpemente maquillada y adornada con ropas juveniles. Me echo a reír. Advierto que esa vieja señora es lo contrario de lo que una vieja señora respetable debería ser.
+
+Puedo así, a primera vista y superficialmente, detenerme en esta impresión cómica. Lo cómico es justamente un advertir lo contrario.
+
+Pero si ahora interviene en mí la reflexión y me sugiere que esa vieja señora tal vez no siente ningún placer en adornarse así, como un papagayo, sino que quizá sufre por ello y lo hace solo porque se engaña piadosamente creyendo que, adornada así, escondiendo así las arrugas y las canas, logrará retener el amor de un marido mucho más joven que ella, entonces ya no puedo reírme como antes, porque justamente la reflexión, trabajando en mí, me hizo ir más allá de aquella primera advertencia o, mejor dicho, más adentro: de aquel primer advertir lo contrario me hizo pasar a este sentir lo contrario.
+
+Y aquí está toda la diferencia entre lo cómico y lo humorístico.
+== GLOSARIO
+vecchia=vieja; signora=señora; capelli=pelo; ritinti=teñidos; unti=untados; orribile=horrible; manteca=pomada; imbellettata=maquillada; parata=adornada; abiti=ropas; giovanili=juveniles; ridere=reír; contrario=contrario; dovrebbe=debería; arrestarmi=detenerme; impressione=impresión; comica=cómica; comico=cómico; appunto=justamente; avvertimento=advertencia, acto de advertir; ora=ahora; riflessione=reflexión; prova=siente; nessun=ningún; piacere=placer; pappagallo=papagayo; forse=quizá; soffre=sufre; soltanto=solo; nascondendo=escondiendo; rughe=arrugas; canizie=canas; amore=amor; marito=marido; giovine=joven; prima=antes; oltre=más allá; differenza=diferencia; umoristico=humorístico; sentimento=sentimiento; lavorando=trabajando; tra=entre
+== VOCABULARIO
+goffamente | ɡoffaˈmente | adverbio | C1 | goffo, goffa | torpemente | Ballava goffamente. = Bailaba torpemente. | | con grazia
+avvertire | avverˈtire | verbo | B2 | avverto, avverte, avvertito | advertir, percibir; avisar | Avverto un cambiamento. = Percibo un cambio. | percepire
+ingannarsi | iŋɡanˈnarsi | verbo | C1 | s'inganna, si inganna, mi inganno | engañarse, equivocarse | S'inganna chi crede sia facile. = Se engaña quien cree que es fácil. | illudersi
+trattenere a sé | tratteˈnere a ˈse | verbo con partícula | C1 | trattiene a sé | retener junto a sí | Cercava di trattenere a sé il figlio. = Trataba de retener a su hijo. | | lasciar andare
+piuttosto | pjutˈtɔsto | adverbio | B2 | | más bien, mejor dicho | È timido, o piuttosto prudente. = Es tímido o, mejor dicho, prudente.
+== ORACIONES
+circunstancia | Posso così, | «Così» resume la observación anterior.
+circunstancia | a prima giunta e superficialmente, | «A prima giunta»: a primera vista. Es una expresión literaria.
+verbo | arrestarmi | Infinitivo que depende de «posso»; el pronombre va unido al final.
+complemento | a questa impressione comica. | Pide «a»: fermarsi, arrestarsi a.
+= Puedo así, a primera vista y superficialmente, detenerme en esta impresión cómica.
+~ Puedo así, a primera junta y superficialmente, arrestarme a esta impresión cómica.
+> «Arrestarsi» es detenerse; «arrestare» a alguien sí es llevarlo preso.
+
+sujeto | Il comico | El adjetivo con artículo funciona como sustantivo: «lo cómico».
+verbo | è
+inciso | appunto | «Justamente»: refuerza la definición.
+complemento | un avvertimento del contrario. | «Avvertimento» es aquí el acto de advertir, de darse cuenta.
+= Lo cómico es justamente un advertir lo contrario.
+~ El cómico es apunto un advertimiento del contrario.
+> «Il comico» también puede ser una persona; aquí es la categoría estética. El italiano no tiene el neutro «lo» del español.
+== PREGUNTAS
+[tesis|seleccion] Qual è la differenza tra comico e umoristico, secondo Pirandello?
+Il comico avverte il contrario; l'umoristico lo sente, grazie alla riflessione.
+Il comico è triste; l'umoristico è allegro.
+Il comico è moderno; l'umoristico è antico.
+Non c'è nessuna differenza.
+> De «avvertimento» a «sentimento del contrario»: el paso lo da la reflexión.
+
+[inferir|seleccion] Che funzione ha la vecchia signora nel testo?
+È un esempio che rende concreta la definizione.
+È la protagonista di un romanzo.
+È una critica alle donne anziane.
+È un ricordo dell'infanzia dell'autore.
+> El autor usa un caso para construir un concepto.
+
+[logica|seleccion] "Ma se ora interviene in me la riflessione..." Il "ma" segna:
+il passaggio dalla prima impressione alla comprensione
+la fine del testo
+un esempio in più
+una causa
+> A partir de ahí cambia la reacción del observador.
+
+[cautela|seleccion] Quale parola mostra che il narratore fa un'ipotesi sulla signora?
+forse
+appunto
+tutta
+soltanto
+> «Forse ne soffre»: no lo sabe, lo supone.
+
+[sintaxis|seleccion] Nella frase lunga che comincia con "Ma se ora...", qual è la proposizione principale?
+io non posso più riderne come prima
+interviene in me la riflessione
+forse ne soffre
+riesca a trattenere a sé l'amore del marito
+> Tras la larga condición, «ecco che» anuncia la consecuencia, que es la principal.
+
+[nominal|completar] Il sostantivo "riflessione" deriva dal verbo ___.
+riflettere
+> riflettere → riflessione. En el sentido de pensar, su participio es «riflettuto».
+
+[resumen|redactar] Spiega in una o due frasi la differenza tra comico e umoristico (da 12 a 40 parole).
+palabras: 12-40
+idea: comico, ridere, riso, risata
+idea: riflessione, riflettere, pensare, sentimento
+modelo: Il comico nasce quando notiamo che qualcosa è il contrario di ciò che dovrebbe essere; l'umoristico, quando la riflessione ci fa capire la sofferenza che c'è dietro.
+> Nombre los dos conceptos y diga qué hace pasar de uno a otro.

@@ -1,0 +1,75 @@
+titulo: Arrivo a Londra
+nivel: B2
+tipo: relato
+tema: Literatura clásica
+origen: clasico
+portada: niebla
+autor: Edmondo De Amicis
+referencia: De Amicis, E. (1874). Ricordi di Londra (2.ª ed., fragmento). Fratelli Treves. Edición digital: Project Gutenberg, libro 27640
+licencia: Dominio público. Acentos modernizados y texto dividido en párrafos. Traducción al español propia de esta aplicación
+== EN
+Era notte fitta quando entrai nella città. V'entrai senza accorgermene, e mi meravigliai quando mi fu fatto cenno di scendere.
+
+Scendo, mi trovo sotto l'immensa tettoia della stazione di Londonbridge, in mezzo a un visibilio di carrozze e di lumi. Salgo nella carrozza più vicina e porgo al carrozziere un pezzetto di carta con su scritto il nome e la strada dell'albergo che m'avevan consigliato a Parigi.
+
+Il carrozziere legge, fa segno che ha capito e non si muove. Gli accenno che salga a cassetta e parta; ed egli duro. Mi metto a inveirgli contro in francese; non capisce una maledetta, e appoggiandosi pacatamente allo sportello comincia a filarmi una lunga chiaccherata in inglese. — Ora sto fresco! — dico io, — o come fare?
+
+Incrocio le braccia e lo guardo; egli incrocia le braccia e mi guarda; e stiamo così guardandoci qualche momento. Infine perdo la pazienza, salto giù, gli urlo all'orecchio: — Mulo! — e me ne vado da me. Capii dopo che non m'aveva voluto condurre all'albergo perché era troppo lontano.
+== ES
+Era noche cerrada cuando entré en la ciudad. Entré sin darme cuenta, y me sorprendí cuando me hicieron señas de que bajara.
+
+Bajo, me encuentro bajo la inmensa cubierta de la estación de London Bridge, en medio de una infinidad de coches y de luces. Subo al coche más cercano y le tiendo al cochero un trocito de papel con el nombre y la calle del hotel que me habían aconsejado en París.
+
+El cochero lee, hace señas de que entendió y no se mueve. Le indico que suba al pescante y arranque; y él, firme. Me pongo a increparlo en francés; no entiende ni una maldita palabra y, apoyándose tranquilamente en la portezuela, empieza a soltarme una larga perorata en inglés. «¡Ahora sí que estoy arreglado!», digo yo, «¿y qué hago?».
+
+Cruzo los brazos y lo miro; él cruza los brazos y me mira; y nos quedamos así, mirándonos, unos momentos. Al final pierdo la paciencia, bajo de un salto, le grito al oído: «¡Mulo!», y me voy por mi cuenta. Después comprendí que no había querido llevarme al hotel porque estaba demasiado lejos.
+== GLOSARIO
+chiaccherata=perorata (hoy «chiacchierata»); notte=noche; città=ciudad; quando=cuando; entrai=entré; cenno=seña; mi trovo=me encuentro; sotto=bajo; tettoia=cubierta, techo; stazione=estación; mezzo=medio; visibilio=infinidad; lumi=luces; vicina=cercana; porgo=tiendo, entrego; pezzetto=trocito; carta=papel; strada=calle; albergo=hotel; consigliato=aconsejado; legge=lee; segno=señal; capito=entendido; muove=mueve; cassetta=pescante; parta=arranque; duro=firme; appoggiandosi=apoyándose; sportello=portezuela; lunga=larga; braccia=brazos; guardo=miro; guarda=mira; qualche=algunos; perdo=pierdo; pazienza=paciencia; urlo=grito; orecchio=oído; voluto=querido; troppo=demasiado; lontano=lejos; dopo=después; perché=porque; carrozza=coche de caballos
+== VOCABULARIO
+notte fitta | ˈnɔtte ˈfitta | expresión | B2 | | noche cerrada | Siamo arrivati a notte fitta. = Llegamos en plena noche. | notte fonda | pieno giorno
+accorgersene | akˈkɔrdʒersene | verbo con partícula | B2 | accorgermene, me ne sono accorto, te ne accorgi | darse cuenta de ello | Me ne sono accorto tardi. = Me di cuenta tarde. | rendersene conto
+carrozziere | karrotˈtsjɛre | sustantivo masculino | B2 | carrozzieri | cochero (hoy: chapista) | Il carrozziere fermò i cavalli. = El cochero detuvo los caballos. | cocchiere | | Hoy «il carrozziere» repara carrocerías; el que conduce un coche de caballos es «il cocchiere».
+inveire contro | inveˈire ˈkontro | verbo con partícula | C1 | inveirgli contro, inveisce contro, inveiva contro | increpar, lanzar insultos contra | Inveiva contro tutti. = Lanzaba insultos contra todos.
+stare fresco | ˈstare ˈfresko | expresión | B2 | sto fresco, stai fresco | estar arreglado, ir listo (irónico) | Se aspetti lui, stai fresco! = Si lo esperas a él, ¡estás arreglado! | | | Es una ironía: no tiene que ver con la temperatura.
+incrociare le braccia | iŋkroˈtʃare le ˈbrattʃa | expresión | B2 | incrocio le braccia, incrocia le braccia, incrociato le braccia | cruzarse de brazos | Gli operai hanno incrociato le braccia. = Los obreros se declararon en huelga. | | | En la prensa actual significa hacer huelga.
+saltare giù | salˈtare ˈdʒu | verbo con partícula | B1 | salto giù, salta giù, saltato giù | bajar de un salto | Il gatto è saltato giù dal tavolo. = El gato bajó de un salto de la mesa. | | saltare su
+andarsene | anˈdarsene | verbo con partícula | A2 | me ne vado, te ne vai, se ne va, se n'è andato, andarmene | irse, marcharse | È tardi, me ne vado. = Es tarde, me voy. | andare via | restare
+== PREGUNTAS
+[literal|seleccion] In quale lingua l'autore si arrabbia con il carrozziere?
+In francese
+In inglese
+In italiano
+In tedesco
+> «Mi metto a inveirgli contro in francese».
+
+[literal|seleccion] Perché il carrozziere non si muoveva?
+L'albergo era troppo lontano.
+Non sapeva leggere.
+Il cavallo era stanco.
+Voleva essere pagato prima.
+> El autor lo comprende después: «era troppo lontano».
+
+[interpretativa|seleccion] Che effetto produce l'uso del presente ("Scendo, mi trovo, salgo")?
+Rende la scena più viva.
+Indica che l'autore vive a Londra.
+Mostra un'abitudine.
+Presenta un'ipotesi.
+> Es el presente histórico: acerca al lector a la acción.
+
+[interpretativa|seleccion] La scena delle braccia incrociate è comica perché:
+i due si imitano senza capirsi
+il carrozziere cade
+i due sono vecchi amici
+l'autore parla bene inglese
+> Los dos repiten el mismo gesto: falta la lengua común y sobra la terquedad.
+
+[lexica|seleccion] "Ora sto fresco!" qui significa:
+Adesso sono nei guai!
+Adesso ho freddo!
+Adesso mi riposo!
+Adesso sono contento!
+> Es una expresión irónica.
+
+[lexica|completar] Perdo la pazienza e me ne ___ da solo.
+vado
+> «Andarsene»: me ne vado.

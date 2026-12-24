@@ -1,12 +1,7 @@
 <?php
 // Fichas de phrasal verbs y expresiones: uso, estructura, acepciones y errores frecuentes.
 
-const USOS = ['S' => 'Separable', 'I' => 'Inseparable', 'N' => 'Sin objeto'];
-const USOS_AYUDA = [
-    'S' => 'El objeto puede ir al final o en medio. Un pronombre (it, them, him) va siempre en medio.',
-    'I' => 'Las partes no se separan. El objeto y los pronombres van al final.',
-    'N' => 'No lleva objeto directo: la acción recae en el propio sujeto.',
-];
+define('USOS', curso('usos')); define('USOS_AYUDA', curso('usos_ayuda'));
 
 /** Formato de datos/fichas: la primera línea es término | ipa | nivel | formas | uso | estructura; «-» conserva lo que ya existe. */
 function importar_fichas(string $s, string $tipo): void {
@@ -20,7 +15,7 @@ function importar_fichas(string $s, string $tipo): void {
             if ($c[1] === '') continue; // Se borró del vocabulario: no se vuelve a crear.
             $con = $c[4] === 'conector';
             $id = insertar('entradas', ['termino' => $term, 'ipa' => $c[1], 'nivel' => $c[2], 'tipo' => $con ? 'conector' : $tipo,
-                'clase' => $tipo === 'phrasal' ? 'phrasal verb' : ($con ? 'conector' : 'expresión'),
+                'clase' => $tipo === 'phrasal' ? curso('clase_verbo') : ($con ? 'conector' : 'expresión'),
                 'formas' => json_encode(array_values(array_filter(array_map('trim', explode(',', $c[3])))), JSON_UNESCAPED_UNICODE), 'nota' => '']);
         } else $id = (int) $n['id'];
         actualizar('entradas', ['uso' => $es_uso ? $c[4] : '', 'estructura' => $c[5]], $id);

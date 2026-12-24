@@ -1,0 +1,69 @@
+titulo: La lepre e la tartaruga
+nivel: A1+
+grupo: ninos
+tipo: relato
+tema: Fábulas y cuentos
+origen: adaptado
+autor: Esopo
+referencia: Adaptación de la fábula «La liebre y la tortuga», atribuida a Esopo
+licencia: Obra original de dominio público. Adaptación y traducción propias de esta aplicación
+== EN
+La lepre è veloce. Ride sempre della tartaruga: "Sei molto lenta!"
+
+"Facciamo una gara", dice la tartaruga.
+
+Uno, due, tre... via! La lepre corre velocissima.
+
+Dopo un po' la lepre pensa: "Ho tempo. Dormo un minuto." E si addormenta sotto un albero.
+
+La tartaruga cammina piano piano, ma non si ferma mai.
+
+Quando la lepre si sveglia, la tartaruga è già al traguardo. Ha vinto la tartaruga!
+== ES
+La liebre es rápida. Siempre se ríe de la tortuga: «¡Eres muy lenta!».
+
+«Hagamos una carrera», dice la tortuga.
+
+Uno, dos, tres... ¡ya! La liebre corre rapidísimo.
+
+Al rato la liebre piensa: «Tengo tiempo. Duermo un minuto». Y se queda dormida debajo de un árbol.
+
+La tortuga camina muy despacio, pero no se detiene nunca.
+
+Cuando la liebre se despierta, la tortuga ya está en la meta. ¡Ganó la tortuga!
+== DIBUJOS
+liebre
+tortuga
+liebre
+arbol
+tortuga
+meta
+== GLOSARIO
+ride=se ríe; sempre=siempre; della=de la; sei=eres; molto=muy; facciamo=hagamos; via=ya, vamos; velocissima=rapidísima; dopo=después; un po'=un poco; po=poco; pensa=piensa; ho tempo=tengo tiempo; tempo=tiempo; si addormenta=se queda dormida; sotto=debajo de; cammina=camina; non si ferma=no se detiene; mai=nunca; quando=cuando; si sveglia=se despierta; già=ya; traguardo=meta; ha vinto=ganó
+== VOCABULARIO
+lepre | ˈlɛpre | sustantivo femenino | A1 | lepri | liebre | La lepre salta. = La liebre salta.
+tartaruga | tartaˈruɡa | sustantivo femenino | A1 | tartarughe | tortuga | La tartaruga è verde. = La tortuga es verde.
+gara | ˈɡara | sustantivo femenino | A1 | gare | carrera, competencia | La gara comincia adesso. = La carrera empieza ahora.
+veloce | veˈlotʃe | adjetivo | A1 | veloci | rápido | Il treno è veloce. = El tren es rápido. | rapido | lento
+lento | ˈlɛnto | adjetivo | A1 | lenta, lenti, lente | lento | L'autobus è lento. = El autobús es lento. | | veloce
+piano piano | ˈpjano ˈpjano | expresión | A1 | | despacito, poco a poco | Il nonno cammina piano piano. = El abuelo camina despacito. | lentamente | velocemente
+== PREGUNTAS
+[literal|seleccion] Chi è veloce?
+la lepre @liebre
+la tartaruga @tortuga
+il topo @raton
+> «La lepre è veloce».
+
+[literal|seleccion] Dove dorme la lepre?
+sotto un albero @arbol
+in mare @mar
+nel letto @cama
+> «Si addormenta sotto un albero».
+
+[literal|vf] Alla fine vince la tartaruga.
+true
+> «Ha vinto la tartaruga!».
+
+[lexica|completar] La tartaruga non si ferma ___.
+mai
+> «Non... mai» significa «nunca». El «non» es obligatorio.

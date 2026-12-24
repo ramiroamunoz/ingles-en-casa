@@ -1,0 +1,72 @@
+titulo: Il gatto, un cardellino e le stelle
+nivel: C1
+tipo: relato
+tema: Literatura clásica
+origen: clasico
+portada: golondrina
+autor: Luigi Pirandello
+referencia: Pirandello, L. (1918). Un cavallo nella luna: Novelle («Il gatto, un cardellino e le stelle», inicio). Fratelli Treves. Edición digital: Project Gutenberg, libro 56775
+licencia: Dominio público. Acentos modernizados (perché). Traducción al español propia de esta aplicación
+== EN
+Una pietra... un'altra pietra... L'uomo passa e le vede accanto. Ma che sa questa pietra della pietra accanto? E della zana, l'acqua che vi scorre dentro? Neppur sa di scorrere, l'acqua, che ignora anche se stessa... L'uomo vede l'acqua e la zana; vi sente scorrer l'acqua, che per sé non ha orecchie da sentirsi, e arriva finanche a immaginare che quell'acqua confidi, passando, chi sa che segreti alla zana.
+
+Ah che notte di stelle sui tetti di questo povero paesello tra i monti! A guardare il cielo da quei tetti si può giurare che le stelle questa notte non vedano altro, così vivamente vi sfavillano sopra. E le stelle ignorano anche la terra. Quei monti? Ma possibile che non sappiano che sono di questo paesello qua, che sta in mezzo a loro da quasi mill'anni? Tutti sanno come si chiamano! Monte Corno, Monte Moro... — e non saprebbero neppure d'esser monti? E allora anche la più vecchia casa di questo paesello ignorerebbe d'esser sorta qui, di far cantone qui a questa via che è la più antica di tutte le vie? Ma è mai possibile?
+
+E allora?
+
+Allora credete pure, se vi piace, che le stelle non vedano altro che i tetti del vostro paesello tra i monti.
+== ES
+Una piedra... otra piedra... El hombre pasa y las ve una junto a otra. Pero ¿qué sabe esta piedra de la piedra de al lado? ¿Y de la zanja, el agua que corre dentro? Ni siquiera sabe que corre, el agua, que se ignora incluso a sí misma... El hombre ve el agua y la zanja; oye correr allí el agua, que por sí misma no tiene oídos para oírse, y llega hasta a imaginar que esa agua confía, al pasar, quién sabe qué secretos a la zanja.
+
+¡Ah, qué noche de estrellas sobre los tejados de este pobre pueblito entre los montes! Al mirar el cielo desde esos tejados se podría jurar que las estrellas no ven otra cosa esta noche, de tan vivamente que centellean encima. Y las estrellas ignoran incluso la tierra. ¿Aquellos montes? ¿Será posible que no sepan que son de este pueblito, que está en medio de ellos desde hace casi mil años? ¡Todos saben cómo se llaman! Monte Corno, Monte Moro... ¿y no sabrían siquiera que son montes? Y entonces, ¿también la casa más vieja de este pueblito ignoraría que surgió aquí, que hace esquina aquí con esta calle, que es la más antigua de todas las calles? Pero ¿es posible?
+
+¿Y entonces?
+
+Entonces crean nomás, si les agrada, que las estrellas no ven otra cosa que los tejados de su pueblito entre los montes.
+== GLOSARIO
+pietra=piedra; altra=otra; passa=pasa; vede=ve; accanto=al lado; sa=sabe; acqua=agua; dentro=dentro; ignora=ignora; anche=también, incluso; sente=oye, siente; orecchie=oídos, orejas; immaginare=imaginar; segreti=secretos; notte=noche; stelle=estrellas; povero=pobre; monti=montes; guardare=mirar; cielo=cielo; terra=tierra; mezzo=medio; loro=ellos; quasi=casi; mill'anni=mil años; tutti=todos; vecchia=vieja; casa=casa; via=calle; antica=antigua; credete=crean, creed; piace=agrada; altro=otra cosa
+== VOCABULARIO
+zana | ˈdzana | sustantivo femenino | C2 | zane | zanja, acequia (literario, hoy poco usado) | L'acqua scorreva nella zana. = El agua corría por la zanja. | fosso | | En el italiano actual se dice «fosso» o «canaletto».
+scorrere | ˈskorrere | verbo | B2 | scorre, scorrer, scorreva | correr, fluir (un líquido, el tiempo) | Il fiume scorre lento. = El río fluye lento. | fluire | | Para una persona se dice «correre».
+neppure | nepˈpure | adverbio | B2 | neppur | ni siquiera | Non mi ha neppure salutato. = Ni siquiera me saludó. | nemmeno, neanche
+finanche | fiˈnaŋke | adverbio | C2 | | hasta, incluso (literario) | Venne finanche il sindaco. = Vino hasta el alcalde. | perfino
+confidare | konfiˈdare | verbo | B2 | confidi, confida, confidato | confiar (un secreto) | Mi ha confidato un segreto. = Me confió un secreto.
+paesello | paeˈzɛllo | sustantivo masculino | C1 | paeselli, paese | pueblito | Tornava ogni estate al suo paesello. = Volvía cada verano a su pueblito. | paesino | | El sufijo «-ello» es un diminutivo afectuoso.
+giurare | dʒuˈrare | verbo | B2 | giuro, giura, giurato | jurar | Giuro che è vero! = ¡Juro que es verdad!
+sfavillare | sfavilˈlare | verbo | C1 | sfavillano, sfavilla, sfavillavano | centellear, brillar | Gli occhi le sfavillavano. = Le brillaban los ojos. | scintillare
+credere pure | ˈkredere ˈpure | expresión | C1 | credete pure, credi pure | creer si se quiere (concesión) | Credi pure quello che vuoi. = Cree lo que quieras. | | | «Pure» después de un imperativo da permiso: «Entri pure» es «pase, pase».
+== PREGUNTAS
+[literal|seleccion] Che cosa sa la pietra della pietra accanto?
+Niente
+Tutto
+Solo il nome
+Il suo peso
+> Es una pregunta retórica: la relación la establece quien mira.
+
+[interpretativa|seleccion] Qual è l'idea centrale del brano?
+Gli uomini attribuiscono alle cose una coscienza che non hanno.
+La natura parla agli uomini.
+Le stelle proteggono i paesi.
+Le case antiche sono le più belle.
+> El agua, los montes y las estrellas no saben nada: el sentido lo ponen los hombres.
+
+[inferencial|seleccion] "Tutti sanno come si chiamano!" Perché questa frase è ironica?
+Confonde il nome dato dagli uomini con un sapere dei monti.
+I monti non hanno un nome.
+Nessuno conosce quei monti.
+I nomi sono sbagliati.
+> El narrador imita el razonamiento ingenuo de la gente del pueblo.
+
+[lexica|seleccion] In "credete pure, se vi piace", la parola "pure" esprime:
+un permesso ironico
+un'aggiunta
+una purezza
+un dubbio sul tempo
+> «Pure» con imperativo concede: crean lo que quieran.
+
+[critica|seleccion] Che ruolo ha la domanda "E allora?"
+Spezza il ragionamento e introduce la concessione finale.
+Chiede un'informazione al lettore.
+Presenta un nuovo personaggio.
+Indica il passare del tempo.
+> Tras tantas preguntas, el narrador abandona la discusión.

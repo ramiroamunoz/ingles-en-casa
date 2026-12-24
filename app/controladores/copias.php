@@ -5,7 +5,7 @@ function ruta_copias() { exigir_principal(); vista('copias', ['titulo' => t('Cop
 function ruta_copia_crear() { exigir_principal(); set_time_limit(300); try { crear_copia('manual'); aviso(t('Copia creada. Descárguela y guárdela fuera del hosting.')); } catch (RuntimeException $e) { error_log($e->getMessage()); aviso(t('No se pudo crear la copia. El detalle está en datos/registro.log.'), 'mal'); } ir('copias'); }
 function ruta_copia_bajar() {
     exigir_principal(); $f = ruta_copia(dato('archivo', 80));
-    header('Content-Type: application/gzip'); header('Content-Disposition: attachment; filename="ingles_' . basename($f) . '"'); header('Content-Length: ' . filesize($f)); readfile($f); exit;
+    header('Content-Type: application/gzip'); header('Content-Disposition: attachment; filename="' . curso('archivo') . '_' . basename($f) . '"'); header('Content-Length: ' . filesize($f)); readfile($f); exit;
 }
 function ruta_copia_restaurar() {
     exigir_principal();

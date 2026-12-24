@@ -15,7 +15,7 @@ function crear_copia(string $motivo): string {
     try {
         $tablas = tablas_copia(); $cuenta = [];
         foreach ($tablas as $t) $cuenta[$t] = (int) valor("SELECT COUNT(*) FROM `$t`");
-        gzwrite($g, json_encode(['aplicacion' => MARCA_COPIA, 'esquema' => ESQUEMA, 'version' => VERSION, 'fecha' => date('c'), 'filas' => $cuenta]) . "\n");
+        gzwrite($g, json_encode(['aplicacion' => MARCA_COPIA, 'curso' => curso('id'), 'esquema' => ESQUEMA, 'version' => VERSION, 'fecha' => date('c'), 'filas' => $cuenta]) . "\n");
         foreach ($tablas as $t) {
             $s = bd()->query("SELECT * FROM `$t`");
             while ($f = $s->fetch()) gzwrite($g, json_encode([$t, $f], JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR) . "\n");
@@ -41,6 +41,7 @@ function copia_semanal(): void {
 function restaurar_copia(string $archivo): array {
     $g = @gzopen($archivo, 'rb'); $cab = $g ? json_decode((string) gzgets($g, 200000), true) : null;
     if (!is_array($cab) || ($cab['aplicacion'] ?? '') !== MARCA_COPIA) throw new RuntimeException(t('El archivo no es una copia de esta aplicación.'));
+    if (($cab['curso'] ?? 'en') !== curso('id')) throw new RuntimeException(t('La copia es de otro curso de idiomas y no se puede restaurar aquí.'));
     if ((int) $cab['esquema'] > ESQUEMA) throw new RuntimeException(t('La copia es de una versión más nueva. Actualice primero la aplicación.'));
     // Primero se comprueba completa: un archivo cortado no debe llegar a tocar la base.
     $fin = false; $n = 0; $cuenta = [];

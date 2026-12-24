@@ -1,7 +1,7 @@
 // Funciones del navegador: voz, consulta de palabras, preguntas y cuentos. La aplicación funciona sin este archivo, con menos comodidades.
 (() => {
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const cuerpo = document.body, ficha = cuerpo.dataset.ficha;
+  const cuerpo = document.body, ficha = cuerpo.dataset.ficha, LENGUA = cuerpo.dataset.lengua || 'en';
   const crear = (tag, clase, texto, attrs = {}) => { const n = document.createElement(tag); if (clase) n.className = clase; if (texto != null) n.textContent = texto; for (const k in attrs) n.setAttribute(k, attrs[k]); return n; };
   async function enviar(ruta, datos) {
     const r = await fetch('index.php?r=' + ruta, { method: 'POST', headers: { 'X-Ficha': ficha }, body: new URLSearchParams(datos) });
@@ -13,15 +13,15 @@
   // ---- Voz del dispositivo ----
   const voz = window.speechSynthesis; let sonando = null;
   function elegirVoz() {
-    const a = cuerpo.dataset.acento || 'en-US', v = voz.getVoices().map(x => [x, x.lang.replace('_', '-')]);
-    return (v.find(x => x[1] === a && /natural|enhanced|google|premium/i.test(x[0].name)) || v.find(x => x[1] === a) || v.find(x => x[1].startsWith('en')) || [])[0];
+    const a = cuerpo.dataset.acento || LENGUA, v = voz.getVoices().map(x => [x, x.lang.replace('_', '-')]);
+    return (v.find(x => x[1] === a && /natural|enhanced|google|premium/i.test(x[0].name)) || v.find(x => x[1] === a) || v.find(x => x[1].startsWith(LENGUA)) || [])[0];
   }
   function decir(texto, boton) {
     if (!voz) return;
     const otra = sonando !== boton; voz.cancel(); if (sonando) sonando.classList.remove('sonando'); sonando = null;
     if (!otra) return; // Tocar otra vez el mismo botón detiene la voz.
     const u = new SpeechSynthesisUtterance(texto); const v = elegirVoz();
-    u.lang = cuerpo.dataset.acento || 'en-US'; if (v) u.voice = v; u.rate = cuerpo.dataset.velocidad === 'lenta' ? 0.75 : 0.95;
+    u.lang = cuerpo.dataset.acento || LENGUA; if (v) u.voice = v; u.rate = cuerpo.dataset.velocidad === 'lenta' ? 0.75 : 0.95;
     sonando = boton; boton.classList.add('sonando');
     u.onend = u.onerror = () => { boton.classList.remove('sonando'); if (sonando === boton) sonando = null; };
     voz.speak(u);
@@ -84,20 +84,20 @@
       glosa.replaceChildren(); const n = d.entrada;
       if (d.inferir && d.significado) { // Primero se intenta deducir por el contexto.
         const c = crear('div', 'glosa-cab'), b = crear('button', 'principal', T.ver, { type: 'button' });
-        c.append(crear('strong', 'titulo-en', d.termino, { lang: 'en' }), dicho(d.termino), crear('button', 'texto', T.cerrar, { type: 'button', 'data-cerrar': '' }));
+        c.append(crear('strong', 'titulo-en', d.termino, { lang: LENGUA }), dicho(d.termino), crear('button', 'texto', T.cerrar, { type: 'button', 'data-cerrar': '' }));
         b.onclick = () => { d.inferir = false; pintar(d); $('[data-cerrar]', glosa).focus(); }; glosa.append(c, linea('', [T.inferir]), b); return;
       }
-      const cab = crear('div', 'glosa-cab'); cab.append(crear('strong', 'titulo-en', d.termino, { lang: 'en' }), dicho(d.termino), crear('button', 'texto', T.cerrar, { type: 'button', 'data-cerrar': '' }));
+      const cab = crear('div', 'glosa-cab'); cab.append(crear('strong', 'titulo-en', d.termino, { lang: LENGUA }), dicho(d.termino), crear('button', 'texto', T.cerrar, { type: 'button', 'data-cerrar': '' }));
       glosa.append(cab);
       if (n && (n.ipa || n.clase)) glosa.append(linea('', [...(n.ipa ? [crear('span', 'ipa', '/' + n.ipa + '/'), ' '] : []), n.clase]));
       if (n) n.acepciones.forEach(a => {
         glosa.append(linea('', [crear('b', 'es', a.significado, { lang: 'es' }), a.contexto ? '. ' + a.contexto : '']));
-        a.ejemplos.slice(0, 2).forEach(j => glosa.append(linea('ejemplo', [crear('span', '', j.ingles, { lang: 'en' }), crear('br'), crear('span', 'es', j.espanol, { lang: 'es' })])));
+        a.ejemplos.slice(0, 2).forEach(j => glosa.append(linea('ejemplo', [crear('span', '', j.ingles, { lang: LENGUA }), crear('br'), crear('span', 'es', j.espanol, { lang: 'es' })])));
       });
       else if (d.significado) glosa.append(linea('', [crear('b', 'es', d.significado, { lang: 'es' })]));
       if (n?.funcion) glosa.append(linea('', [T.fun + ': ' + n.funcion + '.']));
-      if (n?.sinonimos) glosa.append(linea('', [T.sin + ': ', crear('span', '', n.sinonimos, { lang: 'en' })]));
-      if (n?.antonimos) glosa.append(linea('', [T.ant + ': ', crear('span', '', n.antonimos, { lang: 'en' })]));
+      if (n?.sinonimos) glosa.append(linea('', [T.sin + ': ', crear('span', '', n.sinonimos, { lang: LENGUA })]));
+      if (n?.antonimos) glosa.append(linea('', [T.ant + ': ', crear('span', '', n.antonimos, { lang: LENGUA })]));
       if (n?.nota) glosa.append(linea('', [n.nota]));
       if (n?.ficha) glosa.append(linea('', [crear('a', '', T.ficha, { href: 'index.php?r=ficha&id=' + n.id })]));
       if (d.mio) glosa.append(selEstado(d));
@@ -144,8 +144,8 @@
         try {
           const d = await enviar('comprobar', { lectura: form.lectura.value, ejercicio: fs.dataset.ejercicio, respuesta: c.value }), [bien, mal, es] = JSON.parse(v.dataset.textos);
           v.className = 'veredicto ' + (d.correcta ? 'bien' : 'mal'); v.replaceChildren(crear('b', '', d.correcta ? bien : mal), ' ');
-          if (d.abierta) { v.append(d.explicacion); if (d.solucion) v.append(' ' + es + ' ', crear('span', '', d.solucion, { lang: 'en' })); d.explicacion = ''; }
-          else if (!d.correcta) v.append(es + ' ', crear('span', '', d.solucion.replace(/\.$/, ''), { lang: 'en' }), '. ');
+          if (d.abierta) { v.append(d.explicacion); if (d.solucion) v.append(' ' + es + ' ', crear('span', '', d.solucion, { lang: LENGUA })); d.explicacion = ''; }
+          else if (!d.correcta) v.append(es + ' ', crear('span', '', d.solucion.replace(/\.$/, ''), { lang: LENGUA }), '. ');
           v.append(d.explicacion); fs.classList.add('hecha');
           $$('input, textarea, button:not([data-voz])', fs).forEach(i => { if (i !== c) i.disabled = true; else if (i.type !== 'radio') i.readOnly = true; });
           b.hidden = true;

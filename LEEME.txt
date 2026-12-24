@@ -1,13 +1,23 @@
-APLICACIÓN DE INGLÉS, VERSIÓN 4.0.2 (ENTREGA 4)
+APLICACIÓN DE IDIOMAS, VERSIÓN 5.0.0 (INGLÉS E ITALIANO)
+
+Un solo programa para los dos cursos. Cada idioma va en su propio subdominio y con su propia base de datos.
+El mismo ZIP sirve para actualizar el inglés y para instalar el italiano.
 
 SI YA INSTALÓ UNA VERSIÓN ANTERIOR
 1. En phpMyAdmin, exporte la base como copia de seguridad.
 2. Suba este ZIP a la carpeta del subdominio y extráigalo encima, aceptando reemplazar los archivos.
 3. Abra la aplicación. La primera visita agrega lo nuevo y conserva cuentas, progreso y ediciones.
-   No necesita el instalador ni debe borrar config.php.
+   No necesita el instalador ni debe borrar config.php. El curso de inglés sigue siendo de inglés.
+
+AGREGAR EL ITALIANO
+1. Cree otro subdominio, por ejemplo italiano.sudominio.org, y otra base de datos vacía. Puede usar el mismo
+   usuario de MySQL si lo agrega también a la base nueva con TODOS LOS PRIVILEGIOS.
+2. Suba y extraiga este mismo ZIP en la carpeta del subdominio nuevo.
+3. Abra https://italiano.sudominio.org y, en «Idioma que se va a aprender», elija Italiano.
+   Las cuentas, el progreso y las copias de seguridad de cada curso son independientes.
 
 INSTALACIÓN NUEVA EN CPANEL
-1. Dominios: cree el subdominio ingles.sudominio.org. Anote la carpeta que le asigna cPanel.
+1. Dominios: cree el subdominio, por ejemplo ingles.sudominio.org. Anote la carpeta que le asigna cPanel.
 2. MultiPHP Manager: confirme que ese subdominio usa PHP 8.3.
 3. Bases de datos MySQL:
    a) Cree una base nueva, por ejemplo «ingles».
@@ -17,20 +27,20 @@ INSTALACIÓN NUEVA EN CPANEL
 4. Administrador de archivos: entre en la carpeta del subdominio, suba el ZIP y elija «Extraer».
    index.php debe quedar directamente en esa carpeta. En Configuración, active
    «Mostrar archivos ocultos» y confirme que se ve .htaccess. Después borre el ZIP.
-5. Abra https://ingles.sudominio.org. Aparece el instalador: escriba los datos de la base
-   y cree su cuenta de administrador. El instalador se desactiva al terminar.
+5. Abra https://ingles.sudominio.org. Aparece el instalador: elija el idioma, escriba los datos
+   de la base y cree su cuenta de administrador. El instalador se desactiva al terminar.
 6. Si el navegador no muestra la conexión segura, ejecute AutoSSL en «SSL/TLS Status» y espere unos minutos.
 
 COMPROBACIÓN
 [ ] Entro con mi usuario y veo una lectura recomendada.
 [ ] Hago la prueba de nivel (o elijo mi nivel en Más > Configuración).
 [ ] En una lectura, toco una palabra subrayada, veo su significado y la guardo.
-[ ] «Escuchar» suena en inglés en mi teléfono.
+[ ] «Escuchar» suena en el idioma del curso en mi teléfono.
 [ ] Respondo las preguntas y veo el resultado.
 [ ] La palabra guardada está en Diccionario.
 [ ] En Más > Personas creo la cuenta del niño (grupo Niños, con PIN) y entro con ella.
 [ ] En Repasar completo una sesión y veo la fecha del próximo repaso.
-[ ] En Más > Phrasal verbs abro una ficha y pulso «Aprender cinco nuevas».
+[ ] En Más > Phrasal verbs (o Verbos con partícula) abro una ficha y pulso «Aprender cinco nuevas».
 [ ] En Más > Mi progreso veo el tiempo de estudio y los aciertos.
 [ ] En Más > Sesión de estudio empiezo una sesión automática y completo sus pasos.
 [ ] En Más > Importar y exportar descargo el vocabulario y lo abro con Excel.
@@ -42,11 +52,12 @@ COMPROBACIÓN
 SI ALGO FALLA
 - Página en blanco o error 500: abra datos/registro.log en el Administrador de archivos y envíeme las últimas líneas.
 - «No se pudo conectar a la base de datos»: casi siempre falta el prefijo de la cuenta o el paso 3c.
-- No se oye la voz: el teléfono necesita una voz en inglés. En Android: Ajustes > Texto a voz.
+- No se oye la voz: el teléfono necesita una voz en el idioma del curso. En Android: Ajustes > Texto a voz.
   En iPhone: Ajustes > Accesibilidad > Contenido hablado > Voces.
 - Olvidó una clave: el administrador la cambia en Más > Personas.
 
 CARPETAS
+app/cursos          un archivo por idioma: reglas, enunciados y nombres propios de cada curso
 app/contenido       qué se aprende: textos, vocabulario, diccionario
 app/metodologia     cómo se aprende: preguntas, calificación, nivel. Cada archivo de ejercicios/ es una modalidad
 app/metodologia/modalidades   un archivo por cada ejercicio de repaso
@@ -57,6 +68,7 @@ vistas              pantallas; _dibujos.php contiene los dibujos infantiles
 idiomas             interfaz en inglés
 datos/practicas     ejercicios por categoría en texto simple
 datos/copias        copias de seguridad (no se publica)
+datos/cursos/it     todo el contenido de italiano, con la misma estructura que el de inglés
 datos/academico     diccionario académico, lecturas académicas y lista de palabras comunes
 recursos/pdf        lectores de PDF y Word que funcionan en el navegador
 datos/fichas        phrasal verbs y expresiones en texto simple

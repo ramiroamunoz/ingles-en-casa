@@ -1,0 +1,50 @@
+categoria: Falsos amigos con el español
+
+[lexica|seleccion|A1] "Burro" in italiano è:
+la mantequilla
+el burro
+el carro
+la mermelada
+> El burro se llama «asino».
+
+[lexica|seleccion|A1] "Salire" significa:
+subir
+salir
+saltar
+salar
+> Salir es «uscire».
+
+[lexica|seleccion|A2] "Guardare la televisione" significa:
+ver la televisión
+guardar el televisor
+apagar la televisión
+comprar un televisor
+> Guardar algo en su sitio es «mettere via» o «conservare».
+
+[lexica|seleccion|A2] "Un caffè largo"? No, si dice "un caffè lungo". "Largo" in italiano significa:
+ancho
+largo
+lento
+amargo
+> Largo es «lungo»; «largo» es ancho.
+
+[lexica|seleccion|B1] "Mi scusi, sono imbarazzata" significa:
+Disculpe, me da vergüenza.
+Disculpe, estoy embarazada.
+Disculpe, estoy cansada.
+Disculpe, estoy enferma.
+> Embarazada es «incinta».
+
+[lexica|seleccion|B1] "L'autobus si ferma qui" significa:
+El autobús para aquí.
+El autobús se firma aquí.
+El autobús se cierra aquí.
+El autobús termina de llenarse aquí.
+> Firmar es «firmare»; cerrar es «chiudere».
+
+[lexica|seleccion|B2] "È una persona squisita" significa:
+Es una persona encantadora.
+Es una persona exigente.
+Es una persona rara.
+Es una persona delicada de salud.
+> «Squisito» es delicioso, y aplicado a personas, encantador.

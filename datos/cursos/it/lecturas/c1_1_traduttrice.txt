@@ -1,0 +1,75 @@
+titulo: Una parola che non c'è
+nivel: C1
+tipo: ensayo
+tema: Lengua y cultura
+portada: libro_olvido
+== EN
+Ogni tanto qualcuno pubblica un elenco di parole "intraducibili": la saudade portoghese, il magone italiano, lo hygge danese. L'elenco piace perché lusinga tutti: chi possiede la parola si sente depositario di un segreto, chi non la possiede si illude di averlo appena scoperto.
+
+Chi traduce per mestiere tende a essere meno indulgente. Il magone, quel nodo alla gola che precede il pianto senza che il pianto arrivi, si può benissimo spiegare: l'ho appena fatto. Ciò che non si può fare è spiegarlo in una sola parola, nel punto esatto della frase in cui serve, senza che il lettore inciampi. Il problema, insomma, non è di significato ma di spazio.
+
+Da qui nasce il compromesso quotidiano della traduzione. Si toglie un'allusione in una riga e la si restituisce tre righe dopo; si sacrifica un gioco di parole e se ne inventa un altro, là dove la lingua d'arrivo lo concede. Il lettore ingenuo parlerebbe di tradimento. Sarebbe forse più giusto parlare di contabilità: conta il saldo finale, non la singola voce.
+
+C'è però un residuo che nessun saldo compensa. Una parola non porta con sé soltanto ciò che indica, ma anche le bocche da cui l'abbiamo sentita. Per me magone ha la voce di mia zia che si volta verso la finestra; per voi, ormai, ha la voce di un saggio. Nessuna delle due è sbagliata, ma non sono la stessa parola.
+
+Forse l'intraducibile non sta fra una lingua e l'altra: sta fra una persona e l'altra, anche quando parlano la stessa lingua. Tradurre, allora, non sarebbe un'eccezione per specialisti, bensì quello che facciamo ogni volta che qualcuno ci dice "sto bene" e noi dobbiamo decidere se credergli.
+== ES
+De vez en cuando alguien publica una lista de palabras «intraducibles»: la saudade portuguesa, el magone italiano, el hygge danés. La lista gusta porque halaga a todos: quien posee la palabra se siente depositario de un secreto; quien no la posee se hace la ilusión de haberlo descubierto.
+
+Quien traduce por oficio suele ser menos indulgente. El magone, ese nudo en la garganta que precede al llanto sin que el llanto llegue, se puede explicar perfectamente: acabo de hacerlo. Lo que no se puede es explicarlo en una sola palabra, en el punto exacto de la frase en que hace falta, sin que el lector tropiece. El problema, en suma, no es de significado sino de espacio.
+
+De ahí nace el compromiso cotidiano de la traducción. Se quita una alusión en una línea y se la devuelve tres líneas después; se sacrifica un juego de palabras y se inventa otro allí donde la lengua de llegada lo permite. El lector ingenuo hablaría de traición. Quizá sería más justo hablar de contabilidad: cuenta el saldo final, no cada partida.
+
+Hay, sin embargo, un residuo que ningún saldo compensa. Una palabra no trae consigo solo lo que indica, sino también las bocas de las que la hemos oído. Para mí magone tiene la voz de mi tía que se vuelve hacia la ventana; para ustedes, a estas alturas, tiene la voz de un ensayo. Ninguna de las dos está equivocada, pero no son la misma palabra.
+
+Tal vez lo intraducible no esté entre una lengua y otra: está entre una persona y otra, incluso cuando hablan la misma lengua. Traducir, entonces, no sería una excepción para especialistas, sino lo que hacemos cada vez que alguien nos dice «estoy bien» y tenemos que decidir si le creemos.
+== GLOSARIO
+elenco=lista; parole=palabras; piace=gusta; lusinga=halaga; possiede=posee; segreto=secreto; appena=apenas, recién; mestiere=oficio; magone=nudo en la garganta; nodo=nudo; gola=garganta; pianto=llanto; spiegare=explicar; frase=frase; serve=hace falta; lettore=lector; significato=significado; spazio=espacio; compromesso=compromiso; quotidiano=cotidiano; riga=línea; righe=líneas; restituisce=devuelve; gioco=juego; tradimento=traición; giusto=justo; saldo=saldo; residuo=residuo; bocche=bocas; zia=tía; finestra=ventana; saggio=ensayo; sbagliata=equivocada; stessa=misma; credergli=creerle; lingua=lengua; tradurre=traducir; arrivo=llegada; conta=cuenta; finale=final
+== VOCABULARIO
+illudersi | ilˈludersi | verbo | C1 | si illude, mi illudo, illuso, illuderti, si illudono | hacerse ilusiones | Non illuderti: non chiamerà. = No te hagas ilusiones: no va a llamar. | | | «Illuso» es quien se engaña a sí mismo.
+inciampare | intʃamˈpare | verbo | B2 | inciampi, inciampa, inciampato | tropezar | È inciampato sul gradino. = Tropezó con el escalón.
+insomma | inˈsomma | conector | B2 | | en suma, en fin | Insomma, non viene nessuno. = En fin, no viene nadie. | in definitiva | | En la conversación, «Insomma...» como respuesta significa «más o menos».
+depositario | depoziˈtarjo | sustantivo masculino | C1 | depositaria, depositari | depositario | È il depositario dei segreti di famiglia. = Es el depositario de los secretos de la familia.
+voce | ˈvotʃe | sustantivo femenino | A2 | voci | voz; partida (de una cuenta) | Ha una bella voce. = Tiene una linda voz. | | | En contabilidad, «una voce di spesa» es una partida de gasto. El texto juega con los dos sentidos.
+ormai | orˈmai | adverbio | B2 | | ya, a estas alturas | Ormai è tardi. = Ya es tarde. | | | A diferencia de «già», sugiere que no hay vuelta atrás.
+bensì | benˈsi | conector | C1 | | sino | Non è un errore, bensì una scelta. = No es un error, sino una elección. | ma | | Solo aparece después de una negación.
+portare con sé | porˈtare kon ˈse | verbo con partícula | B2 | porta con sé, portava con sé, porto con me, porta sempre con sé | llevar o traer consigo | Porta sempre con sé un quaderno. = Siempre lleva consigo un cuaderno.
+== PREGUNTAS
+[literal|seleccion] Secondo l'autrice, qual è il vero problema delle parole "intraducibili"?
+Lo spazio: non si possono spiegare in una sola parola al punto giusto.
+Non hanno un significato preciso.
+I traduttori non le conoscono.
+Appartengono a lingue antiche.
+> «Il problema, insomma, non è di significato ma di spazio».
+
+[interpretativa|seleccion] Perché la traduzione è paragonata alla contabilità?
+Si perde qualcosa in un punto e lo si recupera in un altro.
+I traduttori guadagnano poco.
+Bisogna contare le parole.
+I numeri si traducono facilmente.
+> Lo que importa es el saldo, no cada partida por separado.
+
+[inferencial|seleccion] Che cosa rappresenta la zia?
+Il ricordo personale che ogni parola porta con sé
+Un'esperta di lingue
+L'origine storica della parola
+Un errore di traduzione
+> Es la «bocca» de la que la autora oyó la palabra.
+
+[critica|seleccion] Quale tesi propone il finale?
+Tradurre è ciò che facciamo ogni volta che cerchiamo di capire qualcuno.
+Solo gli specialisti dovrebbero tradurre.
+Le lingue sono tutte uguali.
+È inutile parlare dei sentimenti.
+> El ejemplo de «sto bene» lleva la idea a la vida diaria.
+
+[lexica|completar] Non è un'eccezione, ___ una regola.
+bensì
+> «Bensì» corrige lo negado, igual que «sino».
+
+[contextual|seleccion] "Ormai" nella frase "per voi, ormai, ha la voce di un saggio" indica che:
+la situazione non si può più cambiare
+la cosa succederà presto
+il fatto è incerto
+l'autrice ha fretta
+> «Ormai» añade a «ya» la idea de que no hay vuelta atrás.

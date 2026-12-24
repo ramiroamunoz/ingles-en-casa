@@ -682,7 +682,7 @@ return [
     'Disciplina agregada.' => 'Discipline added.',
     'Configuración de la lectura académica' => 'Academic reading settings',
     '«%s» expresa esta relación entre las dos ideas.' => '“%s” expresses this relationship between the two ideas.',
-    'La pasiva es «%s»: una forma de «be» más un participio.' => 'The passive is “%s”: a form of “be” plus a participle.',
+    'La pasiva es «%s»: una forma de «%s» más un participio.' => 'The passive is “%s”: a form of “%s” plus a participle.',
     '«%s» evita presentar la idea como segura.' => '“%s” avoids presenting the idea as certain.',
     'El texto usa «%s».' => 'The text uses “%s”.',
     'Busque primero el sujeto y el verbo.' => 'Look for the subject and the verb first.',
@@ -860,4 +860,13 @@ return [
     'Tamaño de la letra' => 'Text size',
     'Letra más pequeña' => 'Smaller text',
     'Letra más grande' => 'Larger text',
+    // Cursos de otros idiomas
+    'La copia es de otro curso de idiomas y no se puede restaurar aquí.' => 'This backup belongs to another language course and cannot be restored here.',
+    'Italia' => 'Italy',
+    'Suiza italiana' => 'Italian-speaking Switzerland',
+    'Con objeto' => 'With an object',
+    'Pronominal' => 'Pronominal',
+    'El objeto va después de la partícula o en medio (mettere giù il telefono, mettere il telefono giù). El pronombre se une al infinitivo o va antes del verbo: metterlo giù, lo metto giù.' => 'The object goes after the particle or in the middle (mettere giù il telefono, mettere il telefono giù). A pronoun joins the infinitive or goes before the verb: metterlo giù, lo metto giù.',
+    'Los pronombres (ci, ne, la, se) forman parte del verbo y cambian su significado: me ne vado, ce la faccio.' => 'The pronouns (ci, ne, la, se) are part of the verb and change its meaning: me ne vado, ce la faccio.',
+    'Falsos amigos con el español' => 'False friends with Spanish',
 ];

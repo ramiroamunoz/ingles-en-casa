@@ -1,0 +1,43 @@
+categoria: Collocations
+
+[lexica|seleccion|A1] La mattina ___ colazione alle sette.
+faccio
+prendo
+ho
+do
+> En italiano el desayuno se «hace»: fare colazione.
+
+[lexica|seleccion|A2] Posso ___ una domanda?
+fare
+chiedere
+dire
+prendere
+> Se dice «fare una domanda». «Chiedere» ya significa preguntar o pedir.
+
+[lexica|seleccion|A2] ___ caldo: puoi aprire la finestra?
+Ho
+Sono
+Faccio
+Sto
+> Como en español, el calor se «tiene»: ho caldo, ho freddo, ho sonno.
+
+[lexica|seleccion|B1] Dobbiamo ___ una decisione.
+prendere
+fare
+dare
+tenere
+> Prendere una decisione, como «tomar» una decisión.
+
+[lexica|seleccion|B1] Il professore mi ha ___ un consiglio.
+dato
+fatto
+detto
+preso
+> Dare un consiglio.
+
+[lexica|seleccion|B2] La legge entra in ___ domani.
+vigore
+azione
+forza
+corso
+> Entrare in vigore es la combinación fija para leyes y normas.

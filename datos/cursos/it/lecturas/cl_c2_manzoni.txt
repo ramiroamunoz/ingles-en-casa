@@ -1,0 +1,74 @@
+titulo: Addio, monti
+nivel: C2
+tipo: relato
+tema: Literatura clásica
+origen: clasico
+portada: cabana
+autor: Alessandro Manzoni
+referencia: Manzoni, A. (1905). I promessi sposi (cap. VIII, fragmento). Ulrico Hoepli. Texto definitivo del autor, de 1840-1842. Edición digital: Project Gutenberg, libro 45334
+licencia: Dominio público. Traducción al español propia de esta aplicación
+== EN
+Addio, monti sorgenti dall'acque, ed elevati al cielo; cime inuguali, note a chi è cresciuto tra voi, e impresse nella sua mente, non meno che lo sia l'aspetto de' suoi più familiari; torrenti, de' quali distingue lo scroscio, come il suono delle voci domestiche; ville sparse e biancheggianti sul pendio, come branchi di pecore pascenti; addio!
+
+Quanto è tristo il passo di chi, cresciuto tra voi, se ne allontana! Alla fantasia di quello stesso che se ne parte volontariamente, tratto dalla speranza di fare altrove fortuna, si disabbelliscono, in quel momento, i sogni della ricchezza; egli si maraviglia d'essersi potuto risolvere, e tornerebbe allora indietro, se non pensasse che, un giorno, tornerà dovizioso.
+
+Quanto più s'avanza nel piano, il suo occhio si ritira, disgustato e stanco, da quell'ampiezza uniforme; l'aria gli par gravosa e morta; s'inoltra mesto e disattento nelle città tumultuose; le case aggiunte a case, le strade che sboccano nelle strade, pare che gli levino il respiro; e davanti agli edifizi ammirati dallo straniero, pensa, con desiderio inquieto, al campicello del suo paese, alla casuccia a cui ha già messi gli occhi addosso, da gran tempo, e che comprerà, tornando ricco a' suoi monti.
+== ES
+Adiós, montes que surgen de las aguas y se elevan al cielo; cimas desiguales, conocidas para quien creció entre ustedes, e impresas en su mente no menos que el rostro de sus más allegados; torrentes, cuyo rumor distingue como el sonido de las voces de la casa; villas dispersas que blanquean en la ladera como rebaños de ovejas que pacen; ¡adiós!
+
+¡Qué triste es el paso de quien, crecido entre ustedes, se aleja! En la fantasía de aquel mismo que se marcha por su voluntad, llevado por la esperanza de hacer fortuna en otra parte, pierden su belleza, en ese momento, los sueños de la riqueza; se asombra de haber podido decidirse, y entonces volvería atrás, si no pensara que un día regresará adinerado.
+
+Cuanto más avanza en la llanura, más se retrae su mirada, disgustada y cansada, de aquella amplitud uniforme; el aire le parece pesado y muerto; se adentra triste y distraído en las ciudades tumultuosas; las casas junto a las casas, las calles que desembocan en las calles, parece que le quitan la respiración; y ante los edificios que admira el extranjero piensa, con deseo inquieto, en el campito de su pueblo, en la casita a la que ya le ha echado el ojo desde hace mucho, y que comprará cuando vuelva rico a sus montes.
+== GLOSARIO
+addio=adiós; monti=montes; acque=aguas; cielo=cielo; cime=cimas; cresciuto=crecido; voi=ustedes; mente=mente; aspetto=rostro, aspecto; familiari=allegados; torrenti=torrentes; suono=sonido; voci=voces; ville=villas; branchi=rebaños; pecore=ovejas; passo=paso; speranza=esperanza; altrove=en otra parte; fortuna=fortuna; sogni=sueños; ricchezza=riqueza; indietro=atrás; pensasse=pensara; giorno=día; tornerà=volverá; piano=llanura; occhio=ojo, mirada; stanco=cansado; aria=aire; morta=muerta; mesto=triste; città=ciudades; case=casas; strade=calles; pare=parece; levino=quiten; respiro=respiración; davanti=ante; straniero=extranjero; pensa=piensa; paese=pueblo; comprerà=comprará; ricco=rico; desiderio=deseo; campicello=campito; casuccia=casita
+== VOCABULARIO
+sorgere | ˈsordʒere | verbo | C1 | sorgenti, sorge, sorto | surgir, alzarse; salir (el sol) | Il sole sorge a est. = El sol sale por el este. | | tramontare | Aquí «sorgenti» es participio presente: «que surgen».
+scroscio | ˈskrɔʃʃo | sustantivo masculino | C1 | scrosci | estruendo de agua, aguacero | Si sentiva lo scroscio della cascata. = Se oía el estruendo de la cascada. | | | «Uno scroscio di applausi» es una salva de aplausos.
+pendio | penˈdio | sustantivo masculino | C1 | pendii | ladera, pendiente | La casa è sul pendio. = La casa está en la ladera.
+disabbellirsi | dizabbelˈlirsi | verbo | C2 | si disabbelliscono, disabbellire, si disabbellivano | perder la belleza (literario) | I sogni si disabbellivano. = Los sueños perdían su belleza. | | abbellirsi
+risolversi | riˈzɔlversi | verbo | C1 | essersi potuto risolvere, si risolse, risolvere | decidirse | Si risolse a partire. = Se decidió a partir. | decidersi | esitare
+dovizioso | dovitˈtsjozo | adjetivo | C2 | doviziosa, doviziosi | adinerado (literario) | Era un mercante dovizioso. = Era un mercader adinerado. | ricco | povero
+gravoso | ɡraˈvozo | adjetivo | C1 | gravosa, gravosi | pesado, oneroso | È un impegno gravoso. = Es un compromiso pesado. | pesante | leggero
+mettere gli occhi addosso | ˈmettere ʎi ˈɔkki adˈdɔsso | expresión | C1 | messi gli occhi addosso, ha messo gli occhi addosso | echarle el ojo a | Ha messo gli occhi addosso a quella casa. = Le echó el ojo a esa casa.
+== PREGUNTAS
+[literal|seleccion] A chi sono rivolte le parole del brano?
+Ai monti e ai luoghi dell'infanzia
+A un amico lontano
+A uno straniero
+Agli abitanti della città
+> El narrador habla a los montes: «cresciuto tra voi».
+
+[literal|seleccion] Che cosa pensa chi parte volontariamente?
+Che un giorno tornerà ricco.
+Che non tornerà mai.
+Che la città è più bella.
+Che i monti cambieranno.
+> «Tornerebbe allora indietro, se non pensasse che, un giorno, tornerà dovizioso».
+
+[inferencial|seleccion] Come appare la città a chi viene dai monti?
+Opprimente
+Accogliente
+Silenziosa
+Familiare
+> El aire pesa y las calles «gli levino il respiro».
+
+[interpretativa|seleccion] A che cosa sono paragonate le ville sul pendio?
+A branchi di pecore
+A cime innevate
+A torrenti
+A voci
+> «Come branchi di pecore pascenti».
+
+[interpretativa|seleccion] Quale contrasto organizza il brano?
+Quello tra i monti amati e la pianura estranea
+Quello tra ricchi e poveri
+Quello tra giovani e vecchi
+Quello tra giorno e notte
+> La primera parte nombra lo conocido; la segunda, la amplitud uniforme de la llanura.
+
+[gramatical|seleccion] "Quanto più s'avanza..., il suo occhio si ritira": la struttura esprime:
+due fatti che crescono insieme
+una causa e la sua negazione
+un ordine
+un'ipotesi irreale
+> Es una comparación proporcional: cuanto más avanza, más se retira la mirada.

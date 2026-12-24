@@ -1,0 +1,43 @@
+categoria: Vocabulario profesional
+
+[contextual|seleccion|B1] Come si apre un'e-mail formale?
+Gentile dottoressa Bianchi,
+Ciao Bianchi!
+Cara tutti,
+Ehi dottoressa,
+> «Gentile» + título + apellido es la fórmula cortés más habitual.
+
+[contextual|seleccion|B1] In allegato ___ il documento richiesto.
+trova
+metti
+c'hai
+vedi tu
+> «In allegato trova...» es la fórmula para anunciar un archivo adjunto. Se trata de usted (Lei).
+
+[contextual|seleccion|B2] Come si chiude un'e-mail formale?
+Cordiali saluti
+Baci e abbracci
+Ci vediamo
+Stammi bene
+> «Cordiali saluti» o «Distinti saluti», más formal.
+
+[lexica|seleccion|B2] "Rimandare la riunione" significa:
+spostarla a un'altra data
+annullarla per sempre
+cominciarla prima
+farla al telefono
+> «Rimandare» es aplazar; cancelar es «annullare».
+
+[lexica|seleccion|B2] Il "colloquio" si è svolto ieri. Di che cosa si parla?
+Di una selezione per un impiego
+Di una festa
+Di un esame medico
+Di una vendita
+> En el ámbito laboral, «colloquio» es la entrevista de trabajo.
+
+[contextual|seleccion|C1] Quale frase è un sollecito cortese?
+Le sarei grato se potesse rispondermi entro venerdì.
+Mi risponda subito.
+Perché non risponde mai?
+Aspetto, eh.
+> El condicional y el subjuntivo suavizan el pedido.

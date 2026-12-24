@@ -1,0 +1,118 @@
+titulo: Il naso di Pinocchio
+nivel: B1+
+tipo: relato
+tema: Literatura clásica
+origen: clasico
+portada: juguetes
+autor: Carlo Collodi
+referencia: Collodi, C. (1902). Le avventure di Pinocchio: Storia di un burattino (cap. XVII, fragmento). R. Bemporad & Figlio. Obra publicada por primera vez en 1883. Edición digital: Project Gutenberg, libro 52484
+licencia: Dominio público. Acentos modernizados (perché). Traducción al español propia de esta aplicación
+== EN
+— E ora le quattro monete dove le hai messe? — gli domandò la Fata.
+
+— Le ho perdute! — rispose Pinocchio; ma disse una bugia, perché invece le aveva in tasca.
+
+Appena detta la bugia il suo naso, che era già lungo, gli crebbe subito due dita di più.
+
+— E dove le hai perdute?
+
+— Nel bosco qui vicino.
+
+A questa seconda bugia, il naso seguitò a crescere.
+
+— Se le hai perdute nel bosco vicino — disse la Fata — le cercheremo e le ritroveremo: perché tutto quello che si perde nel vicino bosco, si ritrova sempre.
+
+— Ah! ora che mi rammento bene — replicò il burattino imbrogliandosi — le quattro monete non le ho perdute, ma senza avvedermene, le ho inghiottite mentre bevevo la vostra medicina.
+
+A questa terza bugia, il naso gli si allungò in un modo così straordinario, che il povero Pinocchio non poteva più girarsi da nessuna parte. Se si voltava di qui, batteva il naso nel letto o nei vetri della finestra, se si voltava di là, lo batteva nelle pareti o nella porta di camera, se alzava un po' di più il capo, correva il rischio di ficcarlo in un occhio alla Fata.
+
+E la Fata lo guardava e rideva.
+
+— Perché ridete? — gli domandò il burattino, tutto confuso e impensierito di quel suo naso che cresceva a occhiate.
+
+— Rido della bugia che hai detto.
+
+— Come mai sapete che ho detto una bugia?
+
+— Le bugie, ragazzo mio, si riconoscono subito, perché ve ne sono di due specie: vi sono le bugie che hanno le gambe corte, e le bugie che hanno il naso lungo: la tua per l'appunto è di quelle che hanno il naso lungo.
+
+Pinocchio, non sapendo più dove nascondersi per la vergogna, si provò a fuggire di camera, ma non gli riuscì. Il suo naso era cresciuto tanto, che non passava più dalla porta.
+== ES
+—Y ahora, ¿dónde pusiste las cuatro monedas? —le preguntó el Hada.
+
+—¡Las perdí! —respondió Pinocho; pero dijo una mentira, porque en realidad las tenía en el bolsillo.
+
+Apenas dicha la mentira, su nariz, que ya era larga, le creció enseguida dos dedos más.
+
+—¿Y dónde las perdiste?
+
+—En el bosque de aquí cerca.
+
+Con esta segunda mentira, la nariz siguió creciendo.
+
+—Si las perdiste en el bosque cercano —dijo el Hada—, las buscaremos y las encontraremos, porque todo lo que se pierde en ese bosque siempre se encuentra.
+
+—¡Ah! Ahora que me acuerdo bien —replicó el muñeco, enredándose—, las cuatro monedas no las perdí, sino que, sin darme cuenta, me las tragué mientras bebía su medicina.
+
+Con esta tercera mentira, la nariz se le alargó de un modo tan extraordinario que el pobre Pinocho ya no podía volverse hacia ningún lado. Si se volvía hacia aquí, golpeaba la nariz contra la cama o los vidrios de la ventana; si se volvía hacia allá, la golpeaba contra las paredes o la puerta del cuarto; si levantaba un poco más la cabeza, corría el riesgo de metérsela en un ojo al Hada.
+
+Y el Hada lo miraba y se reía.
+
+—¿Por qué se ríe? —le preguntó el muñeco, muy confundido y preocupado por aquella nariz suya que crecía a ojos vistas.
+
+—Me río de la mentira que dijiste.
+
+—¿Y cómo sabe que dije una mentira?
+
+—Las mentiras, hijo mío, se reconocen enseguida, porque las hay de dos especies: las que tienen las piernas cortas y las que tienen la nariz larga; la tuya es justamente de las que tienen la nariz larga.
+
+Pinocho, sin saber ya dónde esconderse de la vergüenza, intentó huir del cuarto, pero no lo logró. Su nariz había crecido tanto que ya no pasaba por la puerta.
+== GLOSARIO
+monete=monedas; messe=puesto; fata=hada; domandò=preguntó; perdute=perdidas; rispose=respondió; tasca=bolsillo; invece=en cambio, en realidad; naso=nariz; lungo=largo; subito=enseguida; dita=dedos; bosco=bosque; vicino=cercano, cerca; seconda=segunda; terza=tercera; cercheremo=buscaremos; ritroveremo=encontraremos; ritrova=vuelve a encontrarse; mi rammento=me acuerdo; replicò=replicó; inghiottite=tragado; mentre=mientras; bevevo=bebía; modo=modo; povero=pobre; girarsi=darse vuelta; batteva=golpeaba; letto=cama; vetri=vidrios; finestra=ventana; pareti=paredes; porta=puerta; camera=cuarto; capo=cabeza; rischio=riesgo; occhio=ojo; rideva=se reía; ridete=se ríe usted; confuso=confundido; gambe=piernas; corte=cortas; vergogna=vergüenza; fuggire=huir; ragazzo=muchacho
+== VOCABULARIO
+bugia | buˈdʒia | sustantivo femenino | A2 | bugie | mentira | Non dire bugie! = ¡No digas mentiras! | menzogna | verità
+seguitare a | seɡwiˈtare a | verbo | C1 | seguitò a, seguita a | seguir, continuar (literario) | Seguitò a camminare. = Siguió caminando. | continuare a | smettere di
+imbrogliarsi | imbroʎˈʎarsi | verbo | B2 | imbrogliandosi, si imbroglia, imbrogliare, si imbrogliava | enredarse, confundirse | Parlava in fretta e si imbrogliava. = Hablaba rápido y se enredaba. | confondersi | | «Imbrogliare» a otra persona es estafarla.
+allungarsi | alluŋˈɡarsi | verbo | B1 | si allungò, gli si allungò, si allunga, si allungano | alargarse | Le giornate si allungano. = Los días se alargan. | | accorciarsi
+voltarsi | volˈtarsi | verbo | B1 | si voltava, si volta, mi volto, si è voltata, si è voltato | volverse, darse vuelta | Si è voltata e mi ha salutato. = Se dio vuelta y me saludó. | girarsi
+riconoscere | rikoˈnoʃʃere | verbo | B1 | riconoscono, si riconoscono, riconosce, riconosciuto | reconocer | Non ti avevo riconosciuto! = ¡No te había reconocido!
+nascondersi | nasˈkondersi | verbo | B1 | nasconde, si nasconde, nascosto | esconderse | Il gatto si nasconde sotto il letto. = El gato se esconde debajo de la cama. | | mostrarsi
+== PREGUNTAS
+[literal|seleccion] Dove sono davvero le monete?
+Nella tasca di Pinocchio
+Nel bosco
+Nello stomaco di Pinocchio
+Nelle mani della Fata
+> «Disse una bugia, perché invece le aveva in tasca».
+
+[literal|seleccion] Quante bugie dice Pinocchio?
+Tre
+Una
+Due
+Quattro
+> Que las perdió, que fue en el bosque y que se las tragó.
+
+[inferencial|seleccion] Perché la Fata dice che nel bosco si ritrova sempre tutto?
+Per mettere alla prova Pinocchio.
+Perché ha già le monete.
+Perché vuole andare a passeggio.
+Perché non conosce il bosco.
+> Le quita la excusa y él tiene que inventar otra.
+
+[contextual|seleccion] "Le bugie che hanno le gambe corte" sono bugie che:
+si scoprono presto
+fanno ridere
+raccontano i bambini
+nessuno scopre mai
+> El refrán italiano «le bugie hanno le gambe corte» dice que la mentira no llega lejos.
+
+[lexica|completar] Pinocchio ha detto una ___.
+bugia
+> «Bugia» es la palabra corriente para mentira.
+
+[gramatical|seleccion] "Crebbe", "disse", "rispose" sono forme di:
+passato remoto
+imperfetto
+futuro semplice
+condizionale
+> Es el pasado típico de la narración literaria: crescere → crebbe, dire → disse, rispondere → rispose.

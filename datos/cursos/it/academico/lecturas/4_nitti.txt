@@ -1,0 +1,107 @@
+titulo: La trasformazione sociale
+nivel: C1+
+grupo: adultos
+tipo: academico
+doc: ensayo
+disciplina: Ciencias sociales
+escalon: especializado
+origen: clasico
+autor: Francesco Saverio Nitti
+referencia: Nitti, F. S. (1897). La trasformazione sociale. En La vita italiana durante la Rivoluzione francese e l'Impero: Conferenze tenute a Firenze nel 1896 (fragmentos). Fratelli Treves. Edición digital: Project Gutenberg, libro 43184
+licencia: Dominio público. Acentos modernizados; se unieron tres párrafos no consecutivos. Traducción al español propia de esta aplicación
+== EN
+La rivoluzione francese è contrassegnata da due grandi fatti: l'abolizione della feudalità e il sorgere della borghesia, come classe di governo. In Italia, tranne forse a Napoli e in Sicilia, la feudalità era se non morta, morente, e la borghesia già in parte padrona del potere politico. La rivoluzione, che ci venne di Francia, non dovette quindi urtarsi contro ostacoli tenaci, né spezzarli per vincere: ma precipitò un movimento, che già v'era e trasfuse energie e speranze, che non erano forse ancor sorte.
+
+La feudalità, che ora ripugna alla nostra mente, e che noi quasi non comprendiamo come sia tanto lungamente potuta durare, non fu solo necessaria nelle sue origini, ma anche benefica. Essa sorse quando, a popolazione relativamente scarsa, corrispondevano grandi difficoltà di comunicazione e di trasporto e i vincoli erano rilassati e la sicurezza mancava.
+
+La Francia che al IX secolo, nel vigore della feudalità non ebbe più di 5 milioni di abitanti, e che ai tempi di Carlo Magno, malgrado la poetica iperbole della Chanson de Roland non ne avea forse una diecina, ne aveva già oltre ventiquattro alla vigilia della rivoluzione francese. E insieme alla popolazione erano cresciute le comunicazioni, si erano sviluppati i traffici: era quindi sorta dal commercio e dagli scambi una classe intermedia, cui buona parte di tutto il reddito nazionale affluiva.
+== ES
+La Revolución francesa está marcada por dos grandes hechos: la abolición del feudalismo y el surgimiento de la burguesía como clase de gobierno. En Italia, salvo quizá en Nápoles y en Sicilia, el feudalismo estaba, si no muerto, moribundo, y la burguesía ya era en parte dueña del poder político. La revolución, que nos vino de Francia, no tuvo que chocar, por lo tanto, contra obstáculos tenaces ni romperlos para vencer; pero precipitó un movimiento que ya existía e infundió energías y esperanzas que quizá todavía no habían nacido.
+
+El feudalismo, que ahora repugna a nuestra mente, y que casi no comprendemos cómo pudo durar tanto tiempo, no solo fue necesario en sus orígenes, sino también benéfico. Surgió cuando a una población relativamente escasa correspondían grandes dificultades de comunicación y de transporte, y los vínculos estaban relajados y faltaba la seguridad.
+
+Francia, que en el siglo IX, en el vigor del feudalismo, no tuvo más de 5 millones de habitantes, y que en tiempos de Carlomagno, pese a la poética hipérbole de la Chanson de Roland, quizá no tenía unos diez, tenía ya más de veinticuatro en vísperas de la Revolución francesa. Y junto con la población habían crecido las comunicaciones, se habían desarrollado los tráficos: había surgido, pues, del comercio y de los intercambios una clase intermedia, a la que afluía buena parte de toda la renta nacional.
+== GLOSARIO
+rivoluzione=revolución; fatti=hechos; feudalità=feudalismo; borghesia=burguesía; classe=clase; governo=gobierno; tranne=salvo; morta=muerta; morente=moribunda; già=ya; parte=parte; potere=poder; politico=político; venne=vino; dovette=tuvo que; contro=contra; ostacoli=obstáculos; tenaci=tenaces; vincere=vencer; movimento=movimiento; energie=energías; speranze=esperanzas; mente=mente; quasi=casi; durare=durar; origini=orígenes; benefica=benéfica; popolazione=población; scarsa=escasa; difficoltà=dificultades; trasporto=transporte; vincoli=vínculos; sicurezza=seguridad; mancava=faltaba; secolo=siglo; vigore=vigor; milioni=millones; abitanti=habitantes; tempi=tiempos; malgrado=pese a; oltre=más de; insieme=junto; cresciute=crecido; sviluppati=desarrollados; traffici=tráficos; commercio=comercio; scambi=intercambios; intermedia=intermedia; nazionale=nacional; forse=quizá; sorta=surgida
+== VOCABULARIO
+contrassegnare | kontrasseɲˈɲare | verbo | C1 | contrassegnata, contrassegnato, contrassegna | marcar, caracterizar | Il periodo è contrassegnato da crisi. = El período está marcado por crisis. | caratterizzare
+sorgere | ˈsordʒere | verbo | C1 | sorse, sorta, sorte, sorge | surgir | Da qui sorse un dubbio. = De ahí surgió una duda. | nascere
+padrone | paˈdrone | sustantivo | B1 | padrona, padroni | dueño, amo | Il padrone di casa. = El dueño de casa. | proprietario | | Falso amigo parcial: el «padrón» de habitantes es «l'anagrafe».
+trasfondere | trasˈfondere | verbo | C2 | trasfuse, trasfuso | infundir, transmitir (literario) | Gli trasfuse coraggio. = Le infundió valor. | infondere
+alla vigilia di | ˈalla viˈdʒilja di | expresión | B2 | alla vigilia della, alla vigilia del, alla vigilia delle | en vísperas de | Alla vigilia delle elezioni. = En vísperas de las elecciones.
+affluire | affluˈire | verbo | C1 | affluiva, affluisce, affluiscono | afluir | I turisti affluiscono in città. = Los turistas afluyen a la ciudad. | confluire | defluire
+== ORACIONES
+sujeto | la feudalità | «Feudalità» es femenino; en español, «el feudalismo».
+verbo | era
+inciso | se non morta, | «Se non» + adjetivo gradúa: «si no muerta, al menos...».
+complemento | morente,
+conector | e
+sujeto | la borghesia
+circunstancia | già in parte
+complemento | padrona del potere politico. | El verbo «era» se sobreentiende: no se repite.
+= El feudalismo estaba, si no muerto, moribundo, y la burguesía ya era en parte dueña del poder político.
+~ La feudalidad era se no muerta, muriente, y la burguesía ya en parte patrona del poder político.
+> «Se non» no introduce aquí una condición, sino una corrección de grado.
+
+circunstancia | E insieme alla popolazione | «Insieme a»: junto con.
+verbo | erano cresciute | Pluscuamperfecto con «essere»: habían crecido. No es pasiva.
+sujeto | le comunicazioni, | El sujeto va después del verbo.
+verbo | si erano sviluppati
+sujeto | i traffici: | «Traffici»: aquí, comercio y circulación de mercancías.
+= Y junto con la población habían crecido las comunicaciones, se habían desarrollado los tráficos.
+~ Y junto a la población eran crecidas las comunicaciones, se eran desarrollados los tráficos.
+> Los verbos como «crescere» y los pronominales forman el pasado con «essere»; en español, siempre con «haber».
+== PREGUNTAS
+[tesis|seleccion] Che effetto ebbe la rivoluzione in Italia, secondo Nitti?
+Accelerò un movimento che esisteva già.
+Creò la borghesia dal nulla.
+Non ebbe nessun effetto.
+Rafforzò la feudalità.
+> «Precipitò un movimento, che già v'era».
+
+[evidencia|seleccion] Quale di queste affermazioni è un giudizio dell'autore?
+La feudalità fu benefica nelle sue origini.
+La popolazione della Francia crebbe.
+La rivoluzione cominciò in Francia.
+Si svilupparono i traffici.
+> «Benefica» valora el hecho; las demás informan.
+
+[logica|seleccion] "Era quindi sorta dal commercio e dagli scambi una classe intermedia": "quindi" introduce:
+una conseguenza
+un esempio
+un contrasto
+una condizione
+> La nueva clase es el resultado del crecimiento descrito antes.
+
+[cautela|seleccion] "Tranne forse a Napoli e in Sicilia": quale parola attenua l'affermazione?
+forse
+tranne
+a Napoli
+in Sicilia
+> «Tranne» marca una excepción; «forse» la presenta como probable.
+
+[inferir|seleccion] "La feudalità era se non morta, morente" significa che la feudalità:
+stava per scomparire
+era più forte di prima
+era già scomparsa da secoli
+non era mai esistita
+> «Morente» es quien está muriendo.
+
+[critica|seleccion] Il testo è del 1897. Che cosa conviene fare con le cifre sulla popolazione medievale?
+Confrontarle con studi storici più recenti
+Citarle come dati definitivi
+Ignorare tutto il testo
+Cambiarle senza dirlo
+> Son estimaciones de su época: sirven para estudiar al autor, no como dato actual.
+
+[nominal|completar] Il sostantivo "abolizione" deriva dal verbo ___.
+abolire
+> abolire → abolizione.
+
+[parafrasis|redactar] Riformula in italiano moderno: "La rivoluzione precipitò un movimento, che già v'era." (da 6 a 20 parole)
+palabras: 6-20
+idea: rivoluzione
+idea: accelerò, accelerato, affrettò, spinto, spinse, rapido
+modelo: La rivoluzione accelerò un cambiamento che era già cominciato.
+fuente: La rivoluzione precipitò un movimento, che già v'era.
+> «Precipitare» significa aquí acelerar; «v'era» es «c'era».

@@ -1,0 +1,113 @@
+titulo: Com'è fatto un articolo scientifico
+nivel: B1
+grupo: adolescentes
+tipo: academico
+doc: capitulo
+disciplina: Métodos de investigación
+escalon: introductorio
+origen: propio
+referencia: Texto didáctico propio de esta aplicación
+licencia: Texto propio
+== EN
+La maggior parte degli articoli scientifici segue lo stesso schema, e conoscere questo schema rende la lettura molto più facile. Prima vengono il titolo e il riassunto. Il riassunto presenta tutto lo studio in poche righe: dice che cosa volevano sapere gli autori, che cosa hanno fatto e che cosa hanno trovato.
+
+L'introduzione spiega il problema. Descrive ciò che si sa già e segnala ciò che manca ancora. Alla fine dell'introduzione gli autori presentano di solito la loro domanda di ricerca o la loro ipotesi. Un'ipotesi è una risposta che non è stata ancora verificata.
+
+La sezione dei metodi racconta come è stato svolto lo studio: chi ha partecipato, come sono stati raccolti i dati e come sono stati analizzati. Questa parte può sembrare noiosa; tuttavia, è proprio qui che i lettori attenti decidono se i risultati sono affidabili.
+
+La sezione dei risultati riporta i dati, spesso con tabelle e figure, ma non li spiega. La spiegazione spetta alla discussione. Lì gli autori interpretano ciò che hanno trovato, lo confrontano con studi precedenti e riconoscono i limiti del loro lavoro. Per questo motivo cambia anche il linguaggio: i risultati dicono che due gruppi sono diversi, mentre la discussione suggerisce perché.
+
+Non è necessario leggere queste parti in ordine. Molti lettori esperti cominciano dal riassunto, passano alla discussione e tornano ai metodi soltanto se l'articolo sembra utile. In sintesi, leggere una ricerca non è una corsa dalla prima riga all'ultima. È una ricerca di risposte.
+== ES
+La mayoría de los artículos científicos sigue el mismo esquema, y conocerlo hace que la lectura sea mucho más fácil. Primero vienen el título y el resumen. El resumen presenta todo el estudio en pocas líneas: dice qué querían saber los autores, qué hicieron y qué encontraron.
+
+La introducción explica el problema. Describe lo que ya se sabe y señala lo que todavía falta. Al final de la introducción, los autores suelen presentar su pregunta de investigación o su hipótesis. Una hipótesis es una respuesta que todavía no se ha comprobado.
+
+La sección de métodos cuenta cómo se realizó el estudio: quiénes participaron, cómo se recogieron los datos y cómo se analizaron. Esta parte puede parecer aburrida; sin embargo, es justamente aquí donde los lectores atentos deciden si los resultados son fiables.
+
+La sección de resultados informa de los datos, a menudo con tablas y figuras, pero no los explica. La explicación corresponde a la discusión. Allí los autores interpretan lo que encontraron, lo comparan con estudios anteriores y reconocen las limitaciones de su trabajo. Por eso cambia también el lenguaje: los resultados dicen que dos grupos son distintos, mientras que la discusión sugiere por qué.
+
+No hace falta leer estas partes en orden. Muchos lectores con experiencia empiezan por el resumen, pasan a la discusión y vuelven a los métodos solo si el artículo parece útil. En síntesis, leer una investigación no es una carrera de la primera línea a la última. Es una búsqueda de respuestas.
+== GLOSARIO
+maggior parte=mayoría; articoli=artículos; schema=esquema; stesso=mismo; rende=hace, vuelve; lettura=lectura; facile=fácil; titolo=título; riassunto=resumen; righe=líneas; sapere=saber; autori=autores; trovato=encontrado; spiega=explica; descrive=describe; ciò=lo, aquello; già=ya; segnala=señala; manca=falta; ancora=todavía; domanda=pregunta; risposta=respuesta; metodi=métodos; svolto=realizado; partecipato=participado; raccolti=recogidos; analizzati=analizados; noiosa=aburrida; lettori=lectores; affidabili=fiables; tabelle=tablas; figure=figuras; spetta=corresponde; interpretano=interpretan; confrontano=comparan; riconoscono=reconocen; lavoro=trabajo; linguaggio=lenguaje; diversi=distintos; mentre=mientras que; ordine=orden; esperti=con experiencia; utile=útil; corsa=carrera; risposte=respuestas; soltanto=solo
+== ORACIONES
+sujeto | gli autori | Aquí el circunstancial va antes y el sujeto después, como en español.
+verbo | interpretano
+objeto | ciò che hanno trovato, | «Ciò che» equivale a «lo que».
+objeto | lo | Pronombre que retoma «ciò che hanno trovato»; va antes del verbo conjugado.
+verbo | confrontano
+complemento | con studi precedenti
+conector | e
+verbo | riconoscono
+objeto | i limiti del loro lavoro. | «Loro» es el único posesivo que no cambia de forma, pero lleva artículo.
+= Los autores interpretan lo que encontraron, lo comparan con estudios anteriores y reconocen las limitaciones de su trabajo.
+~ Los autores interpretan eso que han encontrado, lo confrontan con estudios precedentes y reconocen los límites del su trabajo.
+> «Confrontare» es comparar, no enfrentar. Y el posesivo italiano pide artículo: «il loro lavoro».
+
+circunstancia | Per questo motivo | Conector causal: remite a la idea anterior.
+verbo | cambia | El verbo va antes del sujeto porque lo nuevo es «il linguaggio».
+sujeto | anche il linguaggio:
+sujeto | i risultati
+verbo | dicono
+subordinada | che due gruppi sono diversi,
+conector | mentre | Contrapone: «mientras que».
+sujeto | la discussione
+verbo | suggerisce | Verbo de cautela: propone sin afirmar.
+objeto | perché. | Resume una cláusula entera: por qué son distintos.
+= Por eso cambia también el lenguaje: los resultados dicen que dos grupos son distintos, mientras que la discusión sugiere por qué.
+~ Por este motivo cambia también el lenguaje: los resultados dicen que dos grupos son diversos, mientras la discusión sugiere porque.
+> «Perché» significa «porque» y también «por qué»: aquí es interrogativo. «Diversi», detrás de «sono», es «distintos».
+== PREGUNTAS
+[tesis|seleccion] Qual è l'idea principale del testo?
+Conoscere la struttura di un articolo ne facilita la lettura.
+Ogni articolo si legge dalla prima riga all'ultima.
+I metodi sono la parte meno utile.
+Le tabelle spiegano i risultati.
+> La primera oración la anuncia y el último párrafo la aplica.
+
+[seccion|seleccion] Dove si cerca il numero dei partecipanti?
+Nella sezione dei metodi
+Nella discussione
+Nel titolo
+Nell'ipotesi
+> Los métodos cuentan «chi ha partecipato».
+
+[seccion|seleccion] A che cosa serve la discussione?
+A interpretare i dati e a riconoscere i limiti
+A elencare i numeri
+A descrivere la raccolta dei dati
+A presentare il titolo
+> Interpretar, comparar y reconocer limitaciones son tareas de la discusión.
+
+[pasiva|completar] Completa con la forma passiva: "come sono ___ raccolti i dati".
+stati
+> Pasiva en «passato prossimo»: sono stati + participio, en concordancia con «i dati».
+>> Se usa la pasiva porque interesa el procedimiento, no quién lo hizo.
+
+[logica|seleccion] "Questa parte può sembrare noiosa; tuttavia, è proprio qui..." Che cosa fa "tuttavia"?
+Introduce un contrasto.
+Aggiunge un esempio.
+Indica una causa.
+Indica un momento.
+> «Tuttavia» es «sin embargo», nunca «todavía».
+
+[cautela|seleccion] Quale verbo mostra che gli autori non sono del tutto sicuri?
+suggerire
+riportare
+descrivere
+presentare
+> «Suggerire» propone una explicación sin darla por demostrada.
+
+[nominal|seleccion] "La spiegazione spetta alla discussione." Da quale verbo deriva "spiegazione"?
+spiegare
+spegnere
+spiare
+spiccare
+> spiegare → spiegazione. Convertir verbos en sustantivos es un rasgo del estilo académico.
+
+[resumen|redactar] Riassumi l'ultimo paragrafo in una frase (da 8 a 25 parole).
+palabras: 8-25
+idea: ordine, sequenza
+idea: leggere, lettura, lettore, lettori
+modelo: Non serve leggere un articolo in ordine: il lettore può cominciare dalle sezioni che rispondono alle sue domande.
+> Conserve la idea central y deje fuera los detalles.

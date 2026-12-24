@@ -1,0 +1,75 @@
+titulo: Il paese che cercava un fornaio
+nivel: B2
+tipo: articulo
+tema: Ciencias sociales
+portada: libro_pan
+== EN
+Quando l'ultimo forno di Valscura ha chiuso, nessuno ha protestato. Il fornaio aveva settantaquattro anni, i figli lavoravano in città e il paese, duecento abitanti d'inverno, sembrava rassegnato a comprare il pane confezionato nel supermercato a valle.
+
+Dopo qualche mese, però, ci si è resi conto che il problema non era il pane. Al forno la gente si incontrava: si veniva a sapere chi era malato, chi vendeva un trattore, chi aveva bisogno di un passaggio. Chiuso il forno, le notizie avevano smesso di circolare e con le notizie anche un certo modo di prendersi cura gli uni degli altri.
+
+Il Comune ha allora pubblicato un annuncio insolito: offriva una casa e il locale in affitto simbolico a chiunque fosse disposto a riaprire il forno per almeno cinque anni. Sono arrivate più di trecento candidature. Alcune, a dire il vero, sembravano scritte da chi sognava una vacanza più che un lavoro che comincia alle tre di notte.
+
+È stata scelta una coppia con due bambini. Il primo anno è stato duro: il forno perdeva soldi e qualcuno sosteneva che il pane di prima fosse migliore, benché nessuno lo comprasse più da tempo. Poi la coppia ha messo due tavolini davanti alla vetrina, e gli anziani sono tornati a sedersi.
+
+Sarebbe ingenuo concludere che basti un forno per salvare un paese. La scuola resta chiusa e l'autobus passa due volte al giorno. Eppure la vicenda suggerisce che i servizi non si misurano soltanto con il bilancio: a volte ciò che si perde quando chiudono non compare in nessuna colonna.
+== ES
+Cuando cerró la última panadería de Valscura, nadie protestó. El panadero tenía setenta y cuatro años, sus hijos trabajaban en la ciudad y el pueblo, doscientos habitantes en invierno, parecía resignado a comprar pan envasado en el supermercado del valle.
+
+Al cabo de unos meses, sin embargo, se dieron cuenta de que el problema no era el pan. En la panadería la gente se encontraba: uno se enteraba de quién estaba enfermo, quién vendía un tractor, quién necesitaba que lo llevaran a algún lado. Cerrada la panadería, las noticias habían dejado de circular y, con las noticias, también cierta manera de cuidarse unos a otros.
+
+El Ayuntamiento publicó entonces un anuncio insólito: ofrecía una casa y el local, con un alquiler simbólico, a cualquiera que estuviera dispuesto a reabrir la panadería durante al menos cinco años. Llegaron más de trescientas candidaturas. Algunas, a decir verdad, parecían escritas por quien soñaba con unas vacaciones más que con un trabajo que empieza a las tres de la madrugada.
+
+Eligieron a una pareja con dos niños. El primer año fue duro: la panadería perdía dinero y algunos sostenían que el pan de antes era mejor, aunque nadie lo comprara desde hacía tiempo. Después la pareja puso dos mesitas delante del escaparate, y los ancianos volvieron a sentarse.
+
+Sería ingenuo concluir que basta una panadería para salvar un pueblo. La escuela sigue cerrada y el autobús pasa dos veces al día. Y, sin embargo, la historia sugiere que los servicios no se miden solo con el balance: a veces, lo que se pierde cuando cierran no aparece en ninguna columna.
+== GLOSARIO
+forno=panadería, horno; paese=pueblo, país; ultimo=último; chiuso=cerrado; nessuno=nadie; figli=hijos; inverno=invierno; sembrava=parecía; confezionato=envasado; valle=valle; gente=gente; malato=enfermo; bisogno=necesidad; passaggio=viaje en auto ajeno; notizie=noticias; modo=manera; annuncio=anuncio; insolito=insólito; affitto=alquiler; chiunque=cualquiera; disposto=dispuesto; riaprire=reabrir; almeno=al menos; candidature=candidaturas; sognava=soñaba; vacanza=vacaciones; scelta=elegida; coppia=pareja; soldi=dinero; migliore=mejor; tavolini=mesitas; vetrina=escaparate; anziani=ancianos; ingenuo=ingenuo; basti=baste; scuola=escuela; resta=sigue; vicenda=historia, suceso; bilancio=balance; colonna=columna; allora=entonces; però=sin embargo
+== VOCABULARIO
+rendersi conto | ˈrendersi ˈkonto | expresión | B1 | ci si è resi conto, mi rendo conto, si rende conto, resi conto | darse cuenta | Mi rendo conto che è difficile. = Me doy cuenta de que es difícil. | accorgersi
+venire a sapere | veˈnire a saˈpere | verbo con partícula | B2 | si veniva a sapere, sono venuto a sapere, viene a sapere | enterarse de | Sono venuto a sapere che ti sposi. = Me enteré de que te casas. | scoprire
+prendersi cura di | ˈprendersi ˈkura di | expresión | B2 | si prende cura di, mi prendo cura di, prendersi cura, si prende cura della, si prende cura del | cuidar de | Si prende cura della nonna. = Cuida de su abuela. | occuparsi di | trascurare
+fornaio | forˈnajo | sustantivo masculino | A2 | fornai, fornaia | panadero | Il fornaio apre alle sei. = El panadero abre a las seis. | panettiere
+comune | koˈmune | sustantivo masculino | B1 | comuni | ayuntamiento, municipio | Devo andare in Comune per un certificato. = Tengo que ir al ayuntamiento por un certificado. | municipio
+benché | beŋˈke | conector | B2 | | aunque | Benché sia tardi, resto. = Aunque es tarde, me quedo. | sebbene, nonostante | | Siempre va con subjuntivo: benché sia, benché fosse.
+eppure | epˈpure | conector | B2 | | y sin embargo | È stanco, eppure continua. = Está cansado y, sin embargo, sigue. | tuttavia
+a dire il vero | a ˈdire il ˈvero | expresión | B2 | | a decir verdad | A dire il vero, non mi piace. = A decir verdad, no me gusta. | in realtà
+== PREGUNTAS
+[literal|seleccion] Che cosa offriva l'annuncio del Comune?
+Una casa e un locale a un affitto simbolico
+Uno stipendio per cinque anni
+Un forno nuovo in città
+Una vacanza gratuita
+> «Offriva una casa e il locale in affitto simbolico».
+
+[inferencial|seleccion] Perché il problema "non era il pane"?
+Con il forno si era perso un luogo d'incontro.
+Il pane del supermercato era migliore.
+Gli abitanti non mangiavano pane.
+Il fornaio voleva tornare.
+> Al cerrar, las noticias dejaron de circular.
+
+[interpretativa|seleccion] Che tono ha l'osservazione su chi "sognava una vacanza"?
+Ironico
+Tragico
+Entusiasta
+Tecnico
+> Contrasta el sueño con «un lavoro che comincia alle tre di notte».
+
+[critica|seleccion] Qual è la conclusione dell'autore?
+Un forno non salva un paese, ma il suo valore va oltre i conti.
+Un forno basta per salvare un paese.
+I servizi in perdita si devono chiudere.
+La gente dovrebbe trasferirsi in città.
+> El último párrafo matiza primero y concluye después con «eppure».
+
+[gramatical|completar] Sostenevano che il pane di prima ___ (essere) migliore.
+fosse
+> Con «sostenere» en pasado, el italiano cuidado usa el subjuntivo imperfecto.
+
+[lexica|seleccion] "Benché nessuno lo comprasse" si può sostituire con:
+sebbene nessuno lo comprasse
+perché nessuno lo comprava
+quindi nessuno lo comprava
+quando nessuno lo comprava
+> «Benché» y «sebbene» son concesivos y piden subjuntivo.

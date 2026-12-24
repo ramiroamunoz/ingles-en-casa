@@ -1,0 +1,71 @@
+titulo: Il pane di mia nonna
+nivel: B1
+tipo: relato
+tema: La familia
+portada: panaderia
+== EN
+Mia nonna faceva il pane ogni venerdì. Si alzava prima dell'alba, quando la casa era ancora fredda, e impastava in silenzio per non svegliarci. Noi però ci svegliavamo lo stesso, perché l'odore saliva le scale più in fretta di qualsiasi rumore.
+
+Non usava mai la bilancia. Se le chiedevamo la ricetta, rispondeva: "Quanta farina? Quanta ne vuole l'impasto." Ci sembrava una risposta da maga. Più tardi ho capito che era una risposta da cuoca: l'impasto si sente con le mani.
+
+Quando è morta, ho provato a rifare quel pane. Il primo era duro come un sasso, il secondo crudo, il terzo quasi buono. Mia madre l'ha assaggiato, ha chiuso gli occhi e ha detto: "Manca qualcosa." Non sapeva che cosa.
+
+L'ho scoperto l'inverno dopo, per caso. Avevo lasciato l'impasto a riposare tutta la notte perché ero troppo stanco per finire. La mattina l'odore ha svegliato i miei figli, che sono scesi in pigiama.
+
+Mancava il tempo. La nonna ce l'aveva detto tutti i venerdì, alzandosi al buio, ma noi avevamo ascoltato soltanto le parole.
+== ES
+Mi abuela hacía pan todos los viernes. Se levantaba antes del alba, cuando la casa todavía estaba fría, y amasaba en silencio para no despertarnos. Pero nosotros nos despertábamos igual, porque el olor subía las escaleras más rápido que cualquier ruido.
+
+Nunca usaba la balanza. Si le pedíamos la receta, respondía: «¿Cuánta harina? Toda la que pida la masa». Nos parecía una respuesta de maga. Más tarde comprendí que era una respuesta de cocinera: la masa se siente con las manos.
+
+Cuando murió, intenté volver a hacer aquel pan. El primero quedó duro como una piedra, el segundo crudo, el tercero casi bueno. Mi madre lo probó, cerró los ojos y dijo: «Falta algo». No sabía qué.
+
+Lo descubrí el invierno siguiente, por casualidad. Había dejado la masa reposando toda la noche porque estaba demasiado cansado para terminar. Por la mañana el olor despertó a mis hijos, que bajaron en pijama.
+
+Faltaba el tiempo. La abuela nos lo había dicho todos los viernes, al levantarse a oscuras, pero nosotros solo habíamos escuchado las palabras.
+== GLOSARIO
+nonna=abuela; pane=pan; venerdì=viernes; alba=alba; fredda=fría; silenzio=silencio; però=pero; odore=olor; scale=escaleras; rumore=ruido; ricetta=receta; farina=harina; risposta=respuesta; maga=maga; cuoca=cocinera; mani=manos; morta=muerta; duro=duro; sasso=piedra; crudo=crudo; quasi=casi; chiuso=cerrado; occhi=ojos; inverno=invierno; riposare=reposar; notte=noche; stanco=cansado; finire=terminar; figli=hijos; pigiama=pijama; buio=oscuridad; ascoltato=escuchado; soltanto=solo; parole=palabras; tempo=tiempo; mai=nunca
+== VOCABULARIO
+impastare | impasˈtare | verbo | B1 | impastava, impasta, impastato | amasar | Impasta la farina con l'acqua. = Amasa la harina con el agua.
+svegliare | zveʎˈʎare | verbo | A2 | svegliarci, svegliato, ci svegliavamo, sveglia, si sveglia | despertar | Il rumore mi ha svegliato. = El ruido me despertó. | | addormentare
+lo stesso | lo ˈstesso | expresión | B1 | | igual, de todos modos | Piove, ma esco lo stesso. = Llueve, pero salgo igual. | comunque
+bilancia | biˈlantʃa | sustantivo femenino | B1 | bilance | balanza | La bilancia non funziona. = La balanza no funciona.
+assaggiare | assadˈdʒare | verbo | B1 | assaggiato, assaggia, assaggio | probar (comida) | Assaggia questa salsa! = ¡Prueba esta salsa! | | | Con ropa se dice «provare».
+mancare | manˈkare | verbo | B1 | manca, mancava, mancano, mancato | faltar; hacer falta | Mancano due sedie. = Faltan dos sillas. | | | «Mi manchi» significa «te echo de menos», no «me faltas».
+scoprire | skoˈprire | verbo | B1 | scoperto, scopre, scopro, scoperta | descubrir | Ha scoperto la verità. = Descubrió la verdad. | trovare | nascondere
+per caso | per ˈkazo | expresión | B1 | | por casualidad | L'ho incontrato per caso. = Lo encontré por casualidad. | | apposta
+== PREGUNTAS
+[literal|seleccion] Perché i bambini si svegliavano?
+Per l'odore del pane.
+Per il freddo.
+Per il rumore della nonna.
+Per andare a scuola.
+> «L'odore saliva le scale più in fretta di qualsiasi rumore».
+
+[inferencial|seleccion] Che cosa vuol dire "Quanta ne vuole l'impasto"?
+La quantità dipende da come si sente l'impasto.
+La nonna non voleva dare la ricetta.
+Bisogna usare molta farina.
+La farina costa troppo.
+> El narrador lo explica: «l'impasto si sente con le mani».
+
+[literal|seleccion] Che cosa mancava al pane?
+Una notte di riposo per l'impasto
+Un po' di sale
+Una bilancia migliore
+Una farina speciale
+> «Mancava il tempo».
+
+[interpretativa|seleccion] "Avevamo ascoltato soltanto le parole": che cosa intende il narratore?
+La nonna insegnava con quello che faceva.
+La nonna parlava troppo.
+Nessuno capiva il dialetto.
+La ricetta era scritta male.
+> La lección estaba en el gesto de levantarse a oscuras, no en lo que decía.
+
+[gramatical|seleccion] "Mia nonna ___ il pane ogni venerdì."
+faceva
+ha fatto
+farà
+fece
+> Una costumbre del pasado se expresa con el «imperfetto».

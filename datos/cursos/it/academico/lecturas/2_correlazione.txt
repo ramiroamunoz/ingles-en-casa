@@ -1,0 +1,111 @@
+titulo: Correlazione non significa causa
+nivel: B2
+grupo: adultos
+tipo: academico
+doc: capitulo
+disciplina: Estadística
+escalon: intermedio
+origen: propio
+referencia: Texto didáctico propio de esta aplicación
+licencia: Texto propio
+== EN
+Nelle giornate in cui si vendono più gelati si registrano anche più annegamenti. Nessuno, tuttavia, proporrebbe di vietare il gelato per salvare vite umane. Il motivo è evidente: entrambi i fenomeni dipendono da un terzo fattore, il caldo, che porta la gente in gelateria e in acqua. In statistica questo fattore nascosto viene chiamato variabile confondente.
+
+L'esempio fa sorridere perché la risposta è nota in anticipo. Nella ricerca, invece, la terza variabile raramente si presenta da sola. Se un'indagine mostra che chi legge molto ha un reddito più alto, è forte la tentazione di concludere che la lettura renda ricchi. Potrebbe però essere vero il contrario, poiché chi guadagna di più dispone di più tempo e di più libri. Oppure entrambe le cose potrebbero dipendere dall'istruzione dei genitori.
+
+Per distinguere una causa da una semplice associazione, il metodo più solido è l'esperimento. I partecipanti vengono assegnati a caso a due gruppi, in modo che le altre differenze, comprese quelle che nessuno ha previsto, si distribuiscano in maniera simile. Se alla fine i gruppi differiscono, la spiegazione più probabile è il trattamento ricevuto.
+
+Non sempre, però, un esperimento è possibile. Non si può assegnare a caso la povertà, né il fumo. In questi casi i ricercatori raccolgono dati per molti anni, confrontano persone simili tra loro e verificano se il risultato si ripete in contesti diversi. Nessuno di questi passi è decisivo da solo; insieme, tuttavia, rendono meno credibili le spiegazioni alternative.
+
+La correlazione, dunque, non va disprezzata: spesso è il primo indizio. Va intesa come una domanda e non come una risposta.
+== ES
+En los días en que se venden más helados se registran también más ahogamientos. Nadie, sin embargo, propondría prohibir el helado para salvar vidas humanas. El motivo es evidente: ambos fenómenos dependen de un tercer factor, el calor, que lleva a la gente a la heladería y al agua. En estadística, a ese factor oculto se lo llama variable de confusión.
+
+El ejemplo hace sonreír porque la respuesta se conoce de antemano. En la investigación, en cambio, la tercera variable rara vez se presenta sola. Si una encuesta muestra que quienes leen mucho tienen un ingreso más alto, es fuerte la tentación de concluir que la lectura vuelve ricas a las personas. Pero podría ser cierto lo contrario, puesto que quien gana más dispone de más tiempo y de más libros. O bien ambas cosas podrían depender de la educación de los padres.
+
+Para distinguir una causa de una simple asociación, el método más sólido es el experimento. Los participantes se asignan al azar a dos grupos, de modo que las demás diferencias, incluidas las que nadie previó, se distribuyan de manera semejante. Si al final los grupos difieren, la explicación más probable es el tratamiento recibido.
+
+Pero no siempre es posible un experimento. No se puede asignar al azar la pobreza ni el tabaquismo. En esos casos, los investigadores recogen datos durante muchos años, comparan personas parecidas entre sí y comprueban si el resultado se repite en contextos distintos. Ninguno de estos pasos es decisivo por sí solo; juntos, sin embargo, hacen menos creíbles las explicaciones alternativas.
+
+La correlación, pues, no debe despreciarse: a menudo es el primer indicio. Debe entenderse como una pregunta y no como una respuesta.
+== GLOSARIO
+giornate=días; vendono=venden; gelati=helados; annegamenti=ahogamientos; nessuno=nadie, ninguno; vietare=prohibir; salvare=salvar; vite=vidas; motivo=motivo; entrambi=ambos; entrambe=ambas; fenomeni=fenómenos; terzo=tercer; fattore=factor; caldo=calor; gente=gente; nascosto=oculto; sorridere=sonreír; nota=conocida; raramente=rara vez; legge=lee; alto=alto; tentazione=tentación; contrario=contrario; guadagna=gana; tempo=tiempo; libri=libros; oppure=o bien; genitori=padres; distinguere=distinguir; semplice=simple; metodo=método; esperimento=experimento; gruppi=grupos; differenze=diferencias; simile=semejante; trattamento=tratamiento; ricevuto=recibido; povertà=pobreza; fumo=tabaquismo, humo; ricercatori=investigadores; ripete=repite; passi=pasos; insieme=juntos; credibili=creíbles; indizio=indicio; risposta=respuesta; istruzione=educación, instrucción
+== VOCABULARIO
+variabile confondente | vaˈrjabile konfonˈdɛnte | expresión | C1 | variabili confondenti | variable de confusión | L'età è una variabile confondente. = La edad es una variable de confusión.
+a caso | a ˈkazo | expresión | B2 | | al azar | Scegli una carta a caso. = Elige una carta al azar. | casualmente | apposta
+dispone di | disˈpone di | verbo con partícula | B2 | disporre di, dispongono di | disponer de, contar con | L'università dispone di due biblioteche. = La universidad dispone de dos bibliotecas.
+== ORACIONES
+circunstancia | Se un'indagine mostra che chi legge molto ha un reddito più alto, | Condición. Dentro, «chi legge molto» (quien lee mucho) es el sujeto de «ha».
+verbo | è
+complemento | forte | El adjetivo se adelanta para darle énfasis.
+sujeto | la tentazione di concludere
+subordinada | che la lettura renda ricchi. | «Renda» es subjuntivo: la conclusión se presenta como dudosa.
+= Si una encuesta muestra que quienes leen mucho tienen un ingreso más alto, es fuerte la tentación de concluir que la lectura vuelve ricas a las personas.
+~ Si una indagación muestra que quien lee mucho ha un rédito más alto, es fuerte la tentación de concluir que la lectura rinda ricos.
+> «Rendere» + adjetivo es «volver, hacer que alguien sea». «Avere» equivale aquí a «tener», no a «haber».
+
+sujeto | I partecipanti
+verbo | vengono assegnati | Pasiva con «venire»: destaca la acción, no el estado.
+circunstancia | a caso | «Al azar».
+complemento | a due gruppi,
+subordinada | in modo che le altre differenze, | Finalidad: «de modo que» + subjuntivo.
+inciso | comprese quelle che nessuno ha previsto,
+subordinada | si distribuiscano in maniera simile. | Continúa la cláusula iniciada con «in modo che».
+= Los participantes se asignan al azar a dos grupos, de modo que las demás diferencias, incluidas las que nadie previó, se distribuyan de manera semejante.
+~ Los participantes vienen asignados a caso a dos grupos, en modo que las otras diferencias, comprendidas aquellas que ninguno ha previsto, se distribuyan en manera símil.
+> «Venire» + participio es pasiva, no movimiento. En español lo natural es la pasiva con «se».
+== PREGUNTAS
+[tesis|seleccion] Qual è la tesi del testo?
+Una correlazione è un indizio, non una prova di causa.
+Le correlazioni sono sempre inutili.
+Solo gli esperimenti sono scienza.
+Leggere molto rende ricchi.
+> El cierre lo resume: «una domanda e non una risposta».
+
+[inferir|seleccion] In "la terza variabile raramente si presenta da sola", l'autore vuole dire che:
+di solito bisogna cercarla
+le variabili sono sempre tre
+nessuno la può scoprire
+è la più importante
+> En el ejemplo del helado se ve enseguida; en la investigación, no.
+
+[cautela|seleccion] "Potrebbe però essere vero il contrario." Perché si usa "potrebbe"?
+Per presentare una possibilità senza affermarla
+Per indicare un permesso
+Per parlare del passato
+Per dare un ordine
+> El condicional rebaja la certeza.
+
+[pasiva|seleccion] Quale frase contiene una forma passiva?
+I partecipanti vengono assegnati a caso a due gruppi.
+La gente va in gelateria.
+Il risultato si ripete in contesti diversi.
+Nessuno proporrebbe di vietare il gelato.
+> «Vengono assegnati»: venire + participio.
+>> «Venire» solo forma la pasiva en los tiempos simples. En los compuestos se usa «essere»: sono stati assegnati.
+
+[logica|seleccion] "...poiché chi guadagna di più dispone di più tempo": "poiché" introduce:
+una causa
+una conseguenza
+un esempio
+un contrasto
+> «Poiché» equivale a «puesto que».
+
+[evidencia|seleccion] Quale affermazione è un'interpretazione e non un dato?
+La lettura rende ricchi.
+Chi legge molto ha un reddito più alto.
+Si vendono più gelati.
+Si registrano più annegamenti.
+> Las otras tres informan de lo observado; la primera propone una causa.
+
+[nominal|completar] Il sostantivo "differenza" deriva dal verbo ___.
+differire
+> differire → differenza.
+
+[parafrasis|redactar] Riformula con parole tue: "La correlazione non va disprezzata: spesso è il primo indizio." (da 8 a 25 parole)
+palabras: 8-25
+idea: correlazione, associazione, relazione
+idea: inizio, partenza, indizio, segnale, utile
+modelo: Un'associazione tra due fatti è utile, perché spesso segnala da dove cominciare a cercare la causa.
+fuente: La correlazione non va disprezzata: spesso è il primo indizio.
+> Mantenga la cautela del original («spesso») y cambie la estructura.

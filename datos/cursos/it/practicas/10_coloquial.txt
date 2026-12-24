@@ -1,0 +1,43 @@
+categoria: Expresiones coloquiales
+
+[contextual|seleccion|A2] "Grazie mille!" "___"
+Figurati!
+Magari!
+Boh!
+Permesso!
+> «Figurati» es «no hay de qué», con personas de confianza.
+
+[contextual|seleccion|A2] "Dove sono le chiavi?" "Boh!" Chi risponde:
+non lo sa
+le ha trovate
+è arrabbiato
+le sta cercando
+> «Boh» es «ni idea».
+
+[contextual|seleccion|B1] "Vieni in vacanza con noi?" "Magari!" La persona:
+vorrebbe, ma non è sicura di poterlo fare
+non ne ha voglia
+ha già i biglietti
+non ha capito
+> Como respuesta, «magari» es «ojalá».
+
+[lexica|seleccion|B1] "Che figata!" si dice quando una cosa:
+piace molto
+fa paura
+è finita
+costa poco
+> Es muy informal: «¡qué genial!».
+
+[lexica|seleccion|B2] "Non è mica facile" significa:
+non è per niente facile
+è molto facile
+è quasi facile
+non si sa se è facile
+> «Mica» refuerza la negación.
+
+[lexica|seleccion|B2] "Sono al verde" significa:
+non ho soldi
+sono in campagna
+sono invidioso
+sono in forma
+> «Essere al verde» es estar sin un centavo.

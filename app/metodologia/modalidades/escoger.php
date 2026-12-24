@@ -10,7 +10,7 @@ return [
         return ['p' => (int) $w['id'], 'termino' => $w['termino'], 'opciones' => $ops, 'solucion' => $w['significado']];
     },
     'mostrar' => function (array $d) {
-        $h = '<p class="pista-en" lang="en">' . e($d['termino']) . ' ' . boton_voz($d['termino']) . '</p><p>' . te('¿Qué significa?') . '</p><div class="opciones">';
+        $h = '<p class="pista-en" lang="' . LENGUA . '">' . e($d['termino']) . ' ' . boton_voz($d['termino']) . '</p><p>' . te('¿Qué significa?') . '</p><div class="opciones">';
         foreach ($d['opciones'] as $i => $o) $h .= '<label class="opcion"><input type="radio" name="r" value="' . $i . '" required><span lang="es">' . e($o) . '</span></label>';
         return $h . '</div>';
     },

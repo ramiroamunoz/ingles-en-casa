@@ -1,0 +1,47 @@
+categoria: Tiempos verbales
+
+[gramatical|seleccion|A1] Mio padre ___ in banca.
+lavora
+lavoro
+lavori
+lavorano
+> Con «lui» o «lei», los verbos en -are terminan en -a.
+
+[gramatical|seleccion|A2] Ieri sera noi ___ al cinema.
+siamo andati
+abbiamo andato
+andiamo
+siamo andare
+> «Andare» forma el «passato prossimo» con «essere», y el participio concuerda con el sujeto.
+
+[gramatical|completar|A2] Ho ___ (leggere) il giornale stamattina.
+letto
+> El participio de «leggere» es irregular: letto.
+
+[gramatical|seleccion|B1] Da bambino ___ sempre in montagna.
+andavo
+sono andato
+andrò
+andai
+> Una costumbre del pasado se expresa con el «imperfetto».
+
+[gramatical|seleccion|B1] Mentre ___ la doccia, è suonato il telefono.
+facevo
+ho fatto
+farò
+fatto
+> La acción en curso va en «imperfetto»; la que interrumpe, en «passato prossimo».
+
+[gramatical|seleccion|B2] Quando sono arrivato, il treno ___.
+era già partito
+è già partito
+ha già partito
+parte già
+> Una acción anterior a otra pasada pide «trapassato prossimo»: era partito.
+
+[gramatical|seleccion|C1] Se ___ prima, avremmo trovato posto.
+fossimo arrivati
+saremmo arrivati
+siamo arrivati
+arriveremo
+> Condición irreal del pasado: se + congiuntivo trapassato, condizionale passato.
