@@ -1,7 +1,8 @@
 <?php
 // Constructor de sesiones: convierte unos ajustes en una lista de pasos, y sabe cuándo se cumplió cada uno.
 
-const CONTENIDOS_SESION = ['lectura' => 'Una lectura', 'repaso' => 'Repaso de mis palabras', 'phrasal' => 'Phrasal verbs nuevos', 'expresiones' => 'Expresiones nuevas', 'practica' => 'Ejercicios por categoría'];
+const CONTENIDOS_SESION = ['lectura' => 'Una lectura', 'repaso' => 'Repaso de mis palabras', 'phrasal' => 'Phrasal verbs nuevos', 'expresiones' => 'Expresiones nuevas', 'practica' => 'Ejercicios por categoría', 'academica' => 'Una lectura académica'];
+function contenidos_sesion(): array { return es_nino() ? array_intersect_key(CONTENIDOS_SESION, ['lectura' => 1, 'repaso' => 1]) : (academico_activo() ? CONTENIDOS_SESION : array_diff_key(CONTENIDOS_SESION, ['academica' => 1])); }
 /** Minutos que toma cada elemento; sirven para repartir la duración. */
 const MINUTOS = ['repaso' => .4, 'nueva' => .7, 'practica' => .5, 'pregunta' => .5, 'palabras_por_minuto' => 100];
 
@@ -16,7 +17,7 @@ function limpiar_ajustes(array $d): array {
     $n = fn($k, $min, $max) => max($min, min($max, is_scalar($d[$k] ?? null) && is_numeric($d[$k]) ? (int) $d[$k] : (int) $i[$k]));
     $l = fn($k, $ok) => array_values(array_filter(is_array($d[$k] ?? null) ? $d[$k] : [], fn($x) => is_scalar($x) && isset($ok[$x])));
     return ['duracion' => $n('duracion', 5, 120), 'nivel' => in_array($d['nivel'] ?? '', NIVELES, true) ? $d['nivel'] : $i['nivel'],
-        'contenidos' => $l('contenidos', es_nino() ? array_intersect_key(CONTENIDOS_SESION, ['lectura' => 1, 'repaso' => 1]) : CONTENIDOS_SESION),
+        'contenidos' => $l('contenidos', contenidos_sesion()),
         'extension' => in_array($d['extension'] ?? '', ['corta', 'media', 'libre'], true) ? $d['extension'] : $i['extension'],
         'ejercicios' => $n('ejercicios', 0, 50), 'nuevas' => $n('nuevas', 1, 20), 'proporcion' => $n('proporcion', 0, 100),
         'categorias' => $l('categorias', categorias_activas()), 'modalidades' => $l('modalidades', tipos_ejercicio())];
@@ -47,7 +48,11 @@ function armar_pasos(array $a): array {
         $pasos['lectura'] = ['tipo' => 'lectura', 'texto' => (int) $x['id'], 'titulo' => $x['titulo'], 'min' => max(1, (int) round($min))];
         $quedan -= $min;
     }
-    $resto = array_values(array_filter($cont, fn($k) => $k !== 'lectura'));
+    if (in_array('academica', $cont, true) && ($x = buscar_academicos()[0] ?? null)) {
+        $min = $x['palabras'] / 80 + config('acad_preguntas') * MINUTOS['pregunta'];
+        $pasos['academica'] = ['tipo' => 'lectura', 'texto' => (int) $x['id'], 'titulo' => $x['titulo'], 'min' => max(1, (int) round($min))]; $quedan -= $min;
+    }
+    $resto = array_values(array_filter($cont, fn($k) => !in_array($k, ['lectura', 'academica'], true)));
     $parte = $resto ? max(2, $quedan / count($resto)) : 0;
     foreach ($resto as $k) {
         if ($k === 'repaso') {
@@ -64,7 +69,7 @@ function armar_pasos(array $a): array {
         }
     }
     // Se empieza por recordar, después lo nuevo y la práctica, y se cierra leyendo.
-    return array_values(array_filter(array_map(fn($k) => $pasos[$k] ?? null, ['repaso', 'phrasal', 'expresiones', 'practica', 'lectura'])));
+    return array_values(array_filter(array_map(fn($k) => $pasos[$k] ?? null, ['repaso', 'phrasal', 'expresiones', 'practica', 'lectura', 'academica'])));
 }
 
 function lectura_para(array $a): ?array {

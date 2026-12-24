@@ -2,8 +2,9 @@
 // Textos, palabras y diccionario personal.
 
 function texto_visible(int $id): ?array {
-    $x = fila('SELECT x.*, t.nombre AS tema FROM textos x LEFT JOIN temas t ON t.id=x.tema_id WHERE x.id=? AND ' . mi_espacio('x'), [$id]);
+    $x = fila('SELECT x.*, t.nombre AS tema, d.nombre AS disciplina FROM textos x LEFT JOIN temas t ON t.id=x.tema_id LEFT JOIN disciplinas d ON d.id=x.disciplina_id WHERE x.id=? AND ' . mi_texto('x'), [$id]);
     if (!$x) return null;
+    if ($x['modulo'] === 'academico' && es_nino()) return null;
     if (puede_editar_contenido($x)) return $x;
     if ($x['estado'] !== 'publicado' || !in_array($x['grupo'], grupos_visibles(), true)) return null;
     return $x;
@@ -35,9 +36,9 @@ function entradas_de_texto(int $id): array {
 
 function formas(array $n): array { return array_unique(array_filter([mb_strtolower($n['termino']), ...array_map('mb_strtolower', json_decode($n['formas'], true) ?: [])])); }
 
-/** Convierte un párrafo en HTML con cada palabra consultable y las palabras clave resaltadas. */
-function pintar_parrafo(string $p, array $entradas): string {
-    $mapa = []; $corte = indice_nivel(rtrim(config('nivel_vocabulario'), '+'));
+/** Convierte un párrafo en HTML con cada palabra consultable y las palabras clave resaltadas. $marcas viene de detectar(). */
+function pintar_parrafo(string $p, array $entradas, array $marcas = [], ?int $corte = null): string {
+    $mapa = []; $corte ??= indice_nivel(rtrim(config('nivel_vocabulario'), '+'));
     foreach ($entradas as $n) foreach (formas($n) as $f) $mapa[str_replace('’', "'", $f)] ??= $n;
     uksort($mapa, fn($a, $b) => mb_strlen($b) <=> mb_strlen($a));
     $alt = implode('|', array_map(fn($f) => str_replace("'", "['’]", preg_quote($f, '~')), array_keys($mapa)));
@@ -50,10 +51,12 @@ function pintar_parrafo(string $p, array $entradas): string {
         $h .= e(substr($p, $pos, $o - $pos));
         $pos = $o + strlen($s);
         $n = ($x['clave'][1] ?? -1) >= 0 ? $mapa[str_replace('’', "'", mb_strtolower($s))] ?? null : null;
-        if ($n && indice_nivel($n['nivel']) >= $corte)
-            $h .= '<button type="button" class="clave ' . e($n['mi_estado'] ?? 'sin') . '" data-e="' . (int) $n['id'] . '">' . e($s) . '</button>';
-        elseif ($n) $h .= '<span class="w" data-e="' . (int) $n['id'] . '">' . e($s) . '</span>';
-        else $h .= '<span class="w">' . e($s) . '</span>';
+        $tm = []; foreach ($marcas as $k) if ($o < $k[0] + $k[1] && $o + strlen($s) > $k[0]) $tm[$k[2]] = 1;
+        $dm = $tm ? ' data-m="' . implode(' ', array_keys($tm)) . '"' : '';
+        if ($n && empty($n['oculta']) && indice_nivel($n['nivel']) >= $corte)
+            $h .= '<button type="button" class="clave ' . e($n['mi_estado'] ?? 'sin') . '" data-e="' . (int) $n['id'] . '"' . $dm . '>' . e($s) . '</button>';
+        elseif ($n) $h .= '<span class="w" data-e="' . (int) $n['id'] . '"' . $dm . '>' . e($s) . '</span>';
+        else $h .= '<span class="w"' . $dm . '>' . e($s) . '</span>';
     }
     return $h . e(substr($p, $pos));
 }
@@ -86,7 +89,7 @@ function guardar_en_diccionario(string $termino, string $significado, ?int $entr
 
 function interpretar_lectura(string $s): array {
     $s = str_replace("\r", '', $s);
-    $r = ['meta' => [], 'EN' => '', 'ES' => '', 'GLOSARIO' => '', 'DIBUJOS' => '', 'VOCABULARIO' => '', 'PREGUNTAS' => ''];
+    $r = ['meta' => [], 'EN' => '', 'ES' => '', 'GLOSARIO' => '', 'DIBUJOS' => '', 'VOCABULARIO' => '', 'PREGUNTAS' => '', 'ORACIONES' => '', 'BIBLIOGRAFIA' => ''];
     $partes = preg_split('/^== *([A-Z]+) *$/m', $s, -1, PREG_SPLIT_DELIM_CAPTURE);
     foreach (explode("\n", $partes[0]) as $l)
         if (preg_match('/^(\w+): *(.*)$/u', trim($l), $m)) $r['meta'][$m[1]] = trim($m[2]);
@@ -96,13 +99,13 @@ function interpretar_lectura(string $s): array {
 
 function interpretar_preguntas(string $s): array {
     $r = [];
-    foreach (preg_split('/\n\s*\n/', trim($s)) as $b) {
+    foreach (preg_split('/\n\s*\n/', trim($s), -1, PREG_SPLIT_NO_EMPTY) as $b) {
         $l = explode("\n", trim($b));
         if (!preg_match('/^\[(\w+)\|(\w+)(?:\|([ABC][12]))?\] *(.+)$/u', $l[0], $m)) throw new RuntimeException(t('Pregunta sin encabezado [habilidad|tipo]: %s', mb_substr($l[0], 0, 60)));
         array_shift($l);
         if (!isset(tipos_ejercicio()[$m[2]], HABILIDADES[$m[1]])) throw new RuntimeException(t('Habilidad o tipo de pregunta desconocido: %s', "$m[1]|$m[2]"));
         $exp = ''; $cuerpo = [];
-        foreach ($l as $x) { if (str_starts_with($x, '>')) $exp .= trim(substr($x, 1)); else $cuerpo[] = trim($x); }
+        foreach ($l as $x) { if (str_starts_with($x, '>>')) $exp .= "\n" . trim(substr($x, 2)); elseif (str_starts_with($x, '>')) $exp .= trim(substr($x, 1)); else $cuerpo[] = trim($x); }
         $d = (tipos_ejercicio()[$m[2]]['desde_texto'])(implode("\n", $cuerpo));
         if ($d === null) throw new RuntimeException("Pregunta mal escrita: $m[4]");
         $r[] = ['habilidad' => $m[1], 'tipo' => $m[2], 'enunciado' => $m[4], 'datos' => json_encode($d, JSON_UNESCAPED_UNICODE), 'explicacion' => $exp] + ($m[3] !== '' ? ['nivel' => $m[3]] : []);
@@ -136,12 +139,14 @@ function importar_lectura(string $s, ?int $espacio, string $estado = 'publicado'
     if (trim($r['ES']) !== '' && count(parrafos($r['EN'])) !== count(parrafos($r['ES']))) throw new RuntimeException(t('la traducción no tiene los mismos párrafos que el texto'));
     $tema = empty($m['tema']) ? null : (valor('SELECT id FROM temas WHERE nombre=? AND espacio_id <=> ?', [$m['tema'], $espacio])
         ?: insertar('temas', ['nombre' => $m['tema'], 'espacio_id' => $espacio]));
-    $id = insertar('textos', ['espacio_id' => $espacio, 'tema_id' => $tema, 'titulo' => $m['titulo'], 'nivel' => $m['nivel'],
+    $acad = !empty($m['doc']); $or = interpretar_oraciones($r['ORACIONES'], $r['EN']);
+    $id = insertar('textos', ['espacio_id' => $espacio, 'tema_id' => $tema, 'modulo' => $acad ? 'academico' : 'general', 'doc' => $m['doc'] ?? '', 'escalon' => $m['escalon'] ?? '', 'disciplina_id' => $acad ? disciplina_id($m['disciplina'] ?? '', $espacio) : null, 'bibliografia' => $r['BIBLIOGRAFIA'] ?: null, 'titulo' => $m['titulo'], 'nivel' => $m['nivel'],
         'grupo' => $m['grupo'] ?? 'adolescentes', 'tipo' => $m['tipo'] ?? 'relato', 'cuerpo' => $r['EN'], 'traduccion' => $r['ES'],
         'glosario' => $r['GLOSARIO'], 'dibujos' => $r['DIBUJOS'], 'palabras' => contar_palabras($r['EN']),
         'origen' => $m['origen'] ?? 'propio', 'autor' => $m['autor'] ?? '', 'licencia' => $m['licencia'] ?? '', 'referencia' => $m['referencia'] ?? '', 'estado' => $estado, 'portada' => isset(PORTADAS[$m['portada'] ?? '']) ? $m['portada'] : '']);
     foreach (array_unique(importar_vocabulario($r['VOCABULARIO'], $espacio)) as $n) consulta('INSERT INTO texto_entradas VALUES (?,?)', [$id, $n]);
     foreach (interpretar_preguntas($r['PREGUNTAS']) as $o => $q) insertar('ejercicios', ['nivel' => $m['nivel']] + $q + ['texto_id' => $id, 'orden' => $o]);
+    guardar_oraciones($id, $or); if ($acad) vincular_vocabulario($id);
     return $id;
 }
 

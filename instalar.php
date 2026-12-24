@@ -34,6 +34,7 @@ if (!$faltan && $_SERVER['REQUEST_METHOD'] === 'POST') {
                 instalar_lecturas();
                 instalar_fichas();
                 instalar_practicas();
+                instalar_academico();
                 completar_version_2();
                 en_transaccion(function () use ($v) {
                     $e = insertar('espacios', ['nombre' => $v['espacio']]);

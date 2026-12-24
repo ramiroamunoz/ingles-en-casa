@@ -11,6 +11,8 @@
 <label for="uso"><?= te('Uso con objeto') ?></label><?= selector('uso', ['' => 'No corresponde'] + USOS, $n['uso']) ?>
 <label for="estructura"><?= te('Estructura') ?></label><input id="estructura" name="estructura" lang="en" value="<?= e($n['estructura']) ?>" maxlength="200"><small><?= te('Separe las variantes con una barra. Ejemplo: turn down an offer / turn it down') ?></small>
 <label for="correcciones"><?= te('Errores frecuentes') ?></label><textarea id="correcciones" name="correcciones" rows="3"><?= e(implode("\n", array_map(fn($c) => $c['incorrecta'] . ' => ' . $c['correcta'] . ' | ' . $c['explicacion'], $n['correcciones']))) ?></textarea><small><?= te('Uno por línea: oración incorrecta => oración correcta | explicación') ?></small></fieldset>
+<fieldset><legend><?= te('Diccionario académico') ?></legend><label for="academica"><?= te('Categoría') ?></label><?= selector('academica', ['' => 'No corresponde'] + CATEGORIAS_ACAD, $n['academica']) ?>
+<label for="funcion"><?= te('Función en el texto') ?></label><input id="funcion" name="funcion" value="<?= e($n['funcion']) ?>" maxlength="255"><small><?= te('Para qué se usa. Ejemplo: introduce un contraste') ?></small></fieldset>
 <label for="sinonimos"><?= te('Sinónimos') ?></label><input id="sinonimos" name="sinonimos" lang="en" value="<?= e($n['sinonimos']) ?>" maxlength="255">
 <label for="antonimos"><?= te('Antónimos') ?></label><input id="antonimos" name="antonimos" lang="en" value="<?= e($n['antonimos']) ?>" maxlength="255">
 <label for="nota"><?= te('Diferencias con palabras parecidas') ?></label><textarea id="nota" name="nota" rows="2"><?= e($n['nota']) ?></textarea>

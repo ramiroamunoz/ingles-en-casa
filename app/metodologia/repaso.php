@@ -83,10 +83,10 @@ function siguiente_paso(int $paso, bool $bien, array $int, string $fallo): array
 
 /** Fichas del módulo que la persona aún no guardó, empezando por las de su nivel. */
 function fichas_sin_guardar(string $modulo, int $cuantas): array {
-    $tipos = $modulo === 'expresiones' ? "'expresion','conector'" : "'phrasal'";
-    $niv = indice_nivel(rtrim(config('nivel_vocabulario'), '+'));
+    $cond = $modulo === 'academico' ? "n.academica<>''" : 'n.tipo IN (' . ($modulo === 'expresiones' ? "'expresion','conector'" : "'phrasal'") . ") AND (n.academica='' OR n.uso<>'' OR n.estructura<>'')";
+    $niv = indice_nivel($modulo === 'academico' ? config('acad_nivel') : rtrim(config('nivel_vocabulario'), '+'));
     $f = filas("SELECT n.id,n.termino,n.nivel,(SELECT significado FROM acepciones a WHERE a.entrada_id=n.id ORDER BY orden,id LIMIT 1) AS significado FROM entradas n
-        WHERE n.activo=1 AND n.tipo IN ($tipos) AND " . mi_espacio('n') . ' AND NOT EXISTS (SELECT 1 FROM diccionario_personal d WHERE d.usuario_id=? AND d.termino=n.termino)', [yo()['id']]);
+        WHERE n.activo=1 AND $cond AND " . mi_espacio('n') . ' AND NOT EXISTS (SELECT 1 FROM diccionario_personal d WHERE d.usuario_id=? AND d.termino=n.termino)', [yo()['id']]);
     $f = array_values(array_filter($f, fn($x) => (string) $x['significado'] !== ''));
     usort($f, fn($a, $b) => abs(indice_nivel($a['nivel']) - $niv) <=> abs(indice_nivel($b['nivel']) - $niv) ?: $a['id'] <=> $b['id']);
     return array_slice($f, 0, $cuantas);

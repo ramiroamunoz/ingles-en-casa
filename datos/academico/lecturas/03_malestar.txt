@@ -1,0 +1,122 @@
+titulo: Mental Distress and Physical Inactivity Among Young Adults
+nivel: B2
+grupo: adultos
+tipo: academico
+doc: resumen
+disciplina: Psicología
+escalon: intermedio
+origen: importado
+autor: Farah Mouhanna et al.
+referencia: Mouhanna, F., Nakayama, J. Y., Whitfield, G. P., Matjasko, J. L., Rose, K., Abad, N., Seiler, M., Esparza, C., & Thomas, C. W. (2026). Prevalence of frequent mental distress and physical inactivity among adults aged 18-29 years — United States, 2012-2024. MMWR. Morbidity and Mortality Weekly Report, 75(39), 591-596. https://doi.org/10.15585/mmwr.mm7539a1
+licencia: Dominio público (serie MMWR, CDC). Traducción propia
+== EN
+## Abstract
+
+Identifying geographic groups with high prevalences of frequent mental distress and physical inactivity could help focus strategies that improve both outcomes. […] Young adults aged 18-29 years experience the highest prevalence of mental health conditions compared with other adult age groups. Using 2012-2024 data for adults aged 18-29 years from the Behavioral Risk Factor Surveillance System, CDC calculated frequent mental distress and physical inactivity prevalences nationally and by state or territory (jurisdiction).
+
+Nationwide, from 2012 to 2024, statistically significant overall increases in the prevalences of frequent mental distress (from 12.7% to 21.3%) and physical inactivity (from 15.9% to 16.8%) were observed. These national changes reflect jurisdiction-level changes from 2012 to 2024, because the prevalence of frequent mental distress increased and physical inactivity prevalence remained unchanged or increased in nearly every jurisdiction.
+
+However, examining year-to-year national changes revealed substantial recent declines in both frequent mental distress (during 2022-2023 and 2023-2024) and physical inactivity (during 2023-2024).
+
+Improving these outcomes can help prevent chronic diseases, reduce health care costs, and improve overall quality of life. Opportunities exist to improve mental health and increase physical activity concurrently through strategies that include social support groups for physical activity or changes to the physical environment. Such approaches might help sustain recent improvements in mental health and physical activity and lead to overall improvements in health.
+== ES
+## Resumen
+
+Identificar los grupos geográficos con alta prevalencia de malestar psicológico frecuente e inactividad física podría ayudar a orientar estrategias que mejoren ambos resultados. […] Los adultos jóvenes de 18 a 29 años presentan la mayor prevalencia de problemas de salud mental en comparación con otros grupos de edad adultos. Con datos de 2012 a 2024 de adultos de 18 a 29 años del Behavioral Risk Factor Surveillance System, los CDC calcularon la prevalencia de malestar psicológico frecuente y de inactividad física a escala nacional y por estado o territorio (jurisdicción).
+
+En todo el país, de 2012 a 2024, se observaron aumentos generales estadísticamente significativos en la prevalencia de malestar psicológico frecuente (del 12,7 % al 21,3 %) y de inactividad física (del 15,9 % al 16,8 %). Estos cambios nacionales reflejan los ocurridos en las jurisdicciones entre 2012 y 2024, porque la prevalencia de malestar psicológico frecuente aumentó y la de inactividad física se mantuvo o aumentó en casi todas ellas.
+
+Sin embargo, el examen de los cambios nacionales de un año a otro reveló descensos recientes y considerables tanto en el malestar psicológico frecuente (durante 2022-2023 y 2023-2024) como en la inactividad física (durante 2023-2024).
+
+Mejorar estos resultados puede ayudar a prevenir enfermedades crónicas, reducir los costos de la atención de salud y mejorar la calidad de vida en general. Existen oportunidades para mejorar la salud mental y aumentar a la vez la actividad física mediante estrategias como los grupos de apoyo social para la actividad física o los cambios en el entorno físico. Estos enfoques podrían ayudar a sostener las mejoras recientes en la salud mental y la actividad física, y conducir a mejoras generales en la salud.
+== GLOSARIO
+identifying=identificar; geographic=geográficos; frequent=frecuente; mental=mental; distress=malestar psicológico; physical=física; inactivity=inactividad; focus=orientar, centrar; strategies=estrategias; improve=mejorar; outcomes=resultados; experience=presentar, experimentar; highest=más alta; compared=en comparación; behavioral=conductual; risk=riesgo; surveillance=vigilancia; calculated=calcularon; nationally=a escala nacional; territory=territorio; jurisdiction=jurisdicción; nationwide=en todo el país; overall=general; increases=aumentos; reflect=reflejan; remained=se mantuvo; unchanged=sin cambios; nearly=casi; revealed=reveló; substantial=considerables; declines=descensos; prevent=prevenir; chronic=crónicas; diseases=enfermedades; reduce=reducir; costs=costos; quality=calidad; opportunities=oportunidades; increase=aumentar; concurrently=a la vez; support=apoyo; environment=entorno; approaches=enfoques; sustain=sostener; lead=conducir
+== VOCABULARIO
+frequent | ˈfrikwənt | adjetivo | B2 | frequently | frecuente | She has frequent headaches. = Tiene dolores de cabeza frecuentes. | common | rare
+reveal | rɪˈvil | verbo | B2 | reveals, revealed, revealing | revelar, mostrar | The data revealed a new pattern. = Los datos revelaron un patrón nuevo. | show | hide | En textos académicos introduce un resultado.
+concurrently | kənˈkɝəntli | adverbio | C1 | | a la vez, simultáneamente | Both programs ran concurrently. = Ambos programas funcionaron a la vez. | simultaneously | separately
+sustain | səˈsteɪn | verbo | C1 | sustains, sustained, sustaining | sostener, mantener en el tiempo | It is hard to sustain this effort. = Es difícil sostener este esfuerzo. | maintain | abandon
+== ORACIONES
+circunstancia | Nationwide, from 2012 to 2024, | Sitúa el dato en el espacio y el tiempo antes de darlo.
+sujeto | statistically significant overall increases in the prevalences of frequent mental distress (from 12.7% to 21.3%) and physical inactivity (from 15.9% to 16.8%) | El núcleo es «increases»; todo lo demás lo describe.
+verbo | were observed. | Voz pasiva: llega al final, tras un sujeto muy largo.
+= En todo el país, de 2012 a 2024, se observaron aumentos generales estadísticamente significativos en la prevalencia de malestar psicológico frecuente (del 12,7 % al 21,3 %) y de inactividad física (del 15,9 % al 16,8 %).
+~ Nacionalmente, desde 2012 a 2024, estadísticamente significantes globales aumentos en las prevalencias de frecuente distrés mental y física inactividad fueron observados.
+> Conviene buscar primero el verbo. En español la pasiva se resuelve mejor con «se observaron» al comienzo, y los adjetivos pasan detrás del sustantivo.
+
+conector | However,
+sujeto | examining year-to-year national changes | Una acción con -ing hace de sujeto: «el examen de» o «examinar».
+verbo | revealed
+objeto | substantial recent declines
+complemento | in both frequent mental distress (during 2022-2023 and 2023-2024) and physical inactivity (during 2023-2024). | «Both... and...» une dos elementos: tanto... como...
+= Sin embargo, el examen de los cambios nacionales de un año a otro reveló descensos recientes y considerables tanto en el malestar psicológico frecuente como en la inactividad física.
+~ Sin embargo, examinando año a año cambios nacionales revelaron sustanciales recientes declives en ambos.
+> «Examining» no equivale aquí a «examinando». Cuando una forma en -ing es sujeto, en español se usa el infinitivo o un sustantivo.
+== PREGUNTAS
+[tesis|seleccion] Which sentence best states the main finding?
+Both problems increased from 2012 to 2024, although they declined recently.
+Physical inactivity causes mental distress in young adults.
+Mental distress fell every year from 2012 to 2024.
+Older adults have the highest prevalence of mental distress.
+> Reúne el aumento general y el matiz que introduce «However».
+
+[seccion|seleccion] What is the purpose of the last paragraph?
+To state implications and possible actions
+To describe the sample
+To report p-values
+To define mental distress
+> Pasa de los datos a lo que podría hacerse con ellos.
+
+[evidencia|seleccion] Which statement is an interpretation, not a result?
+Such approaches might help sustain recent improvements.
+Frequent mental distress rose from 12.7% to 21.3%.
+Physical inactivity rose from 15.9% to 16.8%.
+Declines were observed during 2023-2024.
+> «Might help» indica una expectativa de los autores; las otras son mediciones.
+
+[termino|seleccion] In this text, "prevalence" means:
+the percentage of people who have a condition
+the cause of a disease
+the cost of health care
+the number of new hospitals
+> Los datos se dan como porcentajes de la población. No debe confundirse con «incidence», los casos nuevos.
+
+[pasiva|seleccion] Why does the abstract say "increases (...) were observed"?
+Because the result matters more than who observed it
+Because nobody knows who did the study
+Because the increases are not real
+Because the study has not been finished
+> La pasiva pone el resultado en primer plano.
+
+[cautela|completar] Complete with the verb of caution: "Such approaches ___ help sustain recent improvements."
+might
+may / could
+> «Might», «may» y «could» presentan la idea como posible, no como segura.
+
+[logica|seleccion] "However, examining year-to-year national changes revealed..." The connector signals:
+a change of direction: recent declines after a long increase
+another example of the same increase
+the cause of the increase
+the end of the study
+> «However» anuncia que el dato siguiente matiza el anterior.
+
+[inferir|seleccion] In "improve mental health and increase physical activity concurrently", "concurrently" most likely means:
+at the same time
+very slowly
+without help
+in the past
+> La oración une dos mejoras con «and»; el adverbio dice que ocurren a la vez.
+
+[nominal|seleccion] Which pair shows a verb and its nominalization in this text?
+improve / improvements
+mental / health
+young / adults
+state / territory
+> improve → improvement. El último párrafo usa ambas formas.
+
+[resumen|redactar] Summarize the results in one sentence (15 to 35 words).
+palabras: 15-35
+idea: increased, increase, increases, rose, grew, higher
+idea: declined, decline, declines, decreased, fell, recent, recently, dropped
+modelo: Between 2012 and 2024, frequent mental distress and physical inactivity increased among young adults in the United States, although both fell in the most recent years.
+> Un buen resumen conserva el aumento general y el descenso reciente.

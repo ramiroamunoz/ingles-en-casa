@@ -1,0 +1,143 @@
+titulo: Telework and Exposure: A Case-Control Study
+nivel: C1
+grupo: adultos
+tipo: academico
+doc: metodologia
+disciplina: Ciencias de la salud
+escalon: avanzado
+origen: importado
+autor: Kiva A. Fisher et al.
+referencia: Fisher, K. A., Olson, S. M., Tenforde, M. W., Feldstein, L. R., Lindsell, C. J., Shapiro, N. I., Files, D. C., Gibbs, K. W., Erickson, H. L., Prekker, M. E., Steingrub, J. S., Exline, M. C., Henning, D. J., Wilson, J. G., Brown, S. M., Peltan, I. D., Rice, T. W., Hager, D. N., Ginde, A. A., … Self, W. H. (2020). Telework before illness onset among symptomatic adults aged ≥18 years with and without COVID-19 in 11 outpatient health care facilities — United States, July 2020. MMWR. Morbidity and Mortality Weekly Report, 69(44), 1648-1653. https://doi.org/10.15585/mmwr.mm6944a4
+licencia: Dominio público (serie MMWR, CDC). Traducción propia
+== EN
+## Methods
+
+This multistate case-control study assessed possible exposures to COVID-19. […] In brief, the investigation included symptomatic adults aged ≥18 years who received their first SARS-CoV-2 test at one of 11 Influenza Vaccine Effectiveness in the Critically Ill (IVY) Network outpatient testing or health care centers during July 1–29, 2020 (3). Laboratory-confirmed case-patients were randomly sampled. Two control-participants were matched based on age, sex, and study location to each case patient, […] Case-patients and control-participants were contacted 14–23 days after their SARS-CoV-2 test and interviewed to identify participants who were symptomatic and had not been previously tested for SARS-CoV-2.
+
+All questions relating to employment, close contact, and community exposures were asked with reference to the 14 days preceding illness onset. […] Unconditional logistic regression models, accounting for site-level clustering, were used to estimate odds ratios and 95% CIs for associations between telework status and case-patients and control-participants, adjusting for age, sex, race/ethnicity, and presence of one or more underlying chronic medical conditions (2). […] Significance levels were set at p<0.05.
+
+## Results
+
+Just over a third of case-patients (35%) reported working from home or teleworking at least part of the time, compared with approximately one half (53%) of control-participants (p<0.01).
+
+Among the 248 participants who reported telework status and some form of employment during the 2 weeks before illness onset, case-patients were more likely to have reported exclusively going to an office or school setting (aOR = 1.8, 95% CI = 1.2–2.7) in the 2 weeks before illness onset than were control-participants. The association persisted when the analysis was restricted to the 175 participants who reported working in a profession outside the selected critical infrastructure sectors (aOR = 2.1, 95% CI = 1.3–3.6).
+
+## Discussion
+
+This investigation provides evidence of the potential health benefits of teleworking associated with the COVID-19 pandemic. […] However, these findings highlight socioeconomic differences among participants who did and did not report teleworking before illness onset, with non-White employees and those who earn less money having less opportunity to telework.
+
+Most community exposures were not associated with teleworking. Further studies are needed to better characterize the constellation of activities, including possible work and community exposures concomitantly occurring that could increase risk for infection, particularly while asymptomatic transmission occurs.
+== ES
+## Métodos
+
+Este estudio multiestatal de casos y controles evaluó posibles exposiciones a la COVID-19. […] En síntesis, la investigación incluyó a adultos sintomáticos de 18 años o más que se hicieron su primera prueba de SARS-CoV-2 en uno de los 11 centros ambulatorios de pruebas o de atención de salud de la red Influenza Vaccine Effectiveness in the Critically Ill (IVY) entre el 1 y el 29 de julio de 2020 (3). Los pacientes con infección confirmada por laboratorio (casos) se seleccionaron por muestreo aleatorio. A cada caso se le emparejaron dos participantes de control según la edad, el sexo y el lugar del estudio, […] Se contactó a los casos y a los controles entre 14 y 23 días después de su prueba de SARS-CoV-2 y se los entrevistó para identificar a quienes tenían síntomas y no se habían hecho antes una prueba.
+
+Todas las preguntas sobre el empleo, el contacto cercano y las exposiciones en la comunidad se refirieron a los 14 días anteriores al inicio de la enfermedad. […] Se usaron modelos de regresión logística no condicional, que tuvieron en cuenta el agrupamiento por centro, para estimar razones de momios e intervalos de confianza del 95 % de las asociaciones entre el teletrabajo y la condición de caso o control, ajustadas por edad, sexo, raza o etnia y presencia de una o más enfermedades crónicas (2). […] El nivel de significación se fijó en p < 0,05.
+
+## Resultados
+
+Algo más de un tercio de los casos (35 %) informó que trabajaba desde casa o hacía teletrabajo al menos parte del tiempo, frente a cerca de la mitad (53 %) de los controles (p < 0,01).
+
+Entre los 248 participantes que informaron sobre su situación de teletrabajo y tenían alguna forma de empleo durante las 2 semanas anteriores al inicio de la enfermedad, los casos tuvieron más probabilidades que los controles de haber informado que acudían exclusivamente a una oficina o centro educativo (razón de momios ajustada = 1,8; IC del 95 % = 1,2-2,7) en ese período. La asociación se mantuvo cuando el análisis se restringió a los 175 participantes que trabajaban fuera de los sectores de infraestructura crítica seleccionados (razón de momios ajustada = 2,1; IC del 95 % = 1,3-3,6).
+
+## Discusión
+
+Esta investigación aporta evidencia de los posibles beneficios del teletrabajo para la salud en relación con la pandemia de COVID-19. […] Sin embargo, estos hallazgos ponen de relieve diferencias socioeconómicas entre los participantes que hacían teletrabajo antes de enfermar y los que no: los empleados no blancos y quienes ganan menos tenían menos oportunidades de teletrabajar.
+
+La mayoría de las exposiciones en la comunidad no se asociaron con el teletrabajo. Se necesitan más estudios para caracterizar mejor el conjunto de actividades, incluidas las posibles exposiciones simultáneas en el trabajo y en la comunidad, que podrían aumentar el riesgo de infección, sobre todo mientras exista transmisión asintomática.
+== GLOSARIO
+multistate=en varios estados; case-control=de casos y controles; assessed=evaluó; exposures=exposiciones; brief=breve; symptomatic=con síntomas; adults=adultos; received=recibieron; outpatient=ambulatorio; testing=pruebas; laboratory-confirmed=confirmados por laboratorio; case-patients=pacientes del grupo de casos; randomly=al azar; control-participants=participantes del grupo de control; matched=emparejados; based=según; location=lugar; contacted=contactados; previously=antes; tested=sometidos a prueba; relating=relativas; employment=empleo; community=comunidad; reference=referencia; preceding=anteriores; onset=inicio; unconditional=no condicional; logistic=logística; accounting=teniendo en cuenta; site-level=por centro; clustering=agrupamiento; estimate=estimar; telework=teletrabajo; adjusting=ajustando; presence=presencia; conditions=enfermedades; levels=niveles; third=tercio; reported=informaron; teleworking=teletrabajar; least=menos; approximately=aproximadamente; exclusively=exclusivamente; setting=lugar, entorno; persisted=se mantuvo; restricted=restringido; profession=profesión; outside=fuera de; critical=crítica; infrastructure=infraestructura; provides=aporta; potential=posibles; benefits=beneficios; socioeconomic=socioeconómicas; employees=empleados; earn=ganan; opportunity=oportunidad; characterize=caracterizar; constellation=conjunto; concomitantly=simultáneamente; occurring=que ocurren; infection=infección; asymptomatic=asintomática; transmission=transmisión
+== ORACIONES
+sujeto | Unconditional logistic regression models, | Núcleo: «models». Los tres términos anteriores lo clasifican.
+inciso | accounting for site-level clustering, | Añade una precisión técnica; puede saltarse en la primera lectura.
+verbo | were used | Pasiva propia de la sección de métodos.
+circunstancia | to estimate odds ratios and 95% CIs for associations between telework status and case-patients and control-participants, | Finalidad: para qué se usaron.
+circunstancia | adjusting for age, sex, race/ethnicity, and presence of one or more underlying chronic medical conditions (2). | Indica qué variables se controlaron.
+= Se usaron modelos de regresión logística no condicional, que tuvieron en cuenta el agrupamiento por centro, para estimar razones de momios e intervalos de confianza del 95 %, ajustadas por edad, sexo, raza o etnia y presencia de una o más enfermedades crónicas.
+~ Incondicionales logísticos regresión modelos, contando por sitio-nivel agrupamiento, fueron usados para estimar proporciones extrañas.
+> «Odds ratio» no tiene que ver con «odd» (extraño): es la razón de momios, una medida de asociación. «Accounting for» no es «contar», sino «tener en cuenta».
+
+sujeto | The association
+verbo | persisted
+subordinada | when the analysis was restricted to the 175 participants | Condición en que se comprobó el resultado.
+- conector | when
+- sujeto | the analysis
+- verbo | was restricted
+- complemento | to the 175 participants
+subordinada | who reported working in a profession outside the selected critical infrastructure sectors | Cláusula de relativo: dice qué participantes.
+inciso | (aOR = 2.1, 95% CI = 1.3–3.6). | Dato estadístico que respalda la afirmación.
+= La asociación se mantuvo cuando el análisis se restringió a los 175 participantes que trabajaban fuera de los sectores de infraestructura crítica seleccionados.
+~ La asociación persistió cuando el análisis fue restringido a los 175 participantes quienes reportaron trabajando en una profesión afuera.
+> «Report + -ing» se traduce con «informar que» o se omite. «Who» sin coma equivale a «que», no a «quienes».
+== PREGUNTAS
+[tesis|seleccion] What was the study mainly designed to compare?
+telework between people with positive and negative test results
+two vaccines against influenza
+the salaries of office and factory workers
+eleven software programs for telework
+> Casos (resultado positivo) y controles (resultado negativo) se comparan según el teletrabajo.
+
+[seccion|seleccion] The sentence "Significance levels were set at p<0.05" belongs to the methods because it:
+states a decision made before judging the results
+reports what was found
+suggests a cause
+admits a limitation
+> Fija el criterio con que se juzgarán los resultados.
+
+[termino|seleccion] In a case-control study, the "controls" are:
+people without the condition who serve as a comparison
+the researchers who supervise the study
+the questions in the interview
+the patients who are most ill
+> Aquí son los adultos con síntomas y prueba negativa.
+
+[termino|seleccion] An adjusted odds ratio of 1.8 suggests that, compared with controls, case-patients had:
+higher odds of going exclusively to an office or school
+lower odds of going to an office or school
+exactly the same odds
+1.8% more teleworkers
+> Un valor mayor que 1 indica más posibilidades en el grupo de casos.
+>> Como el intervalo de confianza (1,2-2,7) no incluye el 1, la diferencia es estadísticamente significativa al nivel fijado.
+
+[pasiva|seleccion] Which sentence is in the passive voice?
+Laboratory-confirmed case-patients were randomly sampled.
+The association persisted.
+Most readers begin with the abstract.
+These findings highlight socioeconomic differences.
+> were + participio (sampled).
+
+[evidencia|seleccion] "This investigation provides evidence of the potential health benefits of teleworking." This sentence is:
+an interpretation in the discussion
+a raw result
+a definition
+a description of the sample
+> «Potential» y «provides evidence of» interpretan los porcentajes de la sección anterior.
+
+[cautela|seleccion] Which word keeps the claim about benefits cautious?
+potential
+provides
+investigation
+health
+> «Potential» presenta los beneficios como posibles.
+
+[sintaxis|seleccion] In "case-patients were more likely to have reported exclusively going to an office (...) than were control-participants", the last three words mean:
+than control-participants were
+than the controls that existed before
+than participants who control others
+than when they were participants
+> En registro formal, tras «than» puede invertirse el orden: than were + sujeto.
+
+[inferir|seleccion] "Exposures concomitantly occurring" are exposures that:
+happen at the same time
+happen by mistake
+happen only at work
+have already ended
+> El texto habla de exposiciones «at work and community» que se suman; «concomitantly» = simultáneamente.
+
+[parafrasis|redactar] Paraphrase without copying: "Most community exposures were not associated with teleworking."
+palabras: 6-28
+idea: no, not, little, unrelated, few, did, without
+idea: telework, teleworking, teleworked, remote, remotely, home
+modelo: Working from home showed no clear link with the majority of the contacts people had in their community.
+fuente: Most community exposures were not associated with teleworking.
+> «Not associated» no significa «no influye»: significa que no se observó relación.

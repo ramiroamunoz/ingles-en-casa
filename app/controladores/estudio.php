@@ -1,7 +1,7 @@
 <?php
 function buscar_textos(array $f): array {
     $g = grupos_visibles();
-    $w = ["x.estado='publicado'", mi_espacio('x'), 'x.grupo IN (' . implode(',', array_fill(0, count($g), '?')) . ')']; $p = $g;
+    $w = ["x.estado='publicado'", "x.modulo='general'", mi_espacio('x'), 'x.grupo IN (' . implode(',', array_fill(0, count($g), '?')) . ')']; $p = $g;
     if (!empty($f['nivel'])) { $w[] = 'x.nivel=?'; $p[] = $f['nivel']; }
     if (!empty($f['tema'])) { $w[] = 'x.tema_id=?'; $p[] = $f['tema']; }
     if (!empty($f['grupo'])) { $w[] = 'x.grupo=?'; $p[] = $f['grupo']; }
@@ -48,6 +48,7 @@ function ruta_lecturas() {
 
 function ruta_leer() {
     $x = texto_visible(numero('id')) ?? no_existe();
+    if ($x['modulo'] === 'academico') { require_once RAIZ . '/app/controladores/academico.php'; leer_academico($x); return; }
     $l = abrir_lectura($x);
     vista(es_nino() ? 'leer_ninos' : 'leer', ['titulo' => $x['titulo'], 'x' => $x, 'lectura' => $l, 'entradas' => entradas_de_texto((int) $x['id']),
         'ejercicios' => ejercicios_de($l),
@@ -64,9 +65,9 @@ function ruta_palabra() {
     $sig = $n ? ($n['acepciones'][0]['significado'] ?? '') : $gl;
     if (config('guardar_auto') && $sig !== '') guardar_en_diccionario($term, $sig, $n ? (int) $n['id'] : null, $texto ? (int) $texto['id'] : null);
     $mio = fila('SELECT id,estado,significado FROM diccionario_personal WHERE usuario_id=? AND termino=?', [yo()['id'], $term]);
-    json_salida(['termino' => $term, 'significado' => $sig ?: ($mio['significado'] ?? ''), 'mio' => $mio,
+    json_salida(['inferir' => !$mio && $texto && $texto['modulo'] === 'academico' && config('acad_inferir'), 'termino' => $term, 'significado' => $sig ?: ($mio['significado'] ?? ''), 'mio' => $mio,
         'entrada' => $n ? ['id' => (int) $n['id'], 'ficha' => $n['tipo'] !== 'palabra' && !es_nino(), 'ipa' => config('ipa') ? $n['ipa'] : '', 'clase' => $n['clase'], 'nivel' => $n['nivel'],
-            'sinonimos' => $n['sinonimos'], 'antonimos' => $n['antonimos'], 'nota' => $n['nota'], 'acepciones' => $n['acepciones']] : null]);
+            'funcion' => $n['funcion'], 'sinonimos' => $n['sinonimos'], 'antonimos' => $n['antonimos'], 'nota' => $n['nota'], 'acepciones' => $n['acepciones']] : null]);
 }
 
 function mi_lectura(): array { return fila('SELECT * FROM lecturas WHERE id=? AND usuario_id=?', [numero('lectura'), yo()['id']]) ?? no_existe(); }
@@ -75,22 +76,22 @@ function ruta_comprobar() {
     $l = mi_lectura(); $id = numero('ejercicio');
     if ($l['terminada']) error_web(409, t('Esta lectura ya terminó.'));
     foreach (ejercicios_de($l) as $ej) if ((int) $ej['id'] === $id) {
-        if (dato('respuesta', 400) === '') error_web(422, t('Escriba o elija una respuesta.'));
-        json_salida(responder($l, $ej, dato('respuesta', 400)));
+        if (dato('respuesta', 1500) === '') error_web(422, t('Escriba o elija una respuesta.'));
+        json_salida(responder($l, $ej, dato('respuesta', 1500)));
     }
     no_existe();
 }
 function ruta_terminar() {
     $l = mi_lectura();
     if (!$l['terminada']) {
-        foreach (ejercicios_de($l) as $ej) responder($l, $ej, dato('p' . $ej['id'], 400));
+        foreach (ejercicios_de($l) as $ej) responder($l, $ej, dato('p' . $ej['id'], 1500));
         terminar_lectura($l, numero('segundos'));
     }
     ir('resultado', ['lectura' => $l['id']]);
 }
 function ruta_resultado() {
     $l = mi_lectura(); if (!$l['terminada']) $l['clase'] === 'practica' ? ir('practica', ['lectura' => $l['id']]) : ir('leer', ['id' => $l['texto_id']]);
-    vista('resultado', ['titulo' => t('Resultado'), 'l' => $l, 'resp' => filas('SELECT * FROM respuestas WHERE lectura_id=? ORDER BY id', [$l['id']])]);
+    vista('resultado', ['titulo' => t('Resultado'), 'l' => $l, 'resp' => filas('SELECT r.*,j.tipo FROM respuestas r LEFT JOIN ejercicios j ON j.id=r.ejercicio_id WHERE r.lectura_id=? ORDER BY r.id', [$l['id']])]);
 }
 
 function ruta_diagnostico() {

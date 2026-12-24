@@ -4,10 +4,11 @@ $mas = [];
 if ($u) {
     if (!$nino) $mas += ['sesiones' => 'Sesión de estudio', 'practicar' => 'Práctica'];
     if (!$nino) $mas += ['fichas' => 'Phrasal verbs', 'fichas&modulo=expresiones' => 'Frases y expresiones'];
+    if (academico_activo()) $mas['academico'] = 'Lectura académica';
     $mas['progreso'] = 'Mi progreso';
     if (puede('configurar')) $mas['configuracion'] = 'Configuración';
     if (!$nino) $mas['diagnostico'] = 'Prueba de nivel';
-    if (puede('editor')) $mas += ['contenidos' => 'Contenidos', 'palabras' => 'Vocabulario', 'temas' => 'Temas', 'ejercicios' => 'Ejercicios', 'intercambio' => 'Importar y exportar'];
+    if (puede('editor')) $mas += ['contenidos' => 'Contenidos', 'palabras' => 'Vocabulario', 'temas' => 'Temas', 'disciplinas' => 'Disciplinas', 'ejercicios' => 'Ejercicios', 'intercambio' => 'Importar y exportar'];
     if (puede('admin')) $mas['usuarios'] = 'Personas';
     if (puede('admin') && (int) $u['espacio_id'] === 1) $mas['copias'] = 'Copias de seguridad';
     $mas['cuenta'] = 'Mi cuenta';
@@ -31,7 +32,7 @@ if ($u) {
   <a class="marca" href="<?= url('inicio') ?>"><?= e($u['espacio']) ?></a>
   <nav class="menu" aria-label="<?= te('Principal') ?>">
     <?php foreach ($menu as $k => [$n, $act]): ?><a href="<?= url($k) ?>"<?= in_array($r, $act, true) ? ' aria-current="page"' : '' ?>><?= icono($k) ?><span><?= te($n) ?></span></a><?php endforeach ?>
-    <details class="mas"><summary<?= isset($mas[$r]) || in_array($r, ['ficha', 'sesion', 'practica'], true) ? ' class="activo"' : '' ?>><?= icono('mas') ?><span><?= te('Más') ?></span></summary>
+    <details class="mas"><summary<?= isset($mas[$r]) || in_array($r, ['ficha', 'sesion', 'practica', 'academico_diccionario', 'documento'], true) ? ' class="activo"' : '' ?>><?= icono('mas') ?><span><?= te('Más') ?></span></summary>
       <div class="mas-lista">
         <p><?= e($u['nombre']) ?></p>
         <?php foreach ($mas as $k => $n): ?><a href="index.php?r=<?= e($k) ?>"<?= $r . ($r === 'fichas' && ($_GET['modulo'] ?? '') === 'expresiones' ? '&modulo=expresiones' : '') === $k ? ' aria-current="page"' : '' ?>><?= te($n) ?></a><?php endforeach ?>

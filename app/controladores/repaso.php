@@ -15,8 +15,8 @@ function ruta_repaso_iniciar() {
 /** Guarda fichas nuevas del nivel propio y empieza a repasarlas. */
 function ruta_estudiar_nuevas() {
     if (es_nino()) no_existe();
-    $ids = guardar_fichas_nuevas(opcion('modulo', ['phrasal', 'expresiones'], 'phrasal'), 5);
-    if (!$ids) { aviso(t('Ya guardó todas las fichas de este módulo.')); ir('fichas', ['modulo' => dato('modulo')]); }
+    $ids = guardar_fichas_nuevas($m = opcion('modulo', ['phrasal', 'expresiones', 'academico'], 'phrasal'), 5);
+    if (!$ids) { aviso(t('Ya guardó todas las fichas de este módulo.')); $m === 'academico' ? ir('academico_diccionario') : ir('fichas', ['modulo' => $m]); }
     consulta('UPDATE sesiones_repaso SET terminada=NOW() WHERE usuario_id=? AND terminada IS NULL', [yo()['id']]);
     ir('repasar', ['s' => crear_sesion($ids)]);
 }

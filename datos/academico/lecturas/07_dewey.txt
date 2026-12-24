@@ -1,0 +1,130 @@
+titulo: Experience and Thinking
+nivel: C1
+grupo: adultos
+tipo: academico
+doc: marco
+disciplina: Educación
+escalon: avanzado
+origen: clasico
+autor: John Dewey
+referencia: Dewey, J. (1916). Democracy and education (capítulo 11, fragmentos). Edición digital de Standard Ebooks: https://standardebooks.org/ebooks/john-dewey/democracy-and-education
+licencia: Dominio público. Traducción propia
+== EN
+The nature of experience can be understood only by noting that it includes an active and a passive element peculiarly combined. On the active hand, experience is trying—a meaning which is made explicit in the connected term experiment. On the passive, it is undergoing. When we experience something we act upon it, we do something with it; then we suffer or undergo the consequences. We do something to the thing and then it does something to us in return: such is the peculiar combination.
+
+Mere activity does not constitute experience. It is dispersive, centrifugal, dissipating. Experience as trying involves change, but change is meaningless transition unless it is consciously connected with the return wave of consequences which flow from it. When an activity is continued into the undergoing of consequences, when the change made by action is reflected back into a change made in us, the mere flux is loaded with significance. […] It is not experience when a child merely sticks his finger into a flame; it is experience when the movement is connected with the pain which he undergoes in consequence. Henceforth the sticking of the finger into flame means a burn. Being burned is a mere physical change, like the burning of a stick of wood, if it is not perceived as a consequence of some other action.
+
+On the other hand, many things happen to us in the way of pleasure and pain which we do not connect with any prior activity of our own. […] To “learn from experience” is to make a backward and forward connection between what we do to things and what we enjoy or suffer from things in consequence. Under such conditions, doing becomes a trying; an experiment with the world to find out what it is like; the undergoing becomes instruction—discovery of the connection of things.
+
+An ounce of experience is better than a ton of theory simply because it is only in experience that any theory has vital and verifiable significance. An experience, a very humble experience, is capable of generating and carrying any amount of theory (or intellectual content), but a theory apart from an experience cannot be definitely grasped even as theory.
+== ES
+La naturaleza de la experiencia solo puede comprenderse si se advierte que incluye un elemento activo y uno pasivo combinados de un modo peculiar. En su lado activo, la experiencia es ensayar, un significado que se hace explícito en el término emparentado «experimento». En el pasivo, es padecer. Cuando experimentamos algo, actuamos sobre ello, hacemos algo con ello; después sufrimos o padecemos las consecuencias. Le hacemos algo a la cosa y luego ella nos hace algo a nosotros: tal es la peculiar combinación.
+
+La mera actividad no constituye experiencia. Es dispersiva, centrífuga, disipadora. La experiencia como ensayo implica cambio, pero el cambio es una transición sin sentido a menos que se lo conecte conscientemente con la oleada de consecuencias que regresa de él. Cuando una actividad se prolonga en el padecimiento de sus consecuencias, cuando el cambio producido por la acción se refleja en un cambio producido en nosotros, el mero fluir se carga de significado. […] No es experiencia que un niño simplemente meta el dedo en una llama; es experiencia cuando el movimiento se conecta con el dolor que sufre como consecuencia. Desde entonces, meter el dedo en la llama significa una quemadura. Quemarse es un simple cambio físico, como la combustión de un trozo de madera, si no se percibe como consecuencia de alguna otra acción.
+
+Por otra parte, nos ocurren muchas cosas placenteras y dolorosas que no conectamos con ninguna actividad previa nuestra. […] «Aprender de la experiencia» es establecer una conexión hacia atrás y hacia adelante entre lo que hacemos a las cosas y lo que, como consecuencia, disfrutamos o sufrimos de ellas. En esas condiciones, hacer se convierte en ensayar, en un experimento con el mundo para averiguar cómo es; padecer se convierte en instrucción, en descubrimiento de la conexión de las cosas.
+
+Una onza de experiencia vale más que una tonelada de teoría, sencillamente porque solo en la experiencia tiene una teoría significado vital y verificable. Una experiencia, por muy humilde que sea, es capaz de generar y sostener cualquier cantidad de teoría (o contenido intelectual), pero una teoría separada de una experiencia no puede captarse con precisión ni siquiera como teoría.
+== GLOSARIO
+nature=naturaleza; understood=comprenderse; noting=advertir; includes=incluye; active=activo; passive=pasivo; element=elemento; peculiarly=de un modo peculiar; combined=combinados; trying=ensayar, probar; meaning=significado; explicit=explícito; connected=conectado, emparentado; term=término; experiment=experimento; undergoing=padecer, pasar por; suffer=sufrir; undergo=padecer; consequences=consecuencias; return=respuesta, regreso; peculiar=peculiar; mere=mera; constitute=constituir; dispersive=dispersiva; centrifugal=centrífuga; dissipating=disipadora; involves=implica; meaningless=sin sentido; transition=transición; unless=a menos que; consciously=conscientemente; wave=oleada; flow=fluyen; continued=prolongada; reflected=reflejado; flux=fluir; loaded=cargado; significance=significado; merely=simplemente; sticks=mete; finger=dedo; flame=llama; pain=dolor; henceforth=desde entonces; sticking=meter; burn=quemadura; burned=quemarse; burning=combustión; stick=trozo, palo; perceived=percibido; prior=previa; pleasure=placer; own=propia; backward=hacia atrás; forward=hacia adelante; enjoy=disfrutar; becomes=se convierte en; instruction=instrucción; discovery=descubrimiento; ounce=onza; ton=tonelada; simply=sencillamente; vital=vital; verifiable=verificable; humble=humilde; capable=capaz; generating=generar; carrying=sostener; amount=cantidad; intellectual=intelectual; content=contenido; apart=separada; definitely=con precisión; grasped=captarse
+== VOCABULARIO
+undergo | ˌʌndɚˈɡoʊ | verbo | C1 | undergoes, underwent, undergone, undergoing | pasar por, experimentar, padecer | The city has undergone many changes. = La ciudad ha pasado por muchos cambios. | experience | | Se usa con cambios, tratamientos y pruebas.
+mere | mɪr | adjetivo | C1 | merely | mero, simple | It was a mere coincidence. = Fue una mera coincidencia. | simple
+consequence | ˈkɑnsəkwəns | sustantivo | B2 | consequences, in consequence | consecuencia | Every decision has consequences. = Toda decisión tiene consecuencias. | result | cause
+constitute | ˈkɑnstəˌtut | verbo | C1 | constitutes, constituted | constituir, ser | This does not constitute proof. = Esto no constituye una prueba. | be, represent
+grasp | ɡræsp | verbo | C1 | grasps, grasped, grasping | captar, comprender | It took me a while to grasp the idea. = Tardé un rato en captar la idea. | understand | misunderstand | Su sentido literal es agarrar con firmeza.
+unless | ənˈlɛs | conjunción | B1 | | a menos que | You won't learn unless you practice. = No aprenderá a menos que practique. | if not | | En español exige subjuntivo.
+== ORACIONES
+sujeto | The nature of experience
+verbo | can be understood | Pasiva con modal.
+circunstancia | only by noting | «Only by + -ing»: única manera de lograrlo.
+subordinada | that it includes an active and a passive element peculiarly combined. | Objeto de «noting».
+- conector | that
+- sujeto | it
+- verbo | includes
+- objeto | an active and a passive element
+- complemento | peculiarly combined
+= La naturaleza de la experiencia solo puede comprenderse si se advierte que incluye un elemento activo y uno pasivo combinados de un modo peculiar.
+~ La naturaleza de experiencia puede ser entendida solamente por notando que ello incluye un activo y un pasivo elemento peculiarmente combinado.
+> «By + -ing» expresa el medio y en español pide gerundio, infinitivo o una condicional: «al advertir», «si se advierte». Nunca «por notando».
+
+sujeto | change
+verbo | is
+complemento | meaningless transition
+subordinada | unless it is consciously connected with the return wave of consequences | «Unless» = a menos que. Es una condición negativa.
+- conector | unless
+- sujeto | it
+- verbo | is consciously connected
+- complemento | with the return wave of consequences
+subordinada | which flow from it. | Relativo: «which» remite a «consequences».
+= El cambio es una transición sin sentido a menos que se lo conecte conscientemente con la oleada de consecuencias que regresa de él.
+~ Cambio es insignificante transición a menos ello es conscientemente conectado con la vuelta onda.
+> Tras «unless» el inglés usa indicativo («is»); el español exige subjuntivo: «a menos que se conecte».
+== PREGUNTAS
+[tesis|seleccion] According to Dewey, when does activity become experience?
+When it is connected with its consequences
+When it is repeated many times
+When it is pleasant
+When a teacher explains it
+> La idea atraviesa todo el texto: actuar y percibir lo que resulta.
+
+[evidencia|seleccion] The child who puts a finger into a flame is used as:
+an example that illustrates a concept
+a statistical result
+a medical warning
+a counterexample to the thesis
+> Muestra la diferencia entre un movimiento y una experiencia.
+
+[logica|seleccion] In "change is meaningless transition unless it is consciously connected", "unless" could be replaced by:
+if it is not
+because it is
+although it is
+as soon as it is
+> unless = if... not.
+
+[sintaxis|seleccion] In "Being burned is a mere physical change", the subject is:
+Being burned
+a mere physical change
+burned
+change
+> La forma en -ing encabeza el sujeto: «quemarse».
+
+[nominal|seleccion] "Discovery of the connection of things" contains two nominalizations, from the verbs:
+discover and connect
+disclose and collect
+recover and construct
+discuss and correct
+> discover → discovery; connect → connection.
+
+[inferir|seleccion] "The mere flux is loaded with significance." Here "flux" most likely means:
+continuous change without direction
+a kind of light
+a book of theory
+a strong emotion
+> Dewey viene hablando de «change» y de «transition»; «flux» las retoma.
+
+[pasiva|seleccion] "The nature of experience can be understood only by noting..." Who understands?
+Anyone who thinks about it; the agent is not named
+The child in the example
+The teacher of the school
+Experience itself
+> La pasiva sin agente generaliza la afirmación.
+
+[termino|completar] Complete with Dewey's term for the passive side of experience: "On the passive, it is ___."
+undergoing
+> «Undergo» es pasar por algo, padecerlo. Su contraparte activa es «trying».
+
+[parafrasis|redactar] Paraphrase without copying: "An ounce of experience is better than a ton of theory."
+palabras: 7-28
+idea: experience, experiences, practice, doing, trying
+idea: theory, theories, theoretical, ideas, abstract
+modelo: A little practical experience teaches us more than a large amount of abstract theory.
+fuente: An ounce of experience is better than a ton of theory
+> «Ounce» y «ton» son una metáfora de poco y mucho: puede decirlo sin ella.
+
+[resumen|redactar] Summarize paragraph 2 in one sentence (12 to 30 words).
+palabras: 12-30
+idea: consequence, consequences, result, results, effect, effects
+idea: activity, action, actions, act, doing, change
+modelo: An action only becomes meaningful experience when we connect it consciously with the consequences it has for us.
+> La idea central es la conexión, no el ejemplo de la llama.

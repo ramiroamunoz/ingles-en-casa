@@ -1,0 +1,142 @@
+titulo: Conspicuous Consumption
+nivel: C2
+grupo: adultos
+tipo: academico
+doc: capitulo
+disciplina: Marketing
+escalon: especializado
+origen: clasico
+autor: Thorstein Veblen
+referencia: Veblen, T. (1899). The theory of the leisure class (capítulo 4, fragmentos). Edición digital de Standard Ebooks: https://standardebooks.org/ebooks/thorstein-veblen/the-theory-of-the-leisure-class
+licencia: Dominio público. Traducción propia
+== EN
+The leisure class stands at the head of the social structure in point of reputability; and its manner of life and its standards of worth therefore afford the norm of reputability for the community. The observance of these standards, in some degree of approximation, becomes incumbent upon all classes lower in the scale.
+
+In modern civilized communities the lines of demarcation between social classes have grown vague and transient, and wherever this happens the norm of reputability imposed by the upper class extends its coercive influence with but slight hindrance down through the social structure to the lowest strata. The result is that the members of each stratum accept as their ideal of decency the scheme of life in vogue in the next higher stratum, and bend their energies to live up to that ideal. On pain of forfeiting their good name and their self-respect in case of failure, they must conform to the accepted code, at least in appearance.
+
+The basis on which good repute in any highly organized industrial community ultimately rests is pecuniary strength; and the means of showing pecuniary strength, and so of gaining or retaining a good name, are leisure and a conspicuous consumption of goods.
+
+From the foregoing survey of the growth of conspicuous leisure and consumption, it appears that the utility of both alike for the purposes of reputability lies in the element of waste that is common to both. In the one case it is a waste of time and effort, in the other it is a waste of goods. Both are methods of demonstrating the possession of wealth, and the two are conventionally accepted as equivalents.
+
+The means of communication and the mobility of the population now expose the individual to the observation of many persons who have no other means of judging of his reputability than the display of goods (and perhaps of breeding) which he is able to make while he is under their direct observation.
+== ES
+La clase ociosa encabeza la estructura social en cuanto a reputación; y su modo de vida y sus criterios de valor proporcionan, por lo tanto, la norma de reputación para la comunidad. Observar esos criterios, con cierto grado de aproximación, se vuelve obligatorio para todas las clases inferiores de la escala.
+
+En las comunidades civilizadas modernas, las líneas que separan las clases sociales se han vuelto vagas y transitorias, y dondequiera que esto ocurre, la norma de reputación impuesta por la clase alta extiende su influencia coercitiva, casi sin obstáculos, a través de la estructura social hasta los estratos más bajos. El resultado es que los miembros de cada estrato aceptan como ideal de decoro el modo de vida en boga en el estrato inmediatamente superior y dedican sus energías a estar a la altura de ese ideal. So pena de perder su buen nombre y el respeto por sí mismos si fracasan, deben ajustarse al código aceptado, al menos en apariencia.
+
+La base sobre la que descansa en última instancia la buena reputación en toda comunidad industrial muy organizada es la fortaleza económica; y los medios de mostrarla, y así de obtener o conservar un buen nombre, son el ocio y un consumo ostensible de bienes.
+
+Del examen anterior del crecimiento del ocio y el consumo ostensibles se desprende que la utilidad de ambos para los fines de la reputación reside en el elemento de derroche que les es común. En un caso es un derroche de tiempo y esfuerzo; en el otro, un derroche de bienes. Ambos son métodos para demostrar que se posee riqueza, y por convención se aceptan como equivalentes.
+
+Los medios de comunicación y la movilidad de la población exponen ahora al individuo a la observación de muchas personas que no tienen otro medio de juzgar su reputación que la exhibición de bienes (y quizá de buena crianza) que él pueda hacer mientras está bajo su observación directa.
+== GLOSARIO
+leisure=ocio; stands=está; head=cabeza; structure=estructura; reputability=reputación; manner=modo; standards=criterios; worth=valor; afford=proporcionan; norm=norma; observance=cumplimiento; degree=grado; approximation=aproximación; becomes=se vuelve; incumbent=obligatorio; upon=para, sobre; lower=inferiores; scale=escala; civilized=civilizadas; demarcation=demarcación; grown=se han vuelto; vague=vagas; transient=transitorias; wherever=dondequiera que; imposed=impuesta; upper=alta; extends=extiende; coercive=coercitiva; slight=leve; hindrance=obstáculo; lowest=más bajos; strata=estratos; stratum=estrato; ideal=ideal; decency=decoro; scheme=esquema; vogue=boga; bend=dedican; energies=energías; forfeiting=perder; self-respect=respeto por sí mismos; failure=fracaso; conform=ajustarse; accepted=aceptado; code=código; appearance=apariencia; basis=base; repute=reputación; organized=organizada; ultimately=en última instancia; rests=descansa; pecuniary=económica; strength=fortaleza; means=medios; gaining=obtener; retaining=conservar; conspicuous=ostensible, llamativo; consumption=consumo; goods=bienes; foregoing=anterior; survey=repaso; growth=crecimiento; utility=utilidad; alike=por igual; purposes=fines; lies=reside; waste=derroche; effort=esfuerzo; demonstrating=demostrar; possession=posesión; wealth=riqueza; conventionally=por convención; equivalents=equivalentes; mobility=movilidad; expose=exponen; individual=individuo; observation=observación; judging=juzgar; display=exhibición; breeding=buena crianza; direct=directa
+== VOCABULARIO
+conspicuous | kənˈspɪkjuəs | adjetivo | C2 | conspicuously | llamativo, ostensible | He wore a conspicuous gold watch. = Llevaba un llamativo reloj de oro. | noticeable | discreet
+incumbent upon | ɪnˈkʌmbənt əˌpɑn | expresión | C2 | incumbent on | que obliga a, que corresponde a | It is incumbent upon us to tell the truth. = Nos corresponde decir la verdad. | obligatory for
+in vogue | ɪn ˈvoʊɡ | expresión | C1 | | en boga, de moda | This style is in vogue again. = Este estilo está otra vez en boga. | fashionable | out of fashion
+live up to | ˌlɪv ˈʌp tə | phrasal verb | C1 | lives up to, lived up to, living up to | estar a la altura de | The film lived up to its reputation. = La película estuvo a la altura de su fama. | match | fall short of
+forfeit | ˈfɔrfɪt | verbo | C2 | forfeits, forfeited, forfeiting | perder (un derecho) como castigo | He forfeited his place on the team. = Perdió su lugar en el equipo. | lose | gain
+ultimately | ˈʌltəmətli | adverbio | C1 | | en última instancia | The decision is ultimately yours. = En última instancia, la decisión es suya. | in the end | initially | No significa «últimamente», que es «lately».
+hindrance | ˈhɪndrəns | sustantivo | C2 | hindrances | obstáculo, estorbo | The noise was a hindrance to our work. = El ruido fue un obstáculo para nuestro trabajo. | obstacle | help
+== ORACIONES
+circunstancia | On pain of forfeiting their good name and their self-respect in case of failure, | «On pain of»: so pena de. Anuncia el castigo antes que la obligación.
+sujeto | they | Los miembros de cada estrato.
+verbo | must conform to | «Conform to»: ajustarse a.
+objeto | the accepted code,
+inciso | at least in appearance. | Matiz irónico: basta con parecer.
+= So pena de perder su buen nombre y el respeto por sí mismos si fracasan, deben ajustarse al código aceptado, al menos en apariencia.
+~ En dolor de perder su buen nombre y su auto-respeto en caso de falla, ellos deben conformar al código aceptado.
+> «On pain of» es una fórmula jurídica fija; «pain» conserva ahí su sentido antiguo de «pena». «Conform» no equivale a «conformarse», que es resignarse.
+
+circunstancia | From the foregoing survey of the growth of conspicuous leisure and consumption, | «Foregoing»: que precede.
+sujeto | it | Sujeto vacío: anuncia la cláusula con «that».
+verbo | appears
+subordinada | that the utility of both alike for the purposes of reputability lies in the element of waste that is common to both. | Es el sujeto real de «appears».
+- conector | that
+- sujeto | the utility of both alike for the purposes of reputability
+- verbo | lies in
+- complemento | the element of waste that is common to both
+= Del examen anterior del crecimiento del ocio y el consumo ostensibles se desprende que la utilidad de ambos para los fines de la reputación reside en el elemento de derroche que les es común.
+~ Desde la anterior encuesta del crecimiento, ello aparece que la utilidad de ambos igualmente miente en el elemento de desperdicio.
+> «It appears that» es impersonal y cauteloso: «se desprende que», «parece que». «Lies in» viene de «lie» (yacer, residir), no de «lie» (mentir). «Survey» es aquí un repaso, no una encuesta.
+== PREGUNTAS
+[tesis|seleccion] Which sentence best expresses Veblen's argument?
+People consume visibly in order to show wealth and gain reputation.
+Wasting goods is the best way to become rich.
+Leisure has disappeared from industrial societies.
+Only the upper class cares about its good name.
+> El tercer párrafo lo formula: la base de la reputación es la fortaleza económica, y el consumo la muestra.
+
+[evidencia|seleccion] "They must conform to the accepted code, at least in appearance." This statement is:
+an interpretation of social behavior
+a measured result
+a quotation from a survey
+a methodological note
+> Veblen no presenta datos: interpreta conductas. Es propio del ensayo teórico.
+
+[logica|seleccion] In "its standards of worth therefore afford the norm of reputability", "therefore" links the norm to:
+the position of the leisure class at the top
+the low prices of goods
+the mobility of the population
+the waste of time
+> La norma es consecuencia de encabezar la estructura social.
+
+[termino|seleccion] "Conspicuous consumption" refers to spending that is:
+meant to be seen by others
+hidden from the neighbors
+necessary for survival
+controlled by the state
+> «Conspicuous» es lo que salta a la vista. El concepto sigue vigente en el estudio del consumidor y de las marcas de lujo.
+
+[inferir|seleccion] "The norm of reputability (...) extends its coercive influence with but slight hindrance." "Hindrance" most likely means:
+obstacle
+help
+money
+speed
+> «But slight» = apenas ligero. Una influencia que se extiende hasta los estratos más bajos encuentra pocos obstáculos.
+
+[sintaxis|seleccion] What is the main verb in the sentence that begins "The basis on which good repute..."?
+is
+rests
+organized
+showing
+> «Rests» pertenece a la cláusula «on which good repute... rests». El verbo principal es «is»: The basis... is pecuniary strength.
+
+[cautela|seleccion] Which expression presents a conclusion with caution?
+it appears that
+they must conform
+the result is that
+the basis is
+> «It appears that» introduce la conclusión como algo que se desprende de lo examinado.
+
+[pasiva|seleccion] "The two are conventionally accepted as equivalents." The adverb tells us that the equivalence:
+depends on social agreement
+is a mathematical fact
+was invented by the author
+is illegal
+> «Conventionally»: por convención social.
+
+[nominal|seleccion] "The observance of these standards becomes incumbent upon all classes." With a verb, this means:
+All classes are obliged to observe these standards.
+All classes watch these standards from a distance.
+No class has any standards.
+The standards observe all classes.
+> observe (cumplir) → observance. «Observation» viene del otro sentido: mirar.
+>> «Incumbent upon» es muy formal: algo que obliga a alguien.
+
+[parafrasis|redactar] Paraphrase without copying: "Both are methods of demonstrating the possession of wealth."
+palabras: 6-28
+idea: rich, wealth, wealthy, money, riches
+idea: show, shows, prove, display, ways, way, signal, reveal
+modelo: Leisure and spending are two ways to show other people that one is rich.
+fuente: Both are methods of demonstrating the possession of wealth
+> Deshacer la nominalización ayuda: «the possession of wealth» → «that one is rich».
+
+[resumen|redactar] Summarize the whole passage in one or two sentences (20 to 45 words).
+palabras: 20-45
+idea: upper, higher, leisure, top, rich
+idea: imitate, copy, follow, adopt, conform, accept, imitates, ideal
+idea: goods, consumption, consume, spending, spend, buy
+modelo: The upper class sets the standards that every other class tries to follow. Because reputation depends on wealth, people show it through leisure and, increasingly, through the visible consumption of goods.
+> Incluya las tres piezas: quién fija la norma, quién la sigue y cómo se demuestra.

@@ -6,17 +6,20 @@ function persona(): array {
     if (!puede('admin')) no_existe();
     return fila('SELECT * FROM usuarios WHERE id=? AND espacio_id=?', [$id, yo()['espacio_id']]) ?? no_existe();
 }
+/** La lectura académica se configura aparte: cambiar una sección no toca la otra. */
+function opciones_de(bool $acad): array { return array_filter(opciones(), fn($k) => str_starts_with($k, 'acad_') === $acad, ARRAY_FILTER_USE_KEY); }
 function ruta_configuracion() {
-    $u = persona();
-    vista('configuracion', ['titulo' => t('Configuración del aprendizaje'), 'u' => $u, 'ajena' => $u['id'] != yo()['id'],
+    $u = persona(); $acad = dato('seccion') === 'academico';
+    if ($acad && $u['grupo'] === 'ninos') no_existe();
+    vista('configuracion', ['titulo' => $acad ? t('Configuración de la lectura académica') : t('Configuración del aprendizaje'), 'acad' => $acad, 'ops' => opciones_de($acad), 'u' => $u, 'ajena' => $u['id'] != yo()['id'],
         'perfiles' => filas('SELECT * FROM perfiles WHERE usuario_id=? ORDER BY id', [$u['id']]), 'valores' => valores_perfil((int) $u['perfil_id']),
         'versiones' => filas('SELECT id,creado FROM perfil_versiones WHERE perfil_id=? ORDER BY id DESC LIMIT 30', [$u['perfil_id']])]);
 }
 function ruta_config_guardar() {
-    $u = persona(); $n = [];
-    foreach (opciones() as $k => $o) $n[$k] = limpiar_valor($o, $_POST['o'][$k] ?? null);
+    $u = persona(); $n = []; $acad = dato('seccion') === 'academico';
+    foreach (opciones_de($acad) as $k => $o) $n[$k] = limpiar_valor($o, $_POST['o'][$k] ?? null);
     guardar_perfil((int) $u['perfil_id'], $n);
-    aviso(t('Configuración guardada.')); ir('configuracion', $u['id'] != yo()['id'] ? ['persona' => $u['id']] : []);
+    aviso(t('Configuración guardada.')); ir('configuracion', ($u['id'] != yo()['id'] ? ['persona' => $u['id']] : []) + ($acad ? ['seccion' => 'academico'] : []));
 }
 function ruta_perfil() {
     $u = persona(); $uid = (int) $u['id']; $acc = opcion('accion', ['usar', 'crear', 'renombrar', 'borrar', 'restaurar'], 'usar');

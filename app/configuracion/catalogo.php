@@ -32,4 +32,19 @@ return [
  'fuente'            => ['Letra', 'Letra de los textos', '', 'una', ['auto' => 'Recomendada para la edad', 'literata' => 'Literata: libro digital', 'garamond' => 'EB Garamond: libro clásico', 'source' => 'Source Sans: moderna, sin remates', 'atkinson' => 'Atkinson Hyperlegible: letras fáciles de distinguir', 'andika' => 'Andika: para quienes aprenden a leer'], 'auto'],
  'fuente_app'        => ['Letra', 'Letra de la aplicación', 'Menús, botones y explicaciones.', 'una', ['andika' => 'Andika', 'source' => 'Source Sans', 'atkinson' => 'Atkinson Hyperlegible'], 'andika'],
  'letra'             => ['Letra', 'Tamaño de la letra al leer', '', 'una', ['normal' => 'Normal', 'grande' => 'Grande', 'enorme' => 'Muy grande'], 'normal'],
+
+ // Lectura académica: configuración propia. Las claves empiezan con acad_ y se editan en su propia pantalla.
+ 'acad_activo'       => ['Módulo', 'Activar la lectura académica', 'Si la desactiva, desaparece del menú y de las sesiones.', 'si_no', null, true],
+ 'acad_nivel'        => ['Módulo', 'Dificultad', 'Nivel de inglés de los textos que aparecen primero. No cambia su nivel general.', 'una', ['B1' => 'B1', 'B2' => 'B2', 'C1' => 'C1', 'C2' => 'C2'], 'B2'],
+ 'acad_escalones'    => ['Módulo', 'Clase de texto', 'Si no marca ninguna, se incluyen todas.', 'varias', 'escalones', []],
+ 'acad_disciplinas'  => ['Módulo', 'Disciplinas', 'Si no marca ninguna, se incluyen todas.', 'varias', 'disciplinas', []],
+ 'acad_tipos'        => ['Módulo', 'Tipos de documento', 'Si no marca ninguno, se incluyen todos.', 'varias', 'documentos', []],
+ 'acad_extension'    => ['Lectura', 'Extensión de cada lectura', 'Los documentos largos se dividen en partes de este tamaño.', 'una', ['corta' => 'Partes de unas 400 palabras', 'media' => 'Partes de unas 800 palabras', 'completa' => 'Documento completo'], 'media'],
+ 'acad_traduccion'   => ['Lectura', 'Traducción', '', 'una', ['demanda' => 'Cuando la pida', 'siempre' => 'Siempre visible', 'nunca' => 'No disponible'], 'demanda'],
+ 'acad_vocabulario'  => ['Lectura', 'Palabras nuevas por texto', 'Máximo de palabras clave subrayadas que todavía no conoce.', 'numero', ['min' => 0, 'max' => 60], 12],
+ 'acad_inferir'      => ['Lectura', 'Deducir antes de ver el significado', 'Al tocar una palabra, primero invita a deducirla por el contexto.', 'si_no', null, true],
+ 'acad_ejercicios'   => ['Ejercicios', 'Tipos de ejercicio', 'Si no marca ninguno, se incluyen todos.', 'varias', 'habilidades_acad', []],
+ 'acad_preguntas'    => ['Ejercicios', 'Ejercicios por lectura', '', 'numero', ['min' => 1, 'max' => 25], 10],
+ 'acad_analisis'     => ['Análisis', 'Análisis gramatical', 'Estructura de oraciones complejas y rasgos del lenguaje académico.', 'una', ['completo' => 'Con explicaciones', 'basico' => 'Solo la estructura', 'no' => 'No mostrar'], 'completo'],
+ 'acad_profundidad'  => ['Análisis', 'Profundidad de las explicaciones', '', 'una', ['breve' => 'Breve', 'amplia' => 'Amplia'], 'amplia'],
 ];

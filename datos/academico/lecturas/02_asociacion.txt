@@ -1,0 +1,114 @@
+titulo: When Two Things Rise Together
+nivel: B2
+grupo: adolescentes
+tipo: academico
+doc: ensayo
+disciplina: Estadística
+escalon: introductorio
+origen: propio
+referencia: Texto didáctico propio de esta aplicación
+licencia: Texto propio
+== EN
+In many cities, ice cream sales and swimming accidents rise in the same months. Nobody concludes that ice cream is dangerous. Both are driven by a third factor, hot weather, which sends people to the shops and to the water at the same time. The example is simple, but the mistake it warns against is not: an association between two variables does not, by itself, show that one causes the other.
+
+When researchers observe such an association, at least three explanations should be considered. First, A may cause B. Second, B may cause A; for instance, people who feel unwell might stop exercising, rather than feeling unwell because they do not exercise. Third, a confounding variable may be responsible for both. Coincidence is also possible, particularly when samples are small or when a great many comparisons are made.
+
+How, then, can causation be established? The strongest evidence usually comes from experiments in which participants are assigned to groups at random. Random assignment tends to balance the groups, so that any later difference is likely to be due to the treatment. Many important questions, however, cannot be studied in this way. It would be neither ethical nor practical to assign children to poverty in order to measure its effects.
+
+Observational studies are therefore indispensable, although their conclusions need to be worded with care. Authors write that a habit “is associated with” an outcome, or that their results “are consistent with” an explanation. Such caution is not weakness. It tells the reader exactly how far the evidence goes, and where interpretation begins.
+== ES
+En muchas ciudades, las ventas de helados y los accidentes de natación aumentan en los mismos meses. Nadie concluye que el helado sea peligroso. Ambos dependen de un tercer factor, el calor, que lleva a la gente a las tiendas y al agua al mismo tiempo. El ejemplo es sencillo, pero el error del que advierte no lo es: una asociación entre dos variables no demuestra, por sí sola, que una cause la otra.
+
+Cuando los investigadores observan una asociación así, deben considerarse al menos tres explicaciones. Primero, A puede causar B. Segundo, B puede causar A; por ejemplo, tal vez las personas que se sienten mal dejan de hacer ejercicio, en lugar de sentirse mal por no hacerlo. Tercero, una variable de confusión puede ser responsable de ambas. También es posible la coincidencia, sobre todo cuando las muestras son pequeñas o cuando se hacen muchísimas comparaciones.
+
+¿Cómo puede, entonces, establecerse la causalidad? La evidencia más sólida suele provenir de experimentos en los que los participantes se asignan a los grupos al azar. La asignación aleatoria tiende a equilibrar los grupos, de modo que cualquier diferencia posterior probablemente se deba al tratamiento. Sin embargo, muchas preguntas importantes no pueden estudiarse de esta manera. No sería ni ético ni práctico asignar niños a la pobreza para medir sus efectos.
+
+Los estudios observacionales son, por lo tanto, indispensables, aunque sus conclusiones deben redactarse con cuidado. Los autores escriben que un hábito «se asocia con» un resultado, o que sus resultados «son compatibles con» una explicación. Esa cautela no es debilidad. Le dice al lector exactamente hasta dónde llega la evidencia y dónde empieza la interpretación.
+== GLOSARIO
+sales=ventas; swimming=natación; rise=aumentar; nobody=nadie; concludes=concluye; dangerous=peligroso; driven=impulsados; weather=clima; warns=advierte; mistake=error; association=asociación; causes=causa; observe=observar; least=menos; explanations=explicaciones; considered=considerarse; unwell=mal (de salud); stop=dejar de; exercising=hacer ejercicio; feeling=sentirse; confounding=de confusión; responsible=responsable; coincidence=coincidencia; particularly=sobre todo; established=establecerse; assigned=asignados; random=azar; assignment=asignación; tends=tiende; balance=equilibrar; later=posterior; due=debido; treatment=tratamiento; neither=ni; nor=ni; ethical=ético; poverty=pobreza; observational=observacionales; indispensable=indispensables; worded=redactadas; care=cuidado; habit=hábito; outcome=resultado; caution=cautela; weakness=debilidad; exactly=exactamente; begins=empieza
+== ORACIONES
+sujeto | an association between two variables | El núcleo es «association»; «between two variables» lo precisa.
+verbo | does not, | El verbo queda partido por el inciso.
+inciso | by itself, | «Por sí sola»: limita la afirmación.
+verbo | show
+subordinada | that one causes the other. | Cláusula que funciona como objeto de «show».
+- conector | that
+- sujeto | one
+- verbo | causes
+- objeto | the other
+= Una asociación entre dos variables no demuestra, por sí sola, que una cause la otra.
+~ Una asociación entre dos variables no hace, por ella misma, mostrar que una causa la otra.
+> «Does» no significa «hace»: es el auxiliar de la negación. El inciso separa el auxiliar del verbo principal, algo habitual en la escritura académica.
+
+sujeto | Random assignment
+verbo | tends to balance | «Tends to» rebaja la afirmación: suele, pero no siempre.
+objeto | the groups,
+conector | so that | Introduce la consecuencia.
+sujeto | any later difference
+verbo | is likely to be | «Be likely to» expresa probabilidad.
+complemento | due to the treatment.
+= La asignación aleatoria tiende a equilibrar los grupos, de modo que cualquier diferencia posterior probablemente se deba al tratamiento.
+~ La asignación al azar tiende a balancear los grupos, así que cualquier más tarde diferencia es probable ser debido al tratamiento.
+> «Is likely to be» no tiene equivalente literal: en español se usa «probablemente» con el verbo. Son dos marcas de cautela en una sola oración.
+== PREGUNTAS
+[tesis|seleccion] What is the author's central claim?
+An association alone is not proof of causation.
+Ice cream should be sold away from the water.
+Observational studies are useless.
+Experiments can answer every question.
+> La tesis cierra el primer párrafo, después del ejemplo.
+
+[evidencia|seleccion] In paragraph 1, the ice cream example works as:
+an illustration of the claim
+the main result of a study
+a counterargument
+a definition
+> Es un ejemplo que prepara la afirmación general.
+
+[termino|seleccion] A "confounding variable" is one that:
+influences both of the variables being studied
+is measured twice
+has no effect on anything
+is always impossible to detect
+> El calor del primer párrafo es un ejemplo: influye en las ventas y en los accidentes.
+
+[logica|seleccion] "Observational studies are therefore indispensable." What does "therefore" express?
+a consequence
+a contrast
+an example
+a condition
+> Como muchas preguntas no admiten experimentos, la consecuencia es que se necesitan estudios observacionales.
+
+[cautela|seleccion] Which phrase is the most cautious?
+The results are consistent with this explanation.
+The results prove this explanation.
+This explanation is a fact.
+The results clearly demonstrate this explanation.
+> «Consistent with» significa que los datos no la contradicen, no que la demuestran.
+>> En una escala de certeza, «prove» afirma todo; «demonstrate» y «show», mucho; «suggest» e «indicate», algo; «be consistent with», solo que no hay contradicción.
+
+[sintaxis|seleccion] In "the mistake it warns against is not", what is missing after "not"?
+simple
+a mistake
+dangerous
+an example
+> Se omite para no repetir: «The example is simple, but the mistake (...) is not (simple)».
+
+[nominal|completar] Complete with the noun from "assign": "Random ___ tends to balance the groups."
+assignment
+> assign → assignment.
+
+[parafrasis|redactar] Paraphrase without copying: "Random assignment tends to balance the groups."
+palabras: 6-25
+idea: chance, random, randomly
+idea: similar, equal, comparable, balanced, alike, even
+modelo: When people are placed in groups by chance, the groups usually end up being similar.
+fuente: Random assignment tends to balance the groups.
+> Mantenga la cautela del original: «tends to» equivale a «usually», no a «always».
+
+[resumen|redactar] Summarize paragraph 2 in one sentence (12 to 30 words).
+palabras: 12-30
+idea: association, associated, relationship, link, linked, correlation, related
+idea: explanation, explanations, explained, reasons, cause, causes, caused
+modelo: An association may arise because either variable causes the other, because a third factor affects both, or simply by coincidence.
+> Las tres explicaciones caben en una sola oración si usa «either» y «or».

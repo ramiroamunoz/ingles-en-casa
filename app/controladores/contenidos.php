@@ -6,31 +6,35 @@ function lista_temas(): array { return array_column(filas('SELECT id,nombre FROM
 function ruta_contenidos() {
     $e = opcion('estado', ['borrador', 'publicado', 'archivado'], '');
     vista('contenidos', ['titulo' => t('Contenidos'), 'estado' => $e, 'lista' => filas('SELECT x.*,t.nombre AS tema,(SELECT COUNT(*) FROM ejercicios j WHERE j.texto_id=x.id AND j.activo=1) AS preguntas FROM textos x LEFT JOIN temas t ON t.id=x.tema_id WHERE '
-        . mi_espacio('x') . ($e ? ' AND x.estado=?' : " AND x.estado<>'archivado'") . ' ORDER BY x.modificado DESC,x.id DESC LIMIT 500', $e ? [$e] : [])]);
+        . mi_texto('x') . ($e ? ' AND x.estado=?' : " AND x.estado<>'archivado'") . ' ORDER BY x.modificado DESC,x.id DESC LIMIT 500', $e ? [$e] : [])]);
 }
 function ruta_texto() {
     $id = numero('id');
-    $x = $id ? texto_editable($id) : ['id' => 0, 'titulo' => '', 'nivel' => 'A2', 'grupo' => 'adolescentes', 'tipo' => 'relato', 'tema_id' => '', 'cuerpo' => '', 'traduccion' => '', 'glosario' => '', 'dibujos' => '', 'portada' => '', 'origen' => 'propio', 'autor' => '', 'licencia' => '', 'referencia' => '', 'estado' => 'borrador'];
+    $x = $id ? texto_editable($id) : ['id' => 0, 'titulo' => '', 'nivel' => 'A2', 'grupo' => 'adolescentes', 'tipo' => 'relato', 'tema_id' => '', 'cuerpo' => '', 'traduccion' => '', 'glosario' => '', 'dibujos' => '', 'portada' => '', 'origen' => 'propio', 'autor' => '', 'licencia' => '', 'referencia' => '', 'estado' => 'borrador', 'modulo' => dato('modulo') === 'academico' ? 'academico' : 'general', 'doc' => 'articulo', 'disciplina_id' => '', 'escalon' => 'intermedio', 'bibliografia' => '', 'propietario_id' => null];
     ver_texto($x);
 }
 function ver_texto(array $x): void {
-    $id = (int) $x['id'];
-    vista('texto', ['titulo' => $id ? $x['titulo'] : t('Texto nuevo'), 'x' => $x, 'temas' => lista_temas(), 'entradas' => $id ? entradas_de_texto($id) : [],
+    $id = (int) $x['id']; $x['oraciones'] ??= $id ? oraciones_a_texto(oraciones_de($id)) : '';
+    vista('texto', ['disciplinas' => lista_disciplinas(), 'titulo' => $id ? $x['titulo'] : t('Texto nuevo'), 'x' => $x, 'temas' => lista_temas(), 'entradas' => $id ? entradas_de_texto($id) : [],
         'preguntas' => $id ? array_map('leer_ejercicio', filas('SELECT * FROM ejercicios WHERE texto_id=? AND activo=1 ORDER BY orden,id', [$id])) : []]);
 }
 function ruta_texto_guardar() {
     $id = numero('id'); $viejo = $id ? texto_editable($id) : null; $tema = numero('tema_id');
     $d = ['titulo' => dato('titulo', 160), 'nivel' => opcion('nivel', NIVELES, 'A2'), 'grupo' => opcion('grupo', array_keys(GRUPOS), 'adolescentes'),
         'tipo' => opcion('tipo', array_keys(TIPOS_TEXTO), 'relato'), 'tema_id' => isset(lista_temas()[$tema]) ? $tema : null,
-        'cuerpo' => dato('cuerpo', 60000), 'traduccion' => dato('traduccion', 80000), 'glosario' => dato('glosario', 8000), 'dibujos' => dato('dibujos', 2000), 'portada' => opcion('portada', array_keys(PORTADAS), ''),
-        'origen' => opcion('origen', array_keys(ORIGENES), 'propio'), 'autor' => dato('autor', 160), 'licencia' => dato('licencia', 160), 'referencia' => dato('referencia', 2000)];
-    $error = '';
+        'cuerpo' => dato('cuerpo', 200000), 'traduccion' => dato('traduccion', 200000), 'glosario' => dato('glosario', 8000), 'dibujos' => dato('dibujos', 2000), 'portada' => opcion('portada', array_keys(PORTADAS), ''),
+        'origen' => opcion('origen', array_keys(ORIGENES), 'propio'), 'autor' => dato('autor', 160), 'licencia' => dato('licencia', 160), 'referencia' => dato('referencia', 2000),
+        'modulo' => $viejo && $viejo['propietario_id'] ? 'academico' : opcion('modulo', ['general', 'academico'], 'general'), 'doc' => opcion('doc', array_keys(DOCUMENTOS), ''), 'escalon' => opcion('escalon', array_keys(ESCALONES), ''), 'disciplina_id' => isset(lista_disciplinas()[numero('disciplina_id')]) ? numero('disciplina_id') : null, 'bibliografia' => dato('bibliografia', 200000)];
+    if ($d['modulo'] === 'general') $d = ['doc' => '', 'escalon' => '', 'disciplina_id' => null] + $d; elseif ($d['doc'] === '') $d['doc'] = 'articulo';
+    $error = ''; $or = [];
     if ($d['titulo'] === '' || $d['cuerpo'] === '') $error = t('Escriba el título y el texto en inglés.');
     elseif ($d['traduccion'] !== '' && count(parrafos($d['traduccion'])) !== count(parrafos($d['cuerpo'])))
         $error = t('El texto tiene %d párrafos y la traducción %d. Deben coincidir; sepárelos con una línea en blanco.', count(parrafos($d['cuerpo'])), count(parrafos($d['traduccion'])));
-    if ($error) { aviso($error, 'mal'); ver_texto($d + ['id' => $id, 'estado' => $viejo['estado'] ?? 'borrador']); return; }
+    else try { $or = interpretar_oraciones(dato('oraciones', 60000), $d['cuerpo']); } catch (RuntimeException $ex) { $error = $ex->getMessage(); }
+    if ($error) { aviso($error, 'mal'); ver_texto($d + ['oraciones' => dato('oraciones', 60000), 'propietario_id' => $viejo['propietario_id'] ?? null, 'id' => $id, 'estado' => $viejo['estado'] ?? 'borrador']); return; }
     $d['palabras'] = contar_palabras($d['cuerpo']);
     if ($id) actualizar('textos', $d, $id); else $id = insertar('textos', $d + ['espacio_id' => espacio_para_crear()]);
+    guardar_oraciones($id, $or); if ($d['modulo'] === 'academico' && (!$viejo || $viejo['cuerpo'] !== $d['cuerpo'])) vincular_vocabulario($id);
     aviso(t('Texto guardado.')); ir('texto', ['id' => $id]);
 }
 function ruta_texto_estado() {
@@ -98,7 +102,7 @@ function entrada_editable(int $id): array { $n = fila('SELECT * FROM entradas WH
 function ruta_entrada() {
     $id = numero('id');
     vista('entrada', ['titulo' => $id ? t('Editar palabra') : t('Palabra nueva'), 'texto' => numero('texto'), 'n' => $id ? entrada_editable($id)
-        : ['id' => 0, 'termino' => dato('termino', 80), 'ipa' => '', 'clase' => '', 'nivel' => 'A2', 'tipo' => 'palabra', 'formas' => '[]', 'sinonimos' => '', 'antonimos' => '', 'nota' => '', 'acepciones' => [], 'uso' => '', 'estructura' => '', 'correcciones' => []]]);
+        : ['id' => 0, 'termino' => dato('termino', 80), 'ipa' => '', 'clase' => '', 'nivel' => 'A2', 'tipo' => 'palabra', 'formas' => '[]', 'sinonimos' => '', 'antonimos' => '', 'nota' => '', 'acepciones' => [], 'uso' => '', 'estructura' => '', 'academica' => '', 'funcion' => '', 'correcciones' => []]]);
 }
 function ruta_entrada_guardar() {
     $id = numero('id'); if ($id) entrada_editable($id);
@@ -120,7 +124,7 @@ function ruta_entrada_guardar() {
     foreach (explode("\n", dato('correcciones', 4000)) as $l)
         if (preg_match('/^(.+?)\s*=>\s*([^|]+?)\s*(?:\|\s*(.*))?$/u', trim($l), $m)) $co[] = ['incorrecta' => mb_substr($m[1], 0, 400), 'correcta' => mb_substr($m[2], 0, 400), 'explicacion' => mb_substr($m[3] ?? '', 0, 400)];
     $d = ['termino' => $term, 'ipa' => dato('ipa', 100), 'clase' => dato('clase', 40), 'nivel' => opcion('nivel', NIVELES, 'A2'), 'tipo' => opcion('tipo', ['palabra', 'phrasal', 'expresion', 'conector'], 'palabra'),
-        'formas' => json_encode($formas, JSON_UNESCAPED_UNICODE), 'sinonimos' => dato('sinonimos'), 'antonimos' => dato('antonimos'), 'uso' => opcion('uso', ['S', 'I', 'N'], ''), 'estructura' => dato('estructura', 200), 'nota' => dato('nota', 2000)];
+        'formas' => json_encode($formas, JSON_UNESCAPED_UNICODE), 'sinonimos' => dato('sinonimos'), 'antonimos' => dato('antonimos'), 'uso' => opcion('uso', ['S', 'I', 'N'], ''), 'estructura' => dato('estructura', 200), 'academica' => opcion('academica', array_keys(CATEGORIAS_ACAD), ''), 'funcion' => dato('funcion'), 'nota' => dato('nota', 2000)];
     $esp = $id ? valor('SELECT espacio_id FROM entradas WHERE id=?', [$id]) : espacio_para_crear();
     $rep = valor('SELECT id FROM entradas WHERE termino=? AND activo=1 AND id<>? AND espacio_id <=> ?', [$term, $id, $esp]);
     if ($term === '' || !$ac || $rep) {
@@ -174,7 +178,8 @@ function ruta_texto_duplicar() {
         $c = array_diff_key($x, array_flip(['id', 'creado', 'modificado'])); $c['titulo'] = mb_substr($x['titulo'], 0, 150) . ' (2)'; $c['estado'] = 'borrador';
         $n = insertar('textos', $c);
         consulta('INSERT INTO texto_entradas (texto_id,entrada_id) SELECT ?,entrada_id FROM texto_entradas WHERE texto_id=?', [$n, $x['id']]);
-        consulta('INSERT INTO ejercicios (texto_id,uso,tipo,habilidad,nivel,enunciado,datos,explicacion,orden) SELECT ?,uso,tipo,habilidad,nivel,enunciado,datos,explicacion,orden FROM ejercicios WHERE texto_id=? AND activo=1', [$n, $x['id']]);
+        consulta('INSERT INTO ejercicios (texto_id,uso,tipo,habilidad,nivel,enunciado,datos,explicacion,orden,generado) SELECT ?,uso,tipo,habilidad,nivel,enunciado,datos,explicacion,orden,generado FROM ejercicios WHERE texto_id=? AND activo=1', [$n, $x['id']]);
+        consulta('INSERT INTO oraciones (texto_id,orden,partes,traduccion,literal,explicacion) SELECT ?,orden,partes,traduccion,literal,explicacion FROM oraciones WHERE texto_id=?', [$n, $x['id']]);
         return $n;
     });
     aviso(t('Se creó una copia como borrador.')); ir('texto', ['id' => $n]);

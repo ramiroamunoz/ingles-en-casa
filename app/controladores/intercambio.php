@@ -13,9 +13,9 @@ function ruta_personal_importar() {
 function ruta_intercambio() { vista('intercambio', ['titulo' => t('Importar y exportar')]); }
 function ruta_exportar() {
     $q = opcion('que', ['texto', 'textos', 'vocabulario', 'ejercicios'], 'vocabulario');
-    if ($q === 'texto') { $x = fila('SELECT x.* FROM textos x WHERE x.id=? AND ' . mi_espacio('x'), [numero('id')]) ?? no_existe();
+    if ($q === 'texto') { $x = fila('SELECT x.* FROM textos x WHERE x.id=? AND ' . mi_texto('x'), [numero('id')]) ?? no_existe();
         descargar(exportar_lectura((int) $x['id']), trim(preg_replace('/[^a-z0-9]+/', '-', strtolower(iconv('UTF-8', 'ASCII//TRANSLIT//IGNORE', $x['titulo']) ?: 'texto')), '-') . '.txt', 'text/plain; charset=utf-8'); }
-    if ($q === 'textos') descargar(implode(CORTE, array_map(fn($i) => trim(exportar_lectura((int) $i)), columna("SELECT id FROM textos x WHERE estado<>'archivado' AND " . mi_espacio('x') . ' ORDER BY nivel,titulo'))) . "\n", 'lecturas.txt', 'text/plain; charset=utf-8');
+    if ($q === 'textos') descargar(implode(CORTE, array_map(fn($i) => trim(exportar_lectura((int) $i)), columna("SELECT id FROM textos x WHERE estado<>'archivado' AND propietario_id IS NULL AND " . mi_espacio('x') . ' ORDER BY nivel,titulo'))) . "\n", 'lecturas.txt', 'text/plain; charset=utf-8');
     if ($q === 'ejercicios') descargar(exportar_practicas(numero('categoria') ?: null), 'ejercicios.txt', 'text/plain; charset=utf-8');
     descargar(exportar_vocabulario(opcion('tipo', ['palabra', 'phrasal', 'expresion', 'conector'], '')), 'vocabulario.csv', 'text/csv; charset=utf-8');
 }

@@ -1,0 +1,119 @@
+titulo: How a Research Article Is Built
+nivel: B1
+grupo: adolescentes
+tipo: academico
+doc: capitulo
+disciplina: Métodos de investigación
+escalon: introductorio
+origen: propio
+referencia: Texto didáctico propio de esta aplicación
+licencia: Texto propio
+== EN
+Most research articles follow the same plan, and knowing that plan makes them much easier to read. The title and the abstract come first. The abstract is a short summary of the whole study: it tells you what the authors wanted to know, what they did, and what they found.
+
+The introduction explains the problem. It describes what is already known, and it points out what is still missing. This missing piece is often called a gap. At the end of the introduction, the authors usually present their research question or their hypothesis. A hypothesis is an answer that has not been tested yet.
+
+The methods section describes how the study was carried out. It says who took part, how the data were collected, and how they were analyzed. This part can seem dry; however, it is where careful readers decide whether the results can be trusted.
+
+The results section reports the findings, often with tables and figures, but it does not explain them. The explanation belongs to the discussion. There, the authors interpret what they found, compare it with earlier studies, and admit the limitations of their work. For this reason, the language changes: the results may say that two groups differed, whereas the discussion may suggest why.
+
+You do not need to read these parts in order. Many experienced readers begin with the abstract, move on to the discussion, and return to the methods only if the article seems useful. In short, reading research is not a race from the first line to the last. It is a search for answers.
+== ES
+La mayoría de los artículos de investigación siguen el mismo plan, y conocerlo hace que sean mucho más fáciles de leer. Primero vienen el título y el resumen. El resumen es una síntesis breve de todo el estudio: dice qué querían saber los autores, qué hicieron y qué encontraron.
+
+La introducción explica el problema. Describe lo que ya se sabe y señala lo que todavía falta. A esa pieza que falta se la suele llamar vacío. Al final de la introducción, los autores suelen presentar su pregunta de investigación o su hipótesis. Una hipótesis es una respuesta que todavía no se ha puesto a prueba.
+
+La sección de métodos describe cómo se llevó a cabo el estudio. Dice quiénes participaron, cómo se recogieron los datos y cómo se analizaron. Esta parte puede parecer árida; sin embargo, es donde los lectores cuidadosos deciden si los resultados son de fiar.
+
+La sección de resultados informa de los hallazgos, a menudo con tablas y figuras, pero no los explica. La explicación corresponde a la discusión. Allí los autores interpretan lo que encontraron, lo comparan con estudios anteriores y reconocen las limitaciones de su trabajo. Por eso cambia el lenguaje: los resultados pueden decir que dos grupos fueron distintos, mientras que la discusión puede sugerir por qué.
+
+No hace falta leer estas partes en orden. Muchos lectores con experiencia empiezan por el resumen, pasan a la discusión y vuelven a los métodos solo si el artículo parece útil. En síntesis, leer investigación no es una carrera de la primera línea a la última. Es una búsqueda de respuestas.
+== GLOSARIO
+plan=plan; whole=entero; authors=autores; already=ya; known=conocido; missing=que falta; gap=vacío (de conocimiento); called=llamado; usually=por lo general; present=presentar; research question=pregunta de investigación; tested=puesto a prueba; methods=métodos; took part=participaron; collected=recogidos; analyzed=analizados; seem=parecer; dry=árido, aburrido; careful=cuidadoso; trusted=de fiar; figures=figuras, gráficos; belongs=corresponde; interpret=interpretar; compare=comparar; admit=reconocer; differed=fueron distintos; reason=razón; order=orden; experienced=con experiencia; return=volver; useful=útil; race=carrera; search=búsqueda
+== ORACIONES
+sujeto | It | Se refiere a la introducción.
+verbo | describes
+objeto | what is already known, | Una cláusula entera hace de objeto. «What» equivale a «lo que».
+conector | and | Une dos acciones del mismo sujeto.
+sujeto | it
+verbo | points out | Phrasal verb formal: señalar.
+objeto | what is still missing. | Otra cláusula con «what» como objeto.
+= Describe lo que ya se sabe y señala lo que todavía falta.
+~ Describe qué es ya conocido y ello apunta afuera qué está todavía faltando.
+> En inglés el sujeto «it» es obligatorio; en español se omite. «Points out» no puede traducirse palabra por palabra: el verbo y la partícula forman un solo significado.
+
+circunstancia | For this reason, | Conector causal: remite a la idea anterior.
+sujeto | the language
+verbo | changes:
+sujeto | the results
+verbo | may say | «May» indica posibilidad.
+subordinada | that two groups differed,
+conector | whereas | Contrapone dos hechos: «mientras que».
+sujeto | the discussion
+verbo | may suggest | Verbo de cautela: propone sin afirmar.
+objeto | why. | Resume una cláusula completa: por qué difirieron.
+= Por eso cambia el lenguaje: los resultados pueden decir que dos grupos fueron distintos, mientras que la discusión puede sugerir por qué.
+~ Por esta razón, el lenguaje cambia: los resultados pueden decir que dos grupos difirieron, donde como la discusión puede sugerir por qué.
+> «Whereas» parece formada por «where» y «as», pero es una sola palabra que marca contraste, no lugar.
+== PREGUNTAS
+[tesis|seleccion] What is the main point of the text?
+Knowing the usual structure of an article makes it easier to read.
+Every article must be read from the first line to the last.
+The methods section is the least useful part.
+Tables and figures explain the results.
+> La primera oración anuncia la idea y el último párrafo la aplica.
+
+[seccion|seleccion] Where would you look for the number of participants?
+In the methods section
+In the discussion
+In the title
+In the hypothesis
+> El texto dice que los métodos cuentan quiénes participaron.
+
+[seccion|seleccion] What is the purpose of the discussion?
+To interpret the findings and admit limitations
+To list the raw numbers
+To describe how data were collected
+To present the title and the abstract
+> Interpretar, comparar y reconocer limitaciones son tareas de la discusión.
+
+[inferir|seleccion] In paragraph 2, "gap" most likely means:
+something that is still not known
+a mistake in the article
+a pause between two sections
+a table without data
+> La oración anterior lo define: «what is still missing».
+>> Es una pista frecuente en los textos académicos: el término aparece justo después de su explicación, introducido por «is often called».
+
+[pasiva|completar] Complete with the passive: "It says how the data ___ and how they were analyzed."
+were collected
+> Pasiva en pasado: were + participio. «Data» se trata aquí como plural.
+>> Se usa la pasiva porque interesa el procedimiento, no quién lo hizo.
+
+[logica|seleccion] "This part can seem dry; however, it is where careful readers decide..." What does "however" do?
+It introduces a contrast.
+It adds an example.
+It gives a cause.
+It closes the argument.
+> «However» opone lo aburrido de la sección a su importancia.
+
+[cautela|seleccion] Which verb shows that the authors are not completely sure?
+suggest
+report
+describe
+present
+> «Suggest» propone una explicación sin darla por demostrada.
+
+[nominal|seleccion] "The explanation belongs to the discussion." Which verb does "explanation" come from?
+explain
+expand
+expect
+explore
+> explain → explanation. Convertir verbos en sustantivos es un rasgo del estilo académico.
+
+[resumen|redactar] Summarize the last paragraph in one sentence (8 to 25 words).
+palabras: 8-25
+idea: order, sequence
+idea: read, reading, reader, readers
+modelo: Research articles do not have to be read in order; readers can start with the sections that answer their questions.
+> Conserve la idea central y deje fuera los detalles.

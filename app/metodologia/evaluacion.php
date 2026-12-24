@@ -36,13 +36,13 @@ function abrir_lectura(array $texto): array {
     if ($l) {
         $hechas = (int) valor('SELECT COUNT(*) FROM respuestas WHERE lectura_id=?', [$l['id']]);
         if (!$hechas) { // Nada respondido: se aplica la configuración actual.
-            $l['ejercicios'] = json_encode(elegir_ejercicios((int) $texto['id']));
+            $l['ejercicios'] = json_encode($texto['modulo'] === 'academico' ? elegir_academicos((int) $texto['id']) : elegir_ejercicios((int) $texto['id']));
             actualizar('lecturas', ['ejercicios' => $l['ejercicios']], (int) $l['id']);
         }
         return $l;
     }
     $id = insertar('lecturas', ['usuario_id' => yo()['id'], 'texto_id' => $texto['id'], 'titulo' => $texto['titulo'],
-        'nivel' => $texto['nivel'], 'ejercicios' => json_encode(elegir_ejercicios((int) $texto['id']))]);
+        'nivel' => $texto['nivel'], 'ejercicios' => json_encode($texto['modulo'] === 'academico' ? elegir_academicos((int) $texto['id']) : elegir_ejercicios((int) $texto['id'])), 'clase' => $texto['modulo'] === 'academico' ? 'academica' : 'lectura']);
     return fila('SELECT * FROM lecturas WHERE id=?', [$id]);
 }
 
@@ -57,12 +57,14 @@ function ejercicios_de(array $lectura): array {
 /** Califica y guarda. Solo cuenta la primera respuesta de cada pregunta. */
 function responder(array $lectura, array $ej, string $resp): array {
     $t = tipos_ejercicio()[$ej['tipo']];
-    $bien = $t['acierta']($ej['datos'], $resp);
+    $bien = $t['acierta']($ej['datos'], $resp, $ej);
+    $exp = $lectura['clase'] === 'academica' && config('acad_profundidad') === 'breve' ? strtok($ej['explicacion'], "\n") : str_replace("\n", ' ', $ej['explicacion']);
+    if (isset($t['detalle'])) $exp = trim($t['detalle']($ej['datos'], $resp, $ej) . ' ' . $exp);
     consulta('INSERT IGNORE INTO respuestas (usuario_id,lectura_id,ejercicio_id,habilidad,enunciado,respuesta,solucion,explicacion,correcta) VALUES (?,?,?,?,?,?,?,?,?)',
-        [yo()['id'], $lectura['id'], $ej['id'], $ej['habilidad'], $ej['enunciado'], mb_substr($t['legible']($ej['datos'], $resp), 0, 400),
-         mb_substr($t['solucion']($ej['datos']), 0, 400), $ej['explicacion'], (int) $bien]);
+        [yo()['id'], $lectura['id'], $ej['id'], $ej['habilidad'], $ej['enunciado'], mb_substr($t['legible']($ej['datos'], $resp), 0, 1500),
+         mb_substr($t['solucion']($ej['datos']), 0, 1500), $exp, (int) $bien]);
     $r = fila('SELECT correcta,solucion,explicacion FROM respuestas WHERE lectura_id=? AND ejercicio_id=?', [$lectura['id'], $ej['id']]);
-    return ['correcta' => (bool) $r['correcta'], 'solucion' => $r['solucion'], 'explicacion' => $r['explicacion']];
+    return ['correcta' => (bool) $r['correcta'], 'solucion' => $r['solucion'], 'explicacion' => $r['explicacion'], 'abierta' => !empty($t['abierta'])];
 }
 
 function terminar_lectura(array $l, int $segundos): void {

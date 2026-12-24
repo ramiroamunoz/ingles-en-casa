@@ -1,7 +1,7 @@
 <?php
 // Importar y exportar: lecturas y ejercicios en texto simple, vocabulario en CSV.
 
-const COLUMNAS_VOCABULARIO = ['termino', 'significado', 'tipo', 'clase', 'nivel', 'ipa', 'formas', 'contexto', 'ejemplo_ingles', 'ejemplo_espanol', 'sinonimos', 'antonimos', 'nota', 'uso', 'estructura'];
+const COLUMNAS_VOCABULARIO = ['termino', 'significado', 'tipo', 'clase', 'nivel', 'ipa', 'formas', 'contexto', 'ejemplo_ingles', 'ejemplo_espanol', 'sinonimos', 'antonimos', 'nota', 'uso', 'estructura', 'academica', 'funcion'];
 const COLUMNAS_PERSONAL = ['termino', 'significado', 'estado', 'nota', 'colecciones'];
 const CORTE = "\n\n########\n\n";
 
@@ -9,12 +9,12 @@ function una_linea(string $s): string { return trim(preg_replace('/\s+/', ' ', s
 
 function pregunta_a_texto(array $q, bool $con_nivel = false): string {
     $l = '[' . $q['habilidad'] . '|' . $q['tipo'] . ($con_nivel ? '|' . $q['nivel'] : '') . '] ' . una_linea($q['enunciado']) . "\n" . tipos_ejercicio()[$q['tipo']]['a_texto']($q['datos']);
-    return $l . (trim($q['explicacion']) !== '' ? "\n> " . una_linea($q['explicacion']) : '');
+    return $l . (trim($q['explicacion']) !== '' ? "\n> " . implode("\n>> ", array_map('una_linea', explode("\n", $q['explicacion']))) : '');
 }
 
 function exportar_lectura(int $id): string {
-    $x = fila('SELECT x.*,t.nombre AS tema FROM textos x LEFT JOIN temas t ON t.id=x.tema_id WHERE x.id=?', [$id]);
-    $m = ['titulo' => $x['titulo'], 'nivel' => $x['nivel'], 'grupo' => $x['grupo'], 'tipo' => $x['tipo'], 'tema' => $x['tema'] ?? '', 'origen' => $x['origen'], 'portada' => $x['portada'], 'autor' => $x['autor'], 'referencia' => $x['referencia'], 'licencia' => $x['licencia']];
+    $x = fila('SELECT x.*,t.nombre AS tema,d.nombre AS disciplina FROM textos x LEFT JOIN temas t ON t.id=x.tema_id LEFT JOIN disciplinas d ON d.id=x.disciplina_id WHERE x.id=?', [$id]);
+    $m = ['titulo' => $x['titulo'], 'nivel' => $x['nivel'], 'grupo' => $x['grupo'], 'tipo' => $x['tipo'], 'tema' => $x['tema'] ?? '', 'doc' => $x['doc'], 'disciplina' => $x['disciplina'] ?? '', 'escalon' => $x['escalon'], 'origen' => $x['origen'], 'portada' => $x['portada'], 'autor' => $x['autor'], 'referencia' => $x['referencia'], 'licencia' => $x['licencia']];
     $s = ''; foreach ($m as $k => $v) if ((string) $v !== '') $s .= "$k: " . una_linea($v) . "\n";
     $v = [];
     foreach (filas('SELECT n.* FROM texto_entradas t JOIN entradas n ON n.id=t.entrada_id WHERE t.texto_id=? AND n.activo=1 ORDER BY n.id', [$id]) as $n) {
@@ -24,7 +24,7 @@ function exportar_lectura(int $id): string {
             $j ? $j['ingles'] . ($j['espanol'] !== '' ? ' = ' . $j['espanol'] : '') : '', $n['sinonimos'], $n['antonimos'], $n['nota']])), ' |');
     }
     $q = array_map(fn($f) => pregunta_a_texto(leer_ejercicio($f)), filas("SELECT * FROM ejercicios WHERE texto_id=? AND activo=1 AND uso='lectura' ORDER BY orden,id", [$id]));
-    foreach (['EN' => $x['cuerpo'], 'ES' => $x['traduccion'], 'DIBUJOS' => $x['dibujos'], 'GLOSARIO' => $x['glosario'], 'VOCABULARIO' => implode("\n", $v), 'PREGUNTAS' => implode("\n\n", $q)] as $k => $c)
+    foreach (['EN' => $x['cuerpo'], 'ES' => $x['traduccion'], 'DIBUJOS' => $x['dibujos'], 'GLOSARIO' => $x['glosario'], 'ORACIONES' => oraciones_a_texto(oraciones_de($id)), 'BIBLIOGRAFIA' => $x['bibliografia'] ?? '', 'VOCABULARIO' => implode("\n", $v), 'PREGUNTAS' => implode("\n\n", $q)] as $k => $c)
         if (trim($c) !== '') $s .= "== $k\n" . trim(str_replace("\r", '', $c)) . "\n";
     return $s;
 }
@@ -40,6 +40,8 @@ function importar_lecturas_archivo(string $s, ?int $espacio): array {
             if (!in_array($m['nivel'] ?? '', NIVELES, true)) throw new RuntimeException(t('el nivel debe ser uno de A1 a C2'));
             if (isset($m['grupo']) && !isset(GRUPOS[$m['grupo']])) throw new RuntimeException(t('el grupo debe ser: %s', implode(', ', array_keys(GRUPOS))));
             if (isset($m['tipo']) && !isset(TIPOS_TEXTO[$m['tipo']])) throw new RuntimeException(t('el tipo debe ser: %s', implode(', ', array_keys(TIPOS_TEXTO))));
+            if (isset($m['doc']) && !isset(DOCUMENTOS[$m['doc']])) throw new RuntimeException(t('el documento (doc) debe ser: %s', implode(', ', array_keys(DOCUMENTOS))));
+            if (isset($m['escalon']) && !isset(ESCALONES[$m['escalon']])) throw new RuntimeException(t('la clase de texto (escalon) debe ser: %s', implode(', ', array_keys(ESCALONES))));
             if (isset($m['origen']) && !isset(ORIGENES[$m['origen']])) throw new RuntimeException(t('el origen debe ser: %s', implode(', ', array_keys(ORIGENES))));
             $ids[] = en_transaccion(fn() => importar_lectura(trim($b), $espacio, 'borrador'));
         } catch (RuntimeException $e) {
@@ -125,7 +127,7 @@ function importar_vocabulario_csv(string $s, ?int $espacio): array {
             if ($nueva) $id = insertar('entradas', ['espacio_id' => $espacio, 'termino' => $term, 'tipo' => in_array($f['tipo'], ['palabra', 'phrasal', 'expresion', 'conector'], true) ? $f['tipo'] : 'palabra',
                 'clase' => $c('clase', 40), 'nivel' => in_array(rtrim($f['nivel'], '+'), NIVELES, true) ? rtrim($f['nivel'], '+') : 'A1', 'ipa' => mb_substr(trim($f['ipa'], '/ '), 0, 100),
                 'formas' => json_encode(array_values(array_filter(array_map('trim', explode(',', $c('formas', 500))))), JSON_UNESCAPED_UNICODE), 'sinonimos' => $c('sinonimos', 255), 'antonimos' => $c('antonimos', 255),
-                'nota' => $c('nota', 2000), 'uso' => in_array($f['uso'], ['S', 'I', 'N'], true) ? $f['uso'] : '', 'estructura' => $c('estructura', 200)]);
+                'nota' => $c('nota', 2000), 'uso' => in_array($f['uso'], ['S', 'I', 'N'], true) ? $f['uso'] : '', 'estructura' => $c('estructura', 200), 'academica' => isset(CATEGORIAS_ACAD[$f['academica']]) ? $f['academica'] : '', 'funcion' => $c('funcion', 255)]);
             foreach ($fs as $x) {
                 $sig = mb_substr($x['significado'], 0, 255);
                 $a = valor('SELECT id FROM acepciones WHERE entrada_id=? AND significado=?', [$id, $sig]);

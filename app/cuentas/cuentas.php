@@ -31,6 +31,7 @@ function puede(string $que): bool {
 function mi_espacio(string $alias): string { return "($alias.espacio_id IS NULL OR $alias.espacio_id=" . (int) yo()['espacio_id'] . ')'; }
 /** El contenido común solo lo modifica el espacio principal (el número 1). */
 function puede_editar_contenido(array $c): bool {
+    if (!empty($c['propietario_id'])) return (int) $c['propietario_id'] === (int) yo()['id']; // Un documento privado solo es de su dueño.
     if (!puede('editor')) return false;
     $mio = (int) yo()['espacio_id'];
     return $c['espacio_id'] === null ? $mio === 1 : (int) $c['espacio_id'] === $mio;

@@ -14,7 +14,7 @@ function ruta_progreso() {
     }
     $hab = filas('SELECT r.habilidad, COUNT(*) n, SUM(r.correcta) b FROM respuestas r JOIN lecturas l ON l.id=r.lectura_id AND l.clase=\'lectura\' WHERE r.usuario_id=? GROUP BY r.habilidad ORDER BY SUM(r.correcta)/COUNT(*)', [$id]);
     $cat = filas('SELECT c.nombre, COUNT(*) n, SUM(r.correcta) b FROM respuestas r JOIN ejercicios j ON j.id=r.ejercicio_id JOIN categorias c ON c.id=j.categoria_id WHERE r.usuario_id=? GROUP BY c.id,c.nombre ORDER BY SUM(r.correcta)/COUNT(*)', [$id]);
-    vista('progreso', ['titulo' => t('Progreso'), 'u' => $u, 'ajena' => $id !== (int) yo()['id'], 'sem' => $sem, 'hab' => $hab, 'cat' => $cat,
+    vista('progreso', ['titulo' => t('Progreso'), 'u' => $u, 'ajena' => $id !== (int) yo()['id'], 'sem' => $sem, 'hab' => $hab, 'cat' => $cat, 'acad' => filas('SELECT r.habilidad, COUNT(*) n, SUM(r.correcta) b FROM respuestas r JOIN lecturas l ON l.id=r.lectura_id AND l.clase=\'academica\' WHERE r.usuario_id=? GROUP BY r.habilidad ORDER BY SUM(r.correcta)/COUNT(*)', [$id]), 'nacad' => (int) valor('SELECT COUNT(*) FROM lecturas WHERE usuario_id=? AND clase=\'academica\' AND terminada IS NOT NULL', [$id]),
         'palabras' => array_column(filas('SELECT estado,COUNT(*) n FROM diccionario_personal WHERE usuario_id=? GROUP BY estado', [$id]), 'n', 'estado'),
         'phrasal' => fila("SELECT SUM(d.estado='conocida') AS dominados, COUNT(*) AS guardados FROM diccionario_personal d JOIN entradas n ON n.id=d.entrada_id WHERE d.usuario_id=? AND n.tipo='phrasal'", [$id]),
         'lect' => fila('SELECT COUNT(*) n, SUM(aciertos) b, SUM(total) t FROM lecturas WHERE clase=\'lectura\' AND usuario_id=? AND terminada IS NOT NULL', [$id]),

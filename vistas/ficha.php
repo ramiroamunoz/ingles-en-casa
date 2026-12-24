@@ -1,9 +1,10 @@
-<p><a href="<?= url('fichas', ['modulo' => $m]) ?>"><?= $m === 'phrasal' ? te('Volver a Phrasal verbs') : te('Volver a Frases y expresiones') ?></a></p>
+<p><?php if ($desde): ?><a href="<?= url('academico_diccionario') ?>"><?= te('Volver al diccionario académico') ?></a><?php else: ?><a href="<?= url('fichas', ['modulo' => $m]) ?>"><?= $m === 'phrasal' ? te('Volver a Phrasal verbs') : te('Volver a Frases y expresiones') ?></a><?php endif ?></p>
 <h1 class="titulo-en" lang="en"><?= e($n['termino']) ?> <?= boton_voz($n['termino']) ?></h1>
 <div class="ficha-cab"><span><?php if ($n['ipa'] && config('ipa')): ?><span class="ipa">/<?= e($n['ipa']) ?>/</span> <?php endif ?><?= e($n['clase']) ?>, <span class="nivel"><?= e($n['nivel']) ?></span></span>
 <?php if ($mio): ?><a href="<?= url('mi_palabra', ['id' => $mio['id']]) ?>"><?= te('En su diccionario') ?>: <?= te(ESTADOS[$mio['estado']]) ?></a>
 <?php elseif ($n['acepciones']): ?><form method="post" action="<?= url('palabra_guardar') ?>"><?= campo_ficha() ?><input type="hidden" name="e" value="<?= (int) $n['id'] ?>"><input type="hidden" name="volver" value="ficha"><button><?= te('Guardar para repasar') ?></button></form><?php endif ?>
 <?php if (puede_editar_contenido($n)): ?><a href="<?= url('entrada', ['id' => $n['id']]) ?>"><?= te('Editar') ?></a><?php endif ?></div>
+<?php if ($n['academica']): ?><div class="usos"><p><b><?= te(CATEGORIAS_ACAD[$n['academica']]) ?>.</b> <?= $n['funcion'] !== '' ? te('Función en el texto:') . ' ' . e(mb_strtolower(mb_substr($n['funcion'], 0, 1)) . mb_substr($n['funcion'], 1)) . '.' : '' ?></p></div><?php endif ?>
 <?php if ($n['uso'] || $n['estructura']): ?><div class="usos"><?php if ($n['uso']): ?><p><b><?= te(USOS[$n['uso']]) ?>.</b> <?= te(USOS_AYUDA[$n['uso']]) ?></p><?php endif ?>
 <?php if ($n['estructura']): ?><ul lang="en"><?php foreach (preg_split('~\s+/\s+~', $n['estructura']) as $x): ?><li><?= e($x) ?></li><?php endforeach ?></ul><?php endif ?></div><?php endif ?>
 <?php foreach ($n['acepciones'] as $k => $a): ?><section class="acepcion"><h2 class="es" lang="es"><?= count($n['acepciones']) > 1 ? ($k + 1) . '. ' : '' ?><?= e($a['significado']) ?></h2><?php if ($a['contexto']): ?><p><?= te('Contexto: %s', $a['contexto']) ?></p><?php endif ?>

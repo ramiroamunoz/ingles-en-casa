@@ -5,7 +5,7 @@ function ruta_fichas() {
     if (es_nino()) no_existe();
     $m = opcion('modulo', array_keys(MODULOS), 'phrasal');
     $f = ['nivel' => opcion('nivel', NIVELES, ''), 'estado' => opcion('estado', ['sin', ...array_keys(ESTADOS)], ''), 'uso' => opcion('uso', ['S', 'I', 'N'], ''), 'q' => dato('q', 60)];
-    $w = ['n.activo=1', 'n.tipo IN (' . MODULOS[$m][1] . ')', mi_espacio('n')]; $p = [yo()['id']];
+    $w = ['n.activo=1', 'n.tipo IN (' . MODULOS[$m][1] . ')', mi_espacio('n'), "(n.academica='' OR n.uso<>'' OR n.estructura<>'')"]; $p = [yo()['id']];
     if ($f['nivel']) { $w[] = 'n.nivel=?'; $p[] = $f['nivel']; }
     if ($f['uso'] && $m === 'phrasal') { $w[] = 'n.uso=?'; $p[] = $f['uso']; }
     if ($f['estado'] === 'sin') $w[] = 'd.id IS NULL'; elseif ($f['estado']) { $w[] = 'd.estado=?'; $p[] = $f['estado']; }
@@ -17,8 +17,8 @@ function ruta_fichas() {
 function ruta_ficha() {
     $n = entrada_visible(numero('id')) ?? no_existe();
     $m = $n['tipo'] === 'phrasal' ? 'phrasal' : 'expresiones';
-    vista('ficha', ['titulo' => $n['termino'], 'n' => $n, 'm' => $m,
+    vista('ficha', ['desde' => dato('desde') === 'academico' || ($n['academica'] !== '' && $n['uso'] . $n['estructura'] === '') ? 'academico' : '', 'titulo' => $n['termino'], 'n' => $n, 'm' => $m,
         'mio' => fila('SELECT * FROM diccionario_personal WHERE usuario_id=? AND termino=?', [yo()['id'], $n['termino']]),
         'errores' => filas('SELECT * FROM correcciones WHERE entrada_id=?', [$n['id']]),
-        'textos' => filas("SELECT x.id,x.titulo,x.nivel FROM texto_entradas t JOIN textos x ON x.id=t.texto_id WHERE t.entrada_id=? AND x.estado='publicado' AND " . mi_espacio('x') . ' ORDER BY x.nivel', [$n['id']])]);
+        'textos' => filas("SELECT x.id,x.titulo,x.nivel FROM texto_entradas t JOIN textos x ON x.id=t.texto_id WHERE t.entrada_id=? AND x.estado='publicado' AND " . mi_texto('x') . ' ORDER BY x.nivel', [$n['id']])]);
 }

@@ -1,0 +1,40 @@
+ALTER TABLE textos ADD COLUMN modulo ENUM('general','academico') NOT NULL DEFAULT 'general';
+--;
+ALTER TABLE textos ADD COLUMN doc VARCHAR(20) NOT NULL DEFAULT '';
+--;
+ALTER TABLE textos ADD COLUMN disciplina_id INT UNSIGNED NULL;
+--;
+ALTER TABLE textos ADD COLUMN escalon VARCHAR(20) NOT NULL DEFAULT '';
+--;
+ALTER TABLE textos ADD COLUMN propietario_id INT UNSIGNED NULL;
+--;
+ALTER TABLE textos ADD COLUMN bibliografia MEDIUMTEXT NULL;
+--;
+ALTER TABLE entradas ADD COLUMN academica VARCHAR(20) NOT NULL DEFAULT '';
+--;
+ALTER TABLE entradas ADD COLUMN funcion VARCHAR(255) NOT NULL DEFAULT '';
+--;
+ALTER TABLE ejercicios ADD COLUMN generado TINYINT(1) NOT NULL DEFAULT 0;
+--;
+ALTER TABLE lecturas MODIFY clase ENUM('lectura','practica','academica') NOT NULL DEFAULT 'lectura';
+--;
+ALTER TABLE respuestas MODIFY respuesta VARCHAR(1500) NOT NULL, MODIFY solucion VARCHAR(1500) NOT NULL;
+--;
+CREATE TABLE IF NOT EXISTS disciplinas (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  espacio_id INT UNSIGNED NULL,
+  nombre VARCHAR(80) NOT NULL,
+  activo TINYINT(1) NOT NULL DEFAULT 1,
+  FOREIGN KEY (espacio_id) REFERENCES espacios(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+--;
+CREATE TABLE IF NOT EXISTS oraciones (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  texto_id INT UNSIGNED NOT NULL,
+  orden INT NOT NULL DEFAULT 0,
+  partes TEXT NOT NULL,
+  traduccion TEXT NOT NULL,
+  literal TEXT NOT NULL,
+  explicacion TEXT NOT NULL,
+  FOREIGN KEY (texto_id) REFERENCES textos(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

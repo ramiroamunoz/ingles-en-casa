@@ -1,0 +1,2 @@
+<li><a class="titulo-en" lang="en" href="<?= url('leer', ['id' => $x['id']]) ?>"><?= e($x['titulo']) ?></a><span class="nivel"><?= e($x['nivel']) ?></span>
+<p><?php if ($x['autor'] !== ''): ?><?= e(rtrim($x['autor'], '.')) ?>. <?php endif ?><?= te(DOCUMENTOS[$x['doc']] ?? 'Texto académico') ?><?= $x['disciplina'] ? ', ' . e(mb_strtolower(t($x['disciplina']))) : '' ?>. <?= te('%d palabras.', $x['palabras']) ?> <?php if ($x['veces']): ?><b><?= $x['mejor'] !== null ? te('Leída: %d %% de aciertos.', $x['mejor']) : te('Leída.') ?></b><?php endif ?></p></li>

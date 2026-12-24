@@ -8,8 +8,10 @@ const TIPOS_TEXTO = ['relato' => 'Relato', 'conversacion' => 'Conversación', 'c
     'negocios' => 'Negocios y economía', 'biografia' => 'Biografía', 'academico' => 'Texto académico'];
 const ORIGENES = ['clasico' => 'Clásicos en su versión original', 'adaptado' => 'Clásicos adaptados', 'propio' => 'Textos actuales',
     'importado' => 'De otras fuentes', 'ia' => 'Generados con IA'];
+const HABILIDADES_ACAD = ['tesis' => 'Tesis e idea central', 'seccion' => 'Función de cada sección', 'termino' => 'Vocabulario científico', 'logica' => 'Conectores lógicos', 'sintaxis' => 'Oraciones complejas',
+    'pasiva' => 'Voz pasiva e impersonales', 'nominal' => 'Nominalizaciones', 'cautela' => 'Cautela (hedging)', 'evidencia' => 'Dato o interpretación', 'resumen' => 'Resumir', 'parafrasis' => 'Parafrasear', 'inferir' => 'Inferir significados'];
 const HABILIDADES = ['literal' => 'Literal', 'inferencial' => 'Inferencial', 'interpretativa' => 'Interpretativa',
-    'contextual' => 'Contextual', 'critica' => 'Crítica', 'lexica' => 'Léxica', 'gramatical' => 'Gramatical'];
+    'contextual' => 'Contextual', 'critica' => 'Crítica', 'lexica' => 'Léxica', 'gramatical' => 'Gramatical'] + HABILIDADES_ACAD;
 const ESTADOS = ['nueva' => 'Nueva', 'aprendiendo' => 'En estudio', 'conocida' => 'Conocida'];
 
 function e($s): string { return htmlspecialchars((string) $s, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'); }

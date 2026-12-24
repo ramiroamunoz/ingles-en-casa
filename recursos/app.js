@@ -60,6 +60,11 @@
     }
     function pintar(d) {
       glosa.replaceChildren(); const n = d.entrada;
+      if (d.inferir && d.significado) { // Primero se intenta deducir por el contexto.
+        const c = crear('div', 'glosa-cab'), b = crear('button', 'principal', T.ver, { type: 'button' });
+        c.append(crear('strong', 'titulo-en', d.termino, { lang: 'en' }), dicho(d.termino), crear('button', 'texto', T.cerrar, { type: 'button', 'data-cerrar': '' }));
+        b.onclick = () => { d.inferir = false; pintar(d); $('[data-cerrar]', glosa).focus(); }; glosa.append(c, linea('', [T.inferir]), b); return;
+      }
       const cab = crear('div', 'glosa-cab'); cab.append(crear('strong', 'titulo-en', d.termino, { lang: 'en' }), dicho(d.termino), crear('button', 'texto', T.cerrar, { type: 'button', 'data-cerrar': '' }));
       glosa.append(cab);
       if (n && (n.ipa || n.clase)) glosa.append(linea('', [...(n.ipa ? [crear('span', 'ipa', '/' + n.ipa + '/'), ' '] : []), n.clase]));
@@ -68,6 +73,7 @@
         a.ejemplos.slice(0, 2).forEach(j => glosa.append(linea('ejemplo', [crear('span', '', j.ingles, { lang: 'en' }), crear('br'), crear('span', 'es', j.espanol, { lang: 'es' })])));
       });
       else if (d.significado) glosa.append(linea('', [crear('b', 'es', d.significado, { lang: 'es' })]));
+      if (n?.funcion) glosa.append(linea('', [T.fun + ': ' + n.funcion + '.']));
       if (n?.sinonimos) glosa.append(linea('', [T.sin + ': ', crear('span', '', n.sinonimos, { lang: 'en' })]));
       if (n?.antonimos) glosa.append(linea('', [T.ant + ': ', crear('span', '', n.antonimos, { lang: 'en' })]));
       if (n?.nota) glosa.append(linea('', [n.nota]));
@@ -109,15 +115,16 @@
     if (form.dataset.momento === '1') $$('[data-comprobar]', form).forEach(b => {
       b.hidden = false; const fs = b.closest('fieldset'), v = $('.veredicto', fs);
       b.onclick = async () => {
-        const c = $$('input', fs).find(i => i.type === 'radio' ? i.checked : i.value.trim());
-        if (!c) { ($('input', fs)).reportValidity(); return; }
+        const c = $$('input, textarea', fs).find(i => i.type === 'radio' ? i.checked : i.value.trim());
+        if (!c) { ($('input, textarea', fs)).reportValidity(); return; }
         b.disabled = true;
         try {
           const d = await enviar('comprobar', { lectura: form.lectura.value, ejercicio: fs.dataset.ejercicio, respuesta: c.value }), [bien, mal, es] = JSON.parse(v.dataset.textos);
           v.className = 'veredicto ' + (d.correcta ? 'bien' : 'mal'); v.replaceChildren(crear('b', '', d.correcta ? bien : mal), ' ');
-          if (!d.correcta) v.append(es + ' ', crear('span', '', d.solucion.replace(/\.$/, ''), { lang: 'en' }), '. ');
+          if (d.abierta) { v.append(d.explicacion); if (d.solucion) v.append(' ' + es + ' ', crear('span', '', d.solucion, { lang: 'en' })); d.explicacion = ''; }
+          else if (!d.correcta) v.append(es + ' ', crear('span', '', d.solucion.replace(/\.$/, ''), { lang: 'en' }), '. ');
           v.append(d.explicacion); fs.classList.add('hecha');
-          $$('input, button:not([data-voz])', fs).forEach(i => { if (i !== c) i.disabled = true; else if (i.type === 'text') i.readOnly = true; });
+          $$('input, textarea, button:not([data-voz])', fs).forEach(i => { if (i !== c) i.disabled = true; else if (i.type !== 'radio') i.readOnly = true; });
           b.hidden = true;
         } catch (e) { b.disabled = false; v.className = 'veredicto mal'; v.textContent = e.message || 'Error'; }
       };
@@ -142,6 +149,31 @@
     const ver = () => { voz?.cancel(); cerrar(); h.forEach((x, k) => x.hidden = k !== i); const fin = i === h.length; form.hidden = !fin; nav.hidden = false; sig.hidden = fin; ant.disabled = i === 0;
       sig.textContent = i === h.length - 1 ? sig.dataset.fin : txt; $('[data-pagina]', nav).textContent = fin ? '' : (i + 1) + ' / ' + h.length; };
     sig.onclick = () => { i++; ver(); scrollTo(0, 0); }; ant.onclick = () => { i--; ver(); }; ver();
+  }
+
+  // ---- Lectura académica: resalta un rasgo del lenguaje cada vez ----
+  const marcas = $('.marcas');
+  if (marcas) {
+    marcas.hidden = false; const bs = $$('[data-marca]', marcas);
+    bs.forEach(b => b.onclick = () => { const on = b.getAttribute('aria-pressed') !== 'true';
+      bs.forEach(x => { const k = x.dataset.marca, v = on && x === b; x.setAttribute('aria-pressed', v); lector.classList.toggle('ver-' + k, v); $(`[data-ayuda="${k}"]`, marcas).hidden = !v; }); });
+  }
+
+  // ---- Documentos propios: el PDF o el Word se leen en el navegador ----
+  const cargar = $('[data-cargar]');
+  if (cargar) {
+    cargar.hidden = false; const T = JSON.parse(cargar.dataset.textos), est = $('.estado-carga', cargar), arch = $('input[type=file]', cargar);
+    arch.onchange = async () => {
+      const a = arch.files[0]; if (!a) return; arch.disabled = true; est.className = 'estado-carga'; est.textContent = T.leyendo;
+      try {
+        const m = await import(new URL(cargar.dataset.cargar, document.baseURI)), d = await m.leer(a, (p, n) => est.textContent = T.pagina.replace('%d', p).replace('%d', n));
+        if (!d.cuerpo.trim()) throw { codigo: 'vacio' };
+        const f = arch.form; f.cuerpo.value = d.cuerpo.slice(0, 200000); f.bibliografia.value = d.bibliografia; if (!f.titulo.value) f.titulo.value = d.titulo.slice(0, 160); if (!f.autor.value && d.autor) f.autor.value = d.autor.slice(0, 160);
+        f.cuerpo.dispatchEvent(new Event('input', { bubbles: true }));
+        est.textContent = T.listo.replace('%d', d.cuerpo.split(/\s+/).length) + (d.tablas ? ' ' + T.tablas.replace('%d', d.tablas) : '') + (d.notas ? ' ' + T.notas.replace('%d', d.notas) : '');
+      } catch (e) { est.className = 'estado-carga veredicto mal'; est.textContent = T[e?.codigo] || T.mal; if (!e?.codigo) console.warn(e); }
+      arch.disabled = false;
+    };
   }
 
   // ---- Configuración: muestra de la letra elegida ----

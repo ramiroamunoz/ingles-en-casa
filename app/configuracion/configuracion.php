@@ -18,9 +18,10 @@ function opciones(): array {
             $v = json_decode($f['valores'] ?? 'null', true);
             $f['valores'] = match ($v) {
                 'temas' => array_column(filas('SELECT id,nombre FROM temas t WHERE activo=1 AND ' . mi_espacio('t') . ' ORDER BY nombre'), 'nombre', 'id'),
-                'habilidades' => array_diff_key(HABILIDADES, ['gramatical' => 1]),
+                'habilidades' => array_diff_key(HABILIDADES, ['gramatical' => 1] + HABILIDADES_ACAD),
                 'categorias' => array_column(filas('SELECT id,nombre FROM categorias c WHERE activo=1 AND ' . mi_espacio('c') . ' ORDER BY nombre'), 'nombre', 'id'),
-                'origenes' => ORIGENES,
+                'origenes' => ORIGENES, 'escalones' => ESCALONES, 'documentos' => DOCUMENTOS, 'habilidades_acad' => HABILIDADES_ACAD,
+                'disciplinas' => lista_disciplinas(),
                 'ejercicios' => array_map(fn($x) => $x['nombre'], tipos_ejercicio()),
                 'modalidades' => array_map(fn($x) => $x['nombre'], modalidades()),
                 default => $v,

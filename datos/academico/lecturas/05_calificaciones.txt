@@ -1,0 +1,135 @@
+titulo: Health Behaviors and School Grades: What the Data Cannot Say
+nivel: C1
+grupo: adultos
+tipo: academico
+doc: discusion
+disciplina: Educación
+escalon: avanzado
+origen: importado
+autor: Catherine N. Rasberry et al.
+referencia: Rasberry, C. N., Tiu, G. F., Kann, L., McManus, T., Michael, S. L., Merlo, C. L., Lee, S. M., Bohm, M. K., Annor, F., & Ethier, K. A. (2017). Health-related behaviors and academic achievement among high school students — United States, 2015. MMWR. Morbidity and Mortality Weekly Report, 66(35), 921-927. https://doi.org/10.15585/mmwr.mm6635a1
+licencia: Dominio público (serie MMWR, CDC). Traducción propia
+== EN
+## Discussion
+
+Although causation cannot be inferred from the current analysis, causal relationships are believed to exist in both directions between education and health (1,8). Longitudinal studies in the 2013 literature review concluded that less engagement in health risk behaviors among persons aged 10–18 years leads to higher achievement later in life, and that earlier academic achievement during the same period leads to less health risk behaviors later in life (1). Education is commonly viewed as an important social determinant of health, leading some health professionals to measure and target education-related outcomes in health-focused programming (2,7). Conversely, some educational researchers have advocated addressing health risk behaviors and related disparities as a key approach to closing academic achievement gaps among youths (9).
+
+## Limitations
+
+The findings in this report are subject to at least four limitations. First, because data analyzed in this report are cross-sectional, findings show only associations and cannot demonstrate causality in either direction. Second, this study does not address potential confounding (e.g., the extent to which both health behaviors and educational outcomes might result from other factors such as family context and neighborhood setting).
+
+However, several studies included in the 2013 review found that the association between health-related behaviors and education outcomes can be seen even when accounting for family and community contextual variables (1).
+
+Third, these data represent only youths who attend school and are not representative of all youths in this age group. […] Finally, CDC cannot determine the extent to which respondents might overreport or underreport behaviors or grades in school; however, YRBS questions have demonstrated good test-retest reliability (6).
+== ES
+## Discusión
+
+Aunque del presente análisis no puede inferirse causalidad, se cree que existen relaciones causales en ambas direcciones entre la educación y la salud (1,8). Los estudios longitudinales de la revisión bibliográfica de 2013 concluyeron que una menor participación en conductas de riesgo para la salud entre personas de 10 a 18 años conduce a un mayor rendimiento más adelante en la vida, y que un buen rendimiento académico temprano durante el mismo período conduce a menos conductas de riesgo más adelante (1). La educación suele considerarse un determinante social importante de la salud, lo que lleva a algunos profesionales de la salud a medir resultados educativos y a fijarlos como meta en los programas de salud (2,7). A la inversa, algunos investigadores de la educación han defendido que abordar las conductas de riesgo para la salud y las desigualdades asociadas es una vía clave para cerrar las brechas de rendimiento académico entre los jóvenes (9).
+
+## Limitaciones
+
+Los hallazgos de este informe están sujetos al menos a cuatro limitaciones. Primero, como los datos analizados son transversales, los hallazgos muestran solo asociaciones y no pueden demostrar causalidad en ninguna de las dos direcciones. Segundo, este estudio no aborda la posible confusión (por ejemplo, el grado en que tanto las conductas de salud como los resultados educativos podrían deberse a otros factores, como el contexto familiar y el entorno del barrio).
+
+Sin embargo, varios estudios incluidos en la revisión de 2013 hallaron que la asociación entre las conductas relacionadas con la salud y los resultados educativos se observa incluso cuando se tienen en cuenta las variables del contexto familiar y comunitario (1).
+
+Tercero, estos datos representan solo a los jóvenes que asisten a la escuela y no son representativos de todos los jóvenes de ese grupo de edad. […] Por último, los CDC no pueden determinar en qué medida los encuestados podrían informar de más o de menos sobre sus conductas o sus calificaciones; sin embargo, las preguntas de la encuesta YRBS han demostrado una buena fiabilidad test-retest (6).
+== GLOSARIO
+causation=causalidad; inferred=inferirse; current=presente, actual; causal=causales; believed=se cree; directions=direcciones; longitudinal=longitudinales; engagement=participación; behaviors=conductas; achievement=rendimiento, logro; earlier=anterior; period=período; viewed=considerada; determinant=determinante; leading=lo que lleva; professionals=profesionales; target=fijar como meta; outcomes=resultados; programming=programas; educational=de la educación; researchers=investigadores; advocated=han defendido; addressing=abordar; disparities=desigualdades; closing=cerrar; gaps=brechas; youths=jóvenes; subject=sujetos; associations=asociaciones; causality=causalidad; either=cualquiera de los dos; confounding=confusión; extent=grado, medida; might=podrían; neighborhood=barrio; several=varios; review=revisión; accounting=teniendo en cuenta; contextual=contextuales; represent=representan; attend=asisten; representative=representativos; determine=determinar; respondents=encuestados; overreport=informar de más; underreport=informar de menos; grades=calificaciones; test-retest=prueba repetida
+== ORACIONES
+subordinada | Although causation cannot be inferred from the current analysis, | Concesión: admite un límite antes de la afirmación principal.
+- conector | Although
+- sujeto | causation
+- verbo | cannot be inferred
+- complemento | from the current analysis
+sujeto | causal relationships
+verbo | are believed to exist | Construcción impersonal: «se cree que existen».
+complemento | in both directions between education and health (1,8).
+= Aunque del presente análisis no puede inferirse causalidad, se cree que existen relaciones causales en ambas direcciones entre la educación y la salud.
+~ Aunque la causación no puede ser inferida, relaciones causales son creídas existir en ambas direcciones.
+> «Are believed to exist» no admite traducción literal. El español usa «se cree que». La idea principal está después de la coma, no antes.
+
+conector | First,
+subordinada | because data analyzed in this report are cross-sectional, | Causa. «Analyzed in this report» describe a «data».
+- conector | because
+- sujeto | data analyzed in this report
+- verbo | are
+- complemento | cross-sectional
+sujeto | findings
+verbo | show
+objeto | only associations
+conector | and
+verbo | cannot demonstrate
+objeto | causality
+complemento | in either direction. | Con negación, «either» equivale a «ninguna de las dos».
+= Primero, como los datos analizados son transversales, los hallazgos muestran solo asociaciones y no pueden demostrar causalidad en ninguna de las dos direcciones.
+~ Primero, porque datos analizaron en este reporte son cruz-seccionales, los hallazgos muestran solo asociaciones y no pueden demostrar causalidad en cualquiera dirección.
+> «Analyzed» parece el verbo principal, pero es un participio («data that were analyzed»). El verbo principal de la subordinada es «are».
+== PREGUNTAS
+[tesis|seleccion] What do the authors say about cause and effect?
+Their own data cannot prove it, although other evidence supports it in both directions.
+Good grades are the only cause of good health.
+Their data prove that health behaviors cause good grades.
+Cause and effect are not relevant to education.
+> La primera oración separa lo que el análisis permite de lo que se cree por otras fuentes.
+
+[seccion|seleccion] What is the function of the "Limitations" section?
+To tell readers how far the findings can be trusted and extended
+To list errors that make the study worthless
+To describe future funding
+To repeat the results
+> Señalar límites delimita las conclusiones; no las anula.
+
+[evidencia|seleccion] "These data represent only youths who attend school." Which conclusion would go beyond the evidence?
+The findings apply to all young people in the country.
+The findings refer to students.
+Young people who left school were not studied.
+The sample has limits.
+> El propio texto advierte que los datos no representan a todos los jóvenes.
+
+[logica|seleccion] "Conversely" connects two groups of professionals who:
+approach the same relationship from opposite directions
+agree on every detail
+work in the same school
+reject any relationship
+> Unos usan la educación para mejorar la salud; los otros, la salud para mejorar la educación.
+
+[pasiva|seleccion] "Causal relationships are believed to exist" means:
+It is thought that causal relationships exist.
+The authors have proved causal relationships.
+Relationships believe in causes.
+Nobody believes in causal relationships.
+> Construcción impersonal con pasiva: be believed / thought / known to + verbo.
+
+[cautela|seleccion] Which expression is an example of hedging in this text?
+might result from other factors
+attend school
+at least four
+in the United States
+> «Might» presenta la explicación como posible.
+
+[nominal|completar] Complete with the noun from "limit": "The findings are subject to at least four ___."
+limitations
+> limit → limitation. Es la palabra que da nombre a la sección.
+
+[termino|seleccion] "Cross-sectional" data are collected:
+at a single point in time
+over many years from the same people
+only in laboratories
+from two countries
+> Una sola medición no permite saber qué ocurrió primero; por eso no demuestra causalidad.
+>> Lo contrario es «longitudinal»: se sigue a las mismas personas durante un tiempo.
+
+[inferir|seleccion] "The extent to which respondents might overreport" refers to:
+how much people may exaggerate in their answers
+how long the report is
+how many reports were written
+how quickly people answered
+> over- (en exceso) + report (informar). Su par, «underreport», aclara el sentido.
+
+[parafrasis|redactar] Paraphrase without copying: "Findings show only associations and cannot demonstrate causality."
+palabras: 7-28
+idea: cause, causes, causal, causation, caused
+idea: relationship, relationships, related, link, links, linked, connection, connected, correlation
+modelo: The results reveal that the variables are related, but they do not prove that one causes the other.
+fuente: findings show only associations and cannot demonstrate causality in either direction
+> Cambie la estructura, no solo las palabras.

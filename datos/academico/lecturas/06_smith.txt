@@ -1,0 +1,142 @@
+titulo: Of the Division of Labour
+nivel: C1
+grupo: adultos
+tipo: academico
+doc: capitulo
+disciplina: Economía
+escalon: avanzado
+origen: clasico
+autor: Adam Smith
+referencia: Smith, A. (1776). An inquiry into the nature and causes of the wealth of nations (libro I, capítulo 1, fragmentos). Edición digital de Standard Ebooks: https://standardebooks.org/ebooks/adam-smith/the-wealth-of-nations
+licencia: Dominio público. Traducción propia
+== EN
+The greatest improvement in the productive powers of labour, and the greater part of the skill, dexterity, and judgment with which it is anywhere directed, or applied, seem to have been the effects of the division of labour.
+
+To take an example, therefore, from a very trifling manufacture; but one in which the division of labour has been very often taken notice of, the trade of the pin-maker; a workman not educated to this business (which the division of labour has rendered a distinct trade), nor acquainted with the use of the machinery employed in it (to the invention of which the same division of labour has probably given occasion), could scarce, perhaps, with his utmost industry, make one pin in a day, and certainly could not make twenty. […] But in the way in which this business is now carried on, not only the whole work is a peculiar trade, but it is divided into a number of branches, of which the greater part are likewise peculiar trades.
+
+One man draws out the wire, another straights it, a third cuts it, a fourth points it, a fifth grinds it at the top for receiving the head; […] and the important business of making a pin is, in this manner, divided into about eighteen distinct operations, which, in some manufactories, are all performed by distinct hands, though in others the same man will sometimes perform two or three of them.
+
+Those ten persons, therefore, could make among them upwards of forty-eight thousand pins in a day. […] But if they had all wrought separately and independently, and without any of them having been educated to this peculiar business, they certainly could not each of them have made twenty, perhaps not one pin in a day;
+
+This great increase of the quantity of work, which, in consequence of the division of labour, the same number of people are capable of performing, is owing to three different circumstances; first, to the increase of dexterity in every particular workman; secondly, to the saving of the time which is commonly lost in passing from one species of work to another; and lastly, to the invention of a great number of machines which facilitate and abridge labour, and enable one man to do the work of many.
+== ES
+El mayor progreso en la capacidad productiva del trabajo, y la mayor parte de la habilidad, la destreza y el juicio con que en cualquier lugar se lo dirige o aplica, parecen haber sido efectos de la división del trabajo.
+
+Tomemos como ejemplo una manufactura muy insignificante, pero en la que la división del trabajo se ha señalado muchas veces: el oficio del fabricante de alfileres. Un obrero que no se hubiera formado en este negocio (que la división del trabajo ha convertido en un oficio aparte) ni conociera el uso de las máquinas que en él se emplean (a cuya invención probablemente dio lugar la misma división del trabajo) apenas podría quizá, con todo su esfuerzo, hacer un alfiler al día, y desde luego no podría hacer veinte. […] Pero, tal como se lleva hoy este negocio, no solo el conjunto del trabajo es un oficio particular, sino que está dividido en varias ramas, la mayor parte de las cuales son también oficios particulares.
+
+Un hombre estira el alambre, otro lo endereza, un tercero lo corta, un cuarto le hace la punta, un quinto lima el extremo donde irá la cabeza; […] y así, la importante tarea de hacer un alfiler se divide en unas dieciocho operaciones distintas, que en algunas fábricas realizan otras tantas manos distintas, aunque en otras un mismo hombre haga a veces dos o tres.
+
+Aquellas diez personas, por lo tanto, podían hacer entre todas más de cuarenta y ocho mil alfileres al día. […] Pero si todas hubieran trabajado por separado y de forma independiente, y sin que ninguna se hubiera formado en este negocio particular, ciertamente no habría podido hacer cada una ni veinte, quizá ni un solo alfiler al día;
+
+Este gran aumento de la cantidad de trabajo que, como consecuencia de la división del trabajo, puede realizar un mismo número de personas se debe a tres circunstancias distintas: primero, al aumento de la destreza de cada obrero en particular; segundo, al ahorro del tiempo que suele perderse al pasar de una clase de trabajo a otra; y por último, a la invención de un gran número de máquinas que facilitan y abrevian el trabajo, y permiten a un solo hombre hacer el de muchos.
+== GLOSARIO
+improvement=mejora, progreso; productive=productivas; powers=capacidades; labour=trabajo; skill=habilidad; dexterity=destreza; judgment=juicio; anywhere=en cualquier lugar; directed=dirigido; applied=aplicado; effects=efectos; trifling=insignificante; manufacture=manufactura; notice=atención; trade=oficio; pin-maker=fabricante de alfileres; workman=obrero; educated=formado; rendered=convertido en; distinct=distinto; acquainted=familiarizado; machinery=maquinaria; employed=empleada; invention=invención; probably=probablemente; occasion=motivo; scarce=apenas; utmost=máximo; industry=esfuerzo, aplicación; pin=alfiler; certainly=desde luego; carried on=se lleva; peculiar=particular; divided=dividido; branches=ramas; likewise=también; draws out=estira; wire=alambre; straights=endereza; cuts=corta; points=hace la punta; grinds=lima, esmerila; receiving=recibir; manner=modo; eighteen=dieciocho; operations=operaciones; manufactories=fábricas; performed=realizadas; hands=manos, operarios; persons=personas; upwards=más; wrought=trabajado; separately=por separado; independently=de forma independiente; quantity=cantidad; capable=capaces; performing=realizar; owing=debido; circumstances=circunstancias; saving=ahorro; commonly=por lo común; lost=perdido; passing=pasar; species=clase; lastly=por último; facilitate=facilitan; abridge=abrevian; enable=permiten
+== VOCABULARIO
+division of labour | dɪˌvɪʒən əv ˈleɪbɚ | expresión | C1 | division of labor | división del trabajo | The division of labour increased production. = La división del trabajo aumentó la producción. | specialization | | «Labour» es la forma británica; en Estados Unidos se escribe «labor».
+dexterity | dɛkˈstɛrəti | sustantivo | C2 | | destreza (sobre todo manual) | The work requires great dexterity. = El trabajo exige gran destreza. | skill | clumsiness
+trifling | ˈtraɪflɪŋ | adjetivo | C2 | | insignificante, de poca monta | They argued over a trifling sum. = Discutieron por una suma insignificante. | trivial | important | Es formal y algo antiguo.
+be owing to | bi ˈoʊɪŋ tə | expresión | C1 | is owing to, was owing to | deberse a | The delay was owing to the rain. = El retraso se debió a la lluvia. | be due to
+separately | ˈsɛprətli | adverbio | B1 | | por separado | They arrived separately. = Llegaron por separado. | apart | together
+facilitate | fəˈsɪləˌteɪt | verbo | C1 | facilitates, facilitated, facilitating | facilitar | New tools facilitate communication. = Las herramientas nuevas facilitan la comunicación. | make easier | hinder
+== ORACIONES
+sujeto | One man
+verbo | draws out
+objeto | the wire,
+sujeto | another
+verbo | straights
+objeto | it, | Todos los «it» de la serie remiten a «the wire».
+sujeto | a third
+verbo | cuts
+objeto | it,
+sujeto | a fourth
+verbo | points
+objeto | it,
+sujeto | a fifth
+verbo | grinds
+objeto | it
+circunstancia | at the top for receiving the head; | «The head» es la cabeza del alfiler.
+= Un hombre estira el alambre, otro lo endereza, un tercero lo corta, un cuarto le hace la punta, un quinto lima el extremo donde irá la cabeza.
+~ Un hombre dibuja afuera el alambre, otro rectos ello, un tercero corta ello, un cuarto señala ello.
+> La misma estructura se repite cinco veces (sujeto, verbo, objeto). «Draw out» es estirar, no dibujar, y «point» es hacer punta, no señalar. «Straights» es una forma antigua de «straightens».
+
+sujeto | This great increase of the quantity of work, | Núcleo: «increase».
+subordinada | which, in consequence of the division of labour, the same number of people are capable of performing, | Cláusula de relativo con un inciso dentro. Al leer, puede apartarse.
+- objeto | which | Remite a «work».
+- inciso | in consequence of the division of labour
+- sujeto | the same number of people
+- verbo | are capable of performing
+verbo | is owing to | «Se debe a». Hoy se escribiría «is due to».
+complemento | three different circumstances;
+= Este gran aumento de la cantidad de trabajo que, como consecuencia de la división del trabajo, puede realizar un mismo número de personas se debe a tres circunstancias distintas.
+~ Este gran aumento de la cantidad de trabajo, el cual, en consecuencia de la división de labor, el mismo número de gente son capaces de ejecutar, está debiendo a tres diferentes circunstancias.
+> El verbo principal, «is owing to», está muy lejos de su sujeto. Primero localice ambos («This great increase... is owing to...») y después añada lo demás.
+== PREGUNTAS
+[tesis|seleccion] What is Smith's central claim?
+The division of labour is the main source of growth in productive power.
+Pins are the most important product in a nation.
+Machines should replace all workers.
+Every worker should learn all the operations.
+> Es la primera oración del capítulo; el ejemplo de los alfileres la respalda.
+
+[evidencia|seleccion] The figures about ten workers and forty-eight thousand pins serve as:
+evidence for the claim
+the claim itself
+a definition of labour
+an objection to the claim
+> La cifra concreta sostiene la afirmación general.
+
+[seccion|seleccion] What does the last paragraph do?
+It explains the causes of the increase described before.
+It introduces a new example.
+It presents the opposite opinion.
+It describes the tools used in the study.
+> «Is owing to three different circumstances» pasa del hecho a sus causas.
+
+[logica|seleccion] "But if they had all wrought separately" introduces:
+a hypothetical contrast
+an additional result
+a definition
+a conclusion
+> Compara lo que ocurrió con lo que habría ocurrido sin división del trabajo.
+
+[cautela|seleccion] Which words soften the claim in the first paragraph?
+seem to have been
+greatest improvement
+is anywhere directed
+the greater part
+> «Seem to have been» presenta la causa como probable, no como probada.
+
+[nominal|seleccion] "The invention of a great number of machines" could be rewritten with a verb as:
+a great number of machines were invented
+a great number of inventors were machines
+machines are great in number
+the machine number was great
+> invention → invent. La versión con verbo suele ser más directa.
+
+[inferir|seleccion] In "could scarce, perhaps, with his utmost industry, make one pin in a day", "industry" means:
+hard work
+a factory
+a type of business
+heavy machinery
+> El posesivo «his» descarta la fábrica: es la aplicación o el esfuerzo de una persona.
+>> Es un sentido antiguo que sobrevive en «industrious» (trabajador, aplicado).
+
+[sintaxis|seleccion] What is the subject of "is owing to three different circumstances"?
+This great increase of the quantity of work
+the same number of people
+the division of labour
+three different circumstances
+> Entre el sujeto y el verbo hay una larga cláusula de relativo («which... are capable of performing»).
+
+[pasiva|completar] Complete with the passive: "The important business of making a pin ___ into about eighteen distinct operations." Use the verb "divide" in the present.
+is divided
+is, in this manner, divided
+> En el original un inciso separa el auxiliar del participio: «is, in this manner, divided».
+
+[resumen|redactar] Summarize the three causes in one sentence (12 to 35 words).
+palabras: 12-35
+idea: skill, dexterity, skilled, skilful, skillful, ability, faster
+idea: time
+idea: machine, machines, machinery, tools
+modelo: Output grows because workers become more skilled, lose less time between tasks, and use machines that make the job easier.
+> Una enumeración con la misma forma gramatical en cada parte se lee mejor.
