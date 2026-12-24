@@ -1,0 +1,1 @@
+<div class="tamano" role="group" aria-label="<?= te('Tamaño de la letra') ?>" hidden><button type="button" data-letra="-1" aria-label="<?= te('Letra más pequeña') ?>">A−</button><output aria-live="polite">100 %</output><button type="button" data-letra="1" aria-label="<?= te('Letra más grande') ?>">A+</button></div>

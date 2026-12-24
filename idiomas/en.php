@@ -857,4 +857,7 @@ return [
     'Una lectura académica' => 'An academic reading',
     'Lectura general' => 'General reading',
     'Conectores y transiciones' => 'Connectors and transitions',
+    'Tamaño de la letra' => 'Text size',
+    'Letra más pequeña' => 'Smaller text',
+    'Letra más grande' => 'Larger text',
 ];

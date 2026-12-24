@@ -6,6 +6,7 @@
   <?php if ($x['autor'] !== ''): ?><p class="autor"><?= e($x['autor']) ?></p><?php endif ?>
   <p class="datos-texto"><span class="nivel"><?= e($x['nivel']) ?></span> <?= te(DOCUMENTOS[$x['doc']] ?? 'Texto académico') ?><?= $x['disciplina'] ? ', ' . e(mb_strtolower(t($x['disciplina']))) : '' ?>, <?= te('%d palabras.', $x['palabras']) ?>
   <?php if ($mio): ?><a href="<?= url('documento', ['id' => $x['id']]) ?>"><?= te('Editar documento') ?></a><?php elseif (puede_editar_contenido($x)): ?><a href="<?= url('texto', ['id' => $x['id']]) ?>"><?= te('Editar este texto') ?></a><?php endif ?></p>
+  <?php require RAIZ . '/vistas/_tamano.php' ?>
   <?php if ($mio): ?><p class="ayuda"><?= te('Solo usted ve este documento. El texto es el original; los subrayados, los ejercicios y las explicaciones los añade la aplicación con reglas y pueden contener algún error.') ?></p><?php endif ?>
   <?php if ($partes > 1): ?><p><b><?= te('Parte %d de %d', $parte, $partes) ?></b></p><?php endif ?>
   <?php if ($resumen): ?><div class="marcas" hidden><p id="r_marcas"><?= te('Resaltar en el texto') ?></p><div role="group" aria-labelledby="r_marcas"><?php foreach (MARCAS as $k => [$n]): if (empty($resumen[$k])) continue; ?><button type="button" data-marca="<?= $k ?>" aria-pressed="false"><?= te($n) ?> <span><?= array_sum($resumen[$k]) ?></span></button><?php endforeach ?></div>

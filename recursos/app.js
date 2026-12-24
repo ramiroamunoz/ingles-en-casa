@@ -46,6 +46,28 @@
   });
   const marcar = (id, estado) => { if (id) $$(`.clave[data-e="${CSS.escape(id)}"]`).forEach(b => b.className = 'clave ' + estado); };
 
+  // ---- Tamaño de la letra: con los botones o con dos dedos. El texto se reacomoda al ancho, a diferencia del zoom del navegador ----
+  const zona = $('.lector, .practica, .repasar');
+  if (zona) {
+    const raiz = document.documentElement, caja = $('.tamano'), MIN = 80, MAX = 220; let tam = 100;
+    try { tam = +localStorage.getItem('letra') || 100; } catch { /* Sin almacenamiento se empieza en 100. */ }
+    const aplicar = n => { tam = Math.max(MIN, Math.min(MAX, Math.round(n))); raiz.style.fontSize = tam === 100 ? '' : tam + '%'; if (caja) { $('output', caja).textContent = tam + ' %'; $('[data-letra="-1"]', caja).disabled = tam <= MIN; $('[data-letra="1"]', caja).disabled = tam >= MAX; } };
+    const guardar = () => { try { localStorage.setItem('letra', tam); } catch { /* Se pierde al cerrar. */ } };
+    // Cambia el tamaño sin que se mueva de lugar lo que se estaba leyendo.
+    const conAncla = (n, x, y) => { const e = document.elementFromPoint(x, y), a = e && zona.contains(e) ? e : null, r = a?.getBoundingClientRect(), p = r && r.height ? (y - r.top) / r.height : 0; aplicar(n); if (a) { const q = a.getBoundingClientRect(); scrollBy({ top: q.top + q.height * p - y, behavior: 'instant' }); } };
+    aplicar(tam);
+    if (caja) { caja.hidden = false; $$('[data-letra]', caja).forEach(b => b.onclick = () => { aplicar(tam + 10 * b.dataset.letra); guardar(); }); }
+    zona.classList.add('dedos'); let ini = 0, base = 100, cuadro = 0;
+    const lejos = t => Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY);
+    zona.addEventListener('touchstart', ev => { if (ev.touches.length === 2) { ini = lejos(ev.touches); base = tam; } }, { passive: true });
+    zona.addEventListener('touchmove', ev => {
+      if (!ini || ev.touches.length !== 2) return; ev.preventDefault(); const t = ev.touches, n = base * lejos(t) / ini, x = (t[0].clientX + t[1].clientX) / 2, y = (t[0].clientY + t[1].clientY) / 2;
+      if (!cuadro) cuadro = requestAnimationFrame(() => { cuadro = 0; if (Math.abs(n - tam) >= 2) conAncla(n, x, y); });
+    }, { passive: false });
+    ['touchend', 'touchcancel'].forEach(k => zona.addEventListener(k, ev => { if (ini && ev.touches.length < 2) { ini = 0; guardar(); } }));
+    zona.addEventListener('gesturestart', ev => ev.preventDefault()); // Safari en iPhone.
+  }
+
   // ---- Glosa: ficha de la palabra tocada ----
   const glosa = $('#glosa'), lector = $('.lector'); let activa = null;
   function cerrar() { if (glosa && !glosa.hidden) { glosa.hidden = true; activa?.classList.remove('activa'); if (activa?.matches('.clave')) activa.focus(); activa = null; } }
