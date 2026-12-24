@@ -49,7 +49,7 @@
   // ---- Tamaño de la letra: con los botones o con dos dedos. El texto se reacomoda al ancho, a diferencia del zoom del navegador ----
   const zona = $('.lector, .practica, .repasar');
   if (zona) {
-    const raiz = document.documentElement, caja = $('.tamano'), MIN = 80, MAX = 220; let tam = 100;
+    const raiz = document.documentElement, caja = $('.tamano'), MIN = 80, MAX = 200; let tam = 100;
     try { tam = +localStorage.getItem('letra') || 100; } catch { /* Sin almacenamiento se empieza en 100. */ }
     const aplicar = n => { tam = Math.max(MIN, Math.min(MAX, Math.round(n))); raiz.style.fontSize = tam === 100 ? '' : tam + '%'; if (caja) { $('output', caja).textContent = tam + ' %'; $('[data-letra="-1"]', caja).disabled = tam <= MIN; $('[data-letra="1"]', caja).disabled = tam >= MAX; } };
     const guardar = () => { try { localStorage.setItem('letra', tam); } catch { /* Se pierde al cerrar. */ } };
