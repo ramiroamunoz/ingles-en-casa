@@ -23,7 +23,7 @@ Las mismas pantallas y funciones, con un contenido propio y más breve:
 
 - 19 lecturas de A1 a C2 e infantiles. Cinco son fragmentos originales de Collodi, De Amicis, Pirandello y Manzoni.
 - 40 fichas de verbos con partícula y pronominales (andarsene, farcela, tirare su) y 32 expresiones.
-- Cuatro lecturas académicas con oraciones analizadas y un diccionario académico de 51 entradas.
+- Cuatro lecturas académicas con oraciones analizadas y un diccionario académico de 48 entradas.
 - 64 ejercicios en diez categorías, entre ellas los falsos amigos con el español.
 - Prueba de nivel de 24 preguntas.
 
